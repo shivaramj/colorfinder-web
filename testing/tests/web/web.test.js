@@ -160,7 +160,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
   it('WEB-025: Forgot Password validates empty email', async () => {
     await auth.open('/forgot-password');
     await auth.click(auth.loginBtn);
-    await driver.sleep(200);
+    await shell.waitForText('Email is required');
     expect(await auth.getBodyText()).to.include('Email is required');
   });
 
@@ -168,21 +168,21 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
     await auth.type(auth.fpEmail, config.testUser.email);
     await auth.type(auth.fpPassword, '123');
     await auth.click(auth.loginBtn);
-    await driver.sleep(200);
+    await shell.waitForText('at least 6 characters');
     expect(await auth.getBodyText()).to.include('at least 6 characters');
   });
 
   it('WEB-027: Forgot Password resets and navigates to /login', async () => {
     await auth.type(auth.fpPassword, 'lex123');
     await auth.click(auth.loginBtn);
-    await driver.sleep(400);
+    await shell.waitForUrl('/login');
     expect(await driver.getCurrentUrl()).to.include('/login');
   });
 
   it('WEB-028: Forgot Password Back to Login link works', async () => {
     await auth.open('/forgot-password');
     await auth.click(By.css('a[href="/login"]'));
-    await driver.sleep(200);
+    await shell.waitForUrl('/login');
     expect(await driver.getCurrentUrl()).to.include('/login');
   });
 
@@ -206,7 +206,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-030: Opening Shade Generator navigates to /app/tools/shade-generator', async () => {
     await shell.openToolByTitle('Shade Generator');
-    await driver.sleep(200);
+    await shell.waitForUrl('/tools/shade-generator');
     expect(await driver.getCurrentUrl()).to.include('/tools/shade-generator');
   });
 
@@ -245,7 +245,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
   // Color Harmony (WEB-036..WEB-043)
   it('WEB-036: Color Harmony opens from Home', async () => {
     await shell.openToolByTitle('Color Harmony');
-    await driver.sleep(200);
+    await shell.waitForUrl('/tools/color-harmony');
     expect(await driver.getCurrentUrl()).to.include('/tools/color-harmony');
   });
 
@@ -293,7 +293,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
   // Color Converter (WEB-044..WEB-050)
   it('WEB-044: Color Converter opens from Home', async () => {
     await shell.openToolByTitle('Color Converter');
-    await driver.sleep(200);
+    await shell.waitForUrl('/tools/color-converter');
     expect(await driver.getCurrentUrl()).to.include('/tools/color-converter');
   });
 
@@ -328,7 +328,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
   // Color Name Finder & Color Lookup (WEB-051..WEB-060)
   it('WEB-051: Color Name Finder opens from Home', async () => {
     await shell.openToolByTitle('Color Name Finder');
-    await driver.sleep(200);
+    await shell.waitForUrl('/tools/color-name-finder');
     expect(await driver.getCurrentUrl()).to.include('/tools/color-name-finder');
   });
 
@@ -396,7 +396,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
   // Contrast Checker & Color Blindness (WEB-061..WEB-068)
   it('WEB-061: Contrast Checker opens from Home', async () => {
     await shell.openToolByTitle('Contrast Checker');
-    await driver.sleep(200);
+    await shell.waitForUrl('/tools/contrast-checker');
     expect(await driver.getCurrentUrl()).to.include('/tools/contrast-checker');
   });
 
@@ -421,7 +421,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-065: Color Blindness opens from Home', async () => {
     await shell.openToolByTitle('Color Blindness');
-    await driver.sleep(200);
+    await shell.waitForUrl('/tools/color-blindness');
     expect(await driver.getCurrentUrl()).to.include('/tools/color-blindness');
   });
 
@@ -449,28 +449,28 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
   // Palette Templates & Mood to Palette (WEB-069..WEB-074)
   it('WEB-069: Palette Templates opens and displays 5 curated templates', async () => {
     await shell.openToolByTitle('Palette Templates');
-    await driver.sleep(200);
+    await shell.waitForUrl('/tools/palette-templates');
     const text = await shell.getBodyText();
     expect(text).to.include('Ocean Breeze').and.include('Sunset Glow').and.include('Purple Dream');
   });
 
   it('WEB-070: Palette Templates Copy button triggers toast', async () => {
     const copyBtns = await driver.findElements(By.css('button[aria-label="Copy palette"]'));
-    await copyBtns[0].click();
-    await driver.sleep(200);
+    await driver.executeScript('arguments[0].click();', copyBtns[0]);
+    await shell.waitForText('palette copied to clipboard');
     expect(await shell.getBodyText()).to.include('palette copied to clipboard');
   });
 
   it('WEB-071: Palette Templates Download button triggers toast', async () => {
     const dlBtns = await driver.findElements(By.css('button[aria-label="Download palette"]'));
-    await dlBtns[0].click();
-    await driver.sleep(200);
+    await driver.executeScript('arguments[0].click();', dlBtns[0]);
+    await shell.waitForText('Downloaded');
     expect(await shell.getBodyText()).to.include('Downloaded');
   });
 
   it('WEB-072: Mood to Palette opens from Home', async () => {
     await shell.openToolByTitle('Mood to Palette');
-    await driver.sleep(200);
+    await shell.waitForUrl('/tools/text-to-palette');
     expect(await driver.getCurrentUrl()).to.include('/tools/text-to-palette');
   });
 
@@ -533,7 +533,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-081: UI Score History icon opens /app/uploaded-images with scored entry', async () => {
     await shell.click(By.css('button[aria-label="History"]'));
-    await driver.sleep(300);
+    await shell.waitForUrl('/app/uploaded-images');
     expect(await driver.getCurrentUrl()).to.include('/app/uploaded-images');
     expect(await shell.getBodyText()).to.include('SCORE');
   });
@@ -541,14 +541,14 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
   it('WEB-082: Profile Uploaded images card navigates to /app/uploaded-images', async () => {
     await shell.open('/app/profile');
     await shell.click(By.xpath('//button[contains(.,"Uploaded")]'));
-    await driver.sleep(200);
+    await shell.waitForUrl('/app/uploaded-images');
     expect(await driver.getCurrentUrl()).to.include('/app/uploaded-images');
   });
 
   it('WEB-083: Profile Captured colors card navigates to /app/captured-colors', async () => {
     await shell.open('/app/profile');
     await shell.click(By.xpath('//button[contains(.,"Captured")]'));
-    await driver.sleep(200);
+    await shell.waitForUrl('/app/captured-colors');
     expect(await driver.getCurrentUrl()).to.include('/app/captured-colors');
   });
 
