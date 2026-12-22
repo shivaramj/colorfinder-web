@@ -22,7 +22,7 @@ jobs:
       - name: Install testing dependencies & UiAutomator2
         working-directory: testing
         run: |
-          npm ci
+          npm ci || npm install
           npx appium driver install uiautomator2@3.9.2
       - name: Run Android Appium tests on Emulator
         uses: reactivecircus/android-emulator-runner@v2
