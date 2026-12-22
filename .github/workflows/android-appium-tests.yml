@@ -24,16 +24,24 @@ jobs:
         run: |
           npm ci || npm install
           npx appium driver install uiautomator2@3.9.2 || true
+      -  name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
       - name: Run Android Appium tests on Emulator
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
           target: google_apis
-          arch: arm64-v8a
+          arch: x86_64
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          disable-animations: true
+          working-directory: testing
           script: |
-            cd testing
-            npx appium --port 4723 &
-            sleep 5
+            mkdir -p reports
+            npx appium --port 4723 > reports/appium.log 2>&1 & timeout 60 sh -c 'until curl -sf http://127.0.0.1:4723/status; do sleep 2; done'
             npm run test:android
       - name: Upload Android screenshots & logs
         if: always()
