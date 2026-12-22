@@ -11,12 +11,16 @@ async function createWebDriver() {
     const options = new chrome.Options();
     if (config.headless) options.addArguments('--headless=new');
     options.addArguments('--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu', '--window-size=1366,900');
-    return new Builder().forBrowser('chrome').setChromeOptions(options).build();
+    const driver = await new Builder().forBrowser('chrome').setChromeOptions(options).build();
+    await driver.manage().window().setRect({ width: 1366, height: 900 });
+    return driver;
   }
   const options = new edge.Options();
   if (config.headless) options.addArguments('--headless=new');
   options.addArguments('--no-sandbox', '--disable-dev-shm-usage', '--window-size=1366,900');
-  return new Builder().forBrowser('MicrosoftEdge').setEdgeOptions(options).build();
+  const driver = await new Builder().forBrowser('MicrosoftEdge').setEdgeOptions(options).build();
+  await driver.manage().window().setRect({ width: 1366, height: 900 });
+  return driver;
 }
 
 async function captureWebScreenshot(driver, name) {

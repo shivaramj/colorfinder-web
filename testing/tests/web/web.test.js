@@ -113,21 +113,21 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
   it('WEB-019: Profile Logout clears session and returns to /login', async () => {
     await shell.open('/app/profile');
     await shell.click(By.xpath('//button[contains(.,"Logout")]'));
-    await driver.sleep(300);
+    await shell.waitForUrl('/login');
     expect(await driver.getCurrentUrl()).to.include('/login');
   });
 
   it('WEB-020: Sign Up page validates empty full name', async () => {
     await auth.open('/signup');
     await auth.click(auth.loginBtn);
-    await driver.sleep(200);
+    await shell.waitForText('Enter your full name');
     expect(await auth.getBodyText()).to.include('Enter your full name');
   });
 
   it('WEB-021: Sign Up page validates empty email', async () => {
     await auth.type(auth.signupName, 'Test User');
     await auth.click(auth.loginBtn);
-    await driver.sleep(200);
+    await shell.waitForText('Enter your email');
     expect(await auth.getBodyText()).to.include('Enter your email');
   });
 
@@ -136,7 +136,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
     await auth.type(auth.signupPassword, 'pass1234');
     await auth.type(auth.signupConfirm, 'pass9999');
     await auth.click(auth.loginBtn);
-    await driver.sleep(200);
+    await shell.waitForText('Passwords do not match');
     expect(await auth.getBodyText()).to.include('Passwords do not match');
   });
 
@@ -144,7 +144,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
     await auth.type(auth.signupPassword, '123');
     await auth.type(auth.signupConfirm, '123');
     await auth.click(auth.loginBtn);
-    await driver.sleep(200);
+    await shell.waitForText('at least 6 characters');
     expect(await auth.getBodyText()).to.include('at least 6 characters');
   });
 
@@ -153,7 +153,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
     await auth.type(auth.signupPassword, 'WebPass123');
     await auth.type(auth.signupConfirm, 'WebPass123');
     await auth.click(auth.loginBtn);
-    await driver.sleep(400);
+    await shell.waitForUrl('/app/home');
     expect(await driver.getCurrentUrl()).to.include('/app/home');
   });
 

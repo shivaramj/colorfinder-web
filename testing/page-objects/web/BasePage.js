@@ -21,8 +21,20 @@ class BasePage {
     const el = await this.waitVisible(locator, timeout);
     await this.driver.executeScript('arguments[0].scrollIntoView({block:"center"});', el);
     await this.driver.sleep(100);
-    await el.click();
+    try {
+      await el.click();
+    } catch {
+      await this.driver.executeScript('arguments[0].click();', el);
+    }
     return el;
+  }
+
+  async waitForText(text, timeout = 5000) {
+    await this.driver.wait(async () => (await this.getBodyText()).includes(text), timeout);
+  }
+
+  async waitForUrl(part, timeout = 5000) {
+    await this.driver.wait(async () => (await this.driver.getCurrentUrl()).includes(part), timeout);
   }
 
   async type(locator, text, clearFirst = true) {
