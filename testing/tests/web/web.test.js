@@ -217,8 +217,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-032: Shade Generator updates swatches on valid HEX input', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.clear();
-    await input.sendKeys('#FF0000');
+    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#FF0000');
     await driver.sleep(200);
     expect(await shell.getBodyText()).to.include('#ff0000');
   });
@@ -339,8 +338,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-053: Color Name Finder identifies Red for #FF0000', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.clear();
-    await input.sendKeys('#FF0000');
+    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#FF0000');
     await driver.sleep(200);
     expect(await shell.getBodyText()).to.include('Red');
   });
@@ -415,10 +413,8 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-064: Contrast Checker shows Fail for identical fg/bg', async () => {
     const inputs = await driver.findElements(By.css('input[type="text"]'));
-    await inputs[0].clear();
-    await inputs[0].sendKeys('#888888');
-    await inputs[1].clear();
-    await inputs[1].sendKeys('#888888');
+    await inputs[0].sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#888888');
+    await inputs[1].sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#888888');
     await driver.sleep(200);
     expect(await shell.getBodyText()).to.include('Fail Normal');
   });
