@@ -12,6 +12,8 @@ jobs:
   android-tests:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      ANDROID_PROJECT_DIR: ${{ github.workspace }}/colorfinder2   # change if your project is elsewhere
     steps:
       - uses: actions/checkout@v4
 
@@ -30,13 +32,23 @@ jobs:
           npm ci || { echo "::warning::package-lock.json is out of sync, using npm install"; npm install --no-audit --no-fund; }
           npx appium driver list --installed 2>&1 | grep -q uiautomator2 || npx appium driver install uiautomator2@3.9.2
 
+      - name: Build debug APK
+        run: |
+          if [ ! -f "$ANDROID_PROJECT_DIR/gradlew" ]; then
+            echo "::error::No gradlew in $ANDROID_PROJECT_DIR. Found these instead:"
+            find "$GITHUB_WORKSPACE" -name gradlew -not -path '*/node_modules/*'
+            exit 1
+          fi
+          cd "$ANDROID_PROJECT_DIR"
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
           sudo udevadm settle
-          ls -l /dev/kvm
           test -r /dev/kvm && test -w /dev/kvm
 
       - name: Run Android Appium tests on Emulator
@@ -54,9 +66,11 @@ jobs:
             npx appium --port 4723 > reports/appium.log 2>&1 & timeout 60 sh -c 'until curl -sf http://127.0.0.1:4723/status; do sleep 2; done'
             npm run test:android
 
-      - name: Upload Android screenshots and logs
+      - name: Upload Android reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: android-appium-reports
-          path: testing/reports/
+          path: |
+            testing/reports/
+            testing/mochawesome-report/
