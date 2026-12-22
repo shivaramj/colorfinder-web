@@ -347,7 +347,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-054: Color Lookup page loads database count', async () => {
     await shell.open('/app/lookup');
-    await driver.sleep(1000);
+    await driver.wait(async () => (await shell.getBodyText()).includes('NAMED COLORS'), 10000);
     expect(await shell.getBodyText()).to.include('NAMED COLORS');
   });
 
@@ -533,7 +533,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
     await fileInput.sendKeys(samplePng);
     await driver.sleep(300);
     await shell.click(By.xpath('//button[contains(.,"Analyze Score")]'));
-    await driver.sleep(1500);
+    await driver.wait(async () => (await shell.getBodyText()).includes('UI Score:'), 10000);
     await captureWebScreenshot(driver, 'WEB-080-ui-score-result');
     expect(await shell.getBodyText()).to.include('UI Score:');
   });
