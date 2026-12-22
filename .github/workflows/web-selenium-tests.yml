@@ -29,7 +29,11 @@ jobs:
           npm run build
           npx vite preview --port 5173 --host 127.0.0.1 &
           for i in $(seq 1 20); do curl -s http://127.0.0.1:5173 >/dev/null && break; sleep 1; done
-          cd testing && npm run test:web
+          cd testing
+          npx mocha tests/web/**/*.test.js --timeout 60000 --reporter json --reporter-option output=reports/json/web.json --exit || {
+            node -e "const d=require('./reports/json/web.json'); console.log('PASS:', d.passes?.length, 'FAIL:', d.failures?.length); for(const f of (d.failures||[])) console.log('FAIL:', f.title, '->', f.err?.message);"
+            exit 1
+          }
       - name: Upload Web screenshots & reports
         if: always()
         uses: actions/upload-artifact@v4
