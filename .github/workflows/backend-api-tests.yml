@@ -26,7 +26,7 @@ jobs:
           node-version: '20'
       - name: Install testing dependencies
         working-directory: testing
-        run: npm ci
+        run: npm ci || npm install
       - name: Seed & run API tests
         working-directory: testing
         run: |

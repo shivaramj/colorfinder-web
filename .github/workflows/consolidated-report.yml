@@ -15,7 +15,7 @@ jobs:
           node-version: '20'
       - name: Install testing dependencies
         working-directory: testing
-        run: npm ci
+        run: npm ci || npm install
       - name: Generate Excel and HTML reports
         working-directory: testing
         run: npm run report

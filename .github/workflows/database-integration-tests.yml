@@ -25,7 +25,7 @@ jobs:
           node-version: '20'
       - name: Install testing dependencies
         working-directory: testing
-        run: npm ci
+        run: npm ci || npm install
       - name: Run DB & Integration tests
         working-directory: testing
         run: |

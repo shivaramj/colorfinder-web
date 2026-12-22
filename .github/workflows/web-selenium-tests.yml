@@ -18,8 +18,8 @@ jobs:
           node-version: '20'
       - name: Install web & testing dependencies
         run: |
-          npm ci
-          cd testing && npm ci
+          npm ci || npm install
+          cd testing && (npm ci || npm install)
       - name: Start Vite app & run headless Selenium
         env:
           BROWSER: chrome
@@ -27,7 +27,7 @@ jobs:
           WEB_BASE_URL: http://127.0.0.1:5173
         run: |
           npm run dev -- --port 5173 --host 127.0.0.1 &
-          npx wait-on http://127.0.0.1:5173 || sleep 5
+          for i in $(seq 1 20); do curl -s http://127.0.0.1:5173 >/dev/null && break; sleep 1; done
           cd testing && npm run test:web
       - name: Upload Web screenshots & reports
         if: always()
