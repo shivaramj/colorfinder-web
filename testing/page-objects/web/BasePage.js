@@ -1,0 +1,44 @@
+const { By, until } = require('selenium-webdriver');
+const { config } = require('../../config/env');
+
+class BasePage {
+  constructor(driver) {
+    this.driver = driver;
+  }
+
+  async open(route = '/') {
+    await this.driver.get(`${config.webBaseUrl}${route}`);
+    await this.driver.wait(until.elementLocated(By.css('#root')), 10000);
+  }
+
+  async waitVisible(locator, timeout = 10000) {
+    const el = await this.driver.wait(until.elementLocated(locator), timeout);
+    await this.driver.wait(until.elementIsVisible(el), timeout);
+    return el;
+  }
+
+  async click(locator, timeout = 10000) {
+    const el = await this.waitVisible(locator, timeout);
+    await el.click();
+    return el;
+  }
+
+  async type(locator, text, clearFirst = true) {
+    const el = await this.waitVisible(locator);
+    if (clearFirst) await el.clear();
+    await el.sendKeys(text);
+    return el;
+  }
+
+  async getText(locator) {
+    const el = await this.waitVisible(locator);
+    return el.getText();
+  }
+
+  async getBodyText() {
+    const body = await this.driver.findElement(By.css('body'));
+    return body.getText();
+  }
+}
+
+module.exports = BasePage;

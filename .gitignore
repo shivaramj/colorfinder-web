@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Backend Python virtualenv
+backend/.venv/
+backend/__pycache__/
+
+# Testing artifacts & secrets
+testing/node_modules/
+testing/reports/
+testing/.tmp_php_backend/
+testing/.env
+testing/mochawesome-report/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

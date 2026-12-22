@@ -1,0 +1,45 @@
+import React from 'react';
+import { useNavigate } from 'react-router-dom';
+import { ArrowLeft } from 'lucide-react';
+import { useApp } from '../context/AppContext';
+
+export const CapturedColorsPage: React.FC = () => {
+  const navigate = useNavigate();
+  const { capturedColors, copyHex } = useApp();
+
+  return (
+    <div className="px-4 pt-6 pb-8">
+      <div className="relative flex items-center justify-center h-12 mb-5">
+        <button
+          onClick={() => navigate(-1)}
+          className="absolute left-0 w-10 h-10 rounded-full bg-[#121214] border border-white/10 flex items-center justify-center text-white hover:bg-white/10 cursor-pointer"
+          aria-label="Back"
+        >
+          <ArrowLeft className="w-5 h-5" />
+        </button>
+        <h1 className="text-lg font-medium text-white">Captured Colors</h1>
+      </div>
+
+      {/* 2-Column Gradient Card Grid matching CapturedColorsActivity */}
+      <div className="grid grid-cols-2 gap-3.5">
+        {capturedColors.map((item, idx) => (
+          <button
+            key={`${item.hex}-${idx}`}
+            onClick={() => copyHex(item.hex)}
+            className="h-[184px] rounded-[32px] p-5 flex flex-col justify-between text-left border border-white/10 transition-transform active:scale-95 cursor-pointer"
+            style={{
+              background: `linear-gradient(135deg, ${item.hex} 0%, #000000 92%)`,
+            }}
+          >
+            <span className="text-[10px] font-bold tracking-[0.14em] uppercase text-white/70">
+              {item.time}
+            </span>
+            <span className="font-mono-code text-lg font-semibold text-white">
+              {item.hex.toUpperCase()}
+            </span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+};

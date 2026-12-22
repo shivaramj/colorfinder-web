@@ -1,0 +1,51 @@
+{
+  "name": "colorfinder-testing-framework",
+  "version": "1.0.0",
+  "description": "Centralized Full-Stack Automated Testing Framework for Color Finder (Web, Android, PHP API, FastAPI TFLite, MySQL)",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "preflight": "node scripts/preflight.js",
+    "seed": "node scripts/seed.js",
+    "cleanup": "node scripts/cleanup.js",
+    "verify:coverage": "node scripts/verify-coverage.js",
+    "test:smoke": "npx mocha tests/api/smoke.test.js tests/web/smoke.test.js --timeout 60000",
+    "test:web": "npx mocha tests/web/**/*.test.js --timeout 60000",
+    "test:android": "npx mocha tests/android/**/*.test.js --timeout 120000",
+    "test:api": "npx mocha tests/api/**/*.test.js --timeout 30000",
+    "test:database": "npx mocha tests/database/**/*.test.js --timeout 30000",
+    "test:integration": "npx mocha tests/integration/**/*.test.js --timeout 45000",
+    "test:validation": "npx mocha tests/validation/**/*.test.js --timeout 30000",
+    "test:auth": "npx mocha tests/authentication/**/*.test.js --timeout 30000",
+    "test:security": "npx mocha tests/security/**/*.test.js --timeout 30000",
+    "test:performance": "npx mocha tests/performance/**/*.test.js --timeout 60000",
+    "test:accessibility": "npx mocha tests/accessibility/**/*.test.js --timeout 60000",
+    "test:reliability": "npx mocha tests/reliability/**/*.test.js --timeout 45000",
+    "test:ai": "npx mocha tests/ai/**/*.test.js --timeout 45000",
+    "test:regression": "node scripts/run-all.js --regression",
+    "test:all": "node scripts/run-all.js",
+    "test:failed": "node scripts/run-failed.js",
+    "report": "node scripts/generate-reports.js",
+    "report:excel": "node scripts/generate-excel.js",
+    "report:html": "node scripts/generate-html.js"
+  },
+  "dependencies": {
+    "appium": "^2.11.5",
+    "autocannon": "^7.15.0",
+    "axe-core": "^4.10.2",
+    "axios": "^1.7.9",
+    "chai": "^4.5.0",
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "form-data": "^4.0.1",
+    "mocha": "^10.8.2",
+    "mocha-junit-reporter": "^2.2.1",
+    "mochawesome": "^7.1.3",
+    "mysql2": "^3.11.5",
+    "selenium-webdriver": "^4.27.0",
+    "webdriverio": "^8.40.7"
+  },
+  "devDependencies": {
+    "appium-uiautomator2-driver": "^3.9.2"
+  }
+}
