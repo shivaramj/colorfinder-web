@@ -15,9 +15,7 @@ class AppShellPage extends BasePage {
     await this.open('/app/home');
     const btn = By.xpath(`//button[.//h2[normalize-space()="${title}"]]`);
     const el = await this.waitVisible(btn);
-    await this.driver.executeScript('arguments[0].scrollIntoView({block:"center"});', el);
-    await this.driver.sleep(150);
-    await el.click();
+    await this.driver.executeScript('arguments[0].scrollIntoView({block:"center"}); arguments[0].click();', el);
   }
 }
 

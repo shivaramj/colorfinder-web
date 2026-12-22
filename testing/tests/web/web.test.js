@@ -351,26 +351,26 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-055: Color Lookup exact search finds "100 Mph"', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.clear();
-    await input.sendKeys('100 Mph', Key.ENTER);
-    await driver.sleep(400);
+    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '100 Mph');
+    await shell.click(By.css('button[aria-label="Search color"]'));
+    await shell.waitForText('100 Mph');
     const text = await shell.getBodyText();
     expect(text).to.include('100 Mph').and.include('#C93F38');
   });
 
   it('WEB-056: Color Lookup hex search #191970 shows Custom Color', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.clear();
-    await input.sendKeys('#191970', Key.ENTER);
-    await driver.sleep(300);
+    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#191970');
+    await shell.click(By.css('button[aria-label="Search color"]'));
+    await shell.waitForText('Custom Color');
     expect(await shell.getBodyText()).to.include('Custom Color');
   });
 
   it('WEB-057: Color Lookup unknown query shows "Not found"', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.clear();
-    await input.sendKeys('zzzznotacolor999', Key.ENTER);
-    await driver.sleep(400);
+    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, 'zzzznotacolor999');
+    await shell.click(By.css('button[aria-label="Search color"]'));
+    await shell.waitForText('Not found');
     expect(await shell.getBodyText()).to.include('Not found');
   });
 
@@ -503,11 +503,8 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
     const fileInput = await driver.findElement(By.css('input[type="file"]'));
     await fileInput.sendKeys(samplePng);
     await driver.sleep(400);
-    const saveBtn = await shell.waitVisible(By.xpath('//button[contains(.,"Save")]'));
-    await driver.executeScript('arguments[0].scrollIntoView({block:"center"});', saveBtn);
-    await driver.sleep(150);
-    await saveBtn.click();
-    await driver.sleep(200);
+    await shell.click(By.xpath('//button[contains(.,"Save")]'));
+    await shell.waitForText('Color saved');
     expect(await shell.getBodyText()).to.include('Color saved');
   });
 
