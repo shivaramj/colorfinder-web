@@ -27,7 +27,7 @@ jobs:
       - name: Install testing dependencies and UiAutomator2
         working-directory: testing
         run: |
-          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+          npm ci || { echo "::warning::package-lock.json is out of sync, using npm install"; npm install --no-audit --no-fund; }
           npx appium driver list --installed 2>&1 | grep -q uiautomator2 || npx appium driver install uiautomator2@3.9.2
 
       - name: Enable KVM
