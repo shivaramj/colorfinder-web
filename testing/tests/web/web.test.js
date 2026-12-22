@@ -507,7 +507,10 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
     const fileInput = await driver.findElement(By.css('input[type="file"]'));
     await fileInput.sendKeys(samplePng);
     await driver.sleep(400);
-    await shell.click(By.xpath('//button[contains(.,"Save")]'));
+    const saveBtn = await shell.waitVisible(By.xpath('//button[contains(.,"Save")]'));
+    await driver.executeScript('arguments[0].scrollIntoView({block:"center"});', saveBtn);
+    await driver.sleep(150);
+    await saveBtn.click();
     await driver.sleep(200);
     expect(await shell.getBodyText()).to.include('Color saved');
   });

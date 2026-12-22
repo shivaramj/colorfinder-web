@@ -1,3 +1,4 @@
+const fs = require('fs');
 const path = require('path');
 require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
 
@@ -35,7 +36,9 @@ const config = {
     root: path.resolve(__dirname, '..'),
     webRoot: path.resolve(__dirname, '../..'),
     androidRoot: 'C:\\Users\\Shivaram\\Downloads\\app\\shiva app\\shiva app\\colorfinder2\\colorfinder2',
-    phpBackendSrc: 'C:\\xampp\\htdocs\\colorfinder2',
+    phpBackendSrc: fs.existsSync('C:\\xampp\\htdocs\\colorfinder2')
+      ? 'C:\\xampp\\htdocs\\colorfinder2'
+      : path.resolve(__dirname, '../../php-backend'),
     phpBackendIsolated: path.resolve(__dirname, '../.tmp_php_backend'),
     reports: path.resolve(__dirname, '../reports'),
     screenshotsWeb: path.resolve(__dirname, '../reports/screenshots/web'),

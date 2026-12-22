@@ -24,14 +24,29 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: pdo_mysql
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Python ML dependencies
+        working-directory: backend
+        run: pip install -r requirements.txt
       - name: Install testing dependencies
         working-directory: testing
         run: npm ci || npm install
-      - name: Seed & run API tests
-        working-directory: testing
+      - name: Seed DB & start PHP + FastAPI backends
+        env:
+          API_BASE_URL: http://127.0.0.1:8088
+          ML_API_BASE_URL: http://127.0.0.1:8000
         run: |
-          npm run seed
-          npm run test:api
+          cd testing && npm run seed && cd ..
+          php -S 127.0.0.1:8088 -t php-backend &
+          cd backend && uvicorn main:app --host 127.0.0.1 --port 8000 &
+          sleep 4
+          cd ../testing && npm run test:api
       - name: Upload API reports
         if: always()
         uses: actions/upload-artifact@v4
