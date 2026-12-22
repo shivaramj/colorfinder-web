@@ -31,12 +31,23 @@ class BasePage {
     await this.driver.wait(async () => (await this.driver.getCurrentUrl()).includes(part), timeout);
   }
 
+  async setInputValue(el, text) {
+    await this.driver.executeScript(
+      `const el = arguments[0], val = arguments[1];
+       const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
+       setter.call(el, val);
+       el.dispatchEvent(new Event('input', { bubbles: true }));`,
+      el,
+      String(text)
+    );
+  }
+
   async type(locator, text, clearFirst = true) {
     const el = await this.waitVisible(locator);
     if (clearFirst) {
-      await el.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE);
+      await this.setInputValue(el, '');
     }
-    await el.sendKeys(text);
+    await this.setInputValue(el, text);
     return el;
   }
 

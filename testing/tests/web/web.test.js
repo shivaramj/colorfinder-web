@@ -217,8 +217,8 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-032: Shade Generator updates swatches on valid HEX input', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#FF0000');
-    await driver.sleep(200);
+    await shell.setInputValue(input, '#FF0000');
+    await shell.waitForText('#ff0000');
     expect(await shell.getBodyText()).to.include('#ff0000');
   });
 
@@ -338,8 +338,8 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-053: Color Name Finder identifies Red for #FF0000', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#FF0000');
-    await driver.sleep(200);
+    await shell.setInputValue(input, '#FF0000');
+    await shell.waitForText('Red');
     expect(await shell.getBodyText()).to.include('Red');
   });
 
@@ -351,7 +351,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-055: Color Lookup exact search finds "100 Mph"', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '100 Mph');
+    await shell.setInputValue(input, '100 Mph');
     await shell.click(By.css('button[aria-label="Search color"]'));
     await shell.waitForText('100 Mph');
     const text = await shell.getBodyText();
@@ -360,7 +360,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-056: Color Lookup hex search #191970 shows Custom Color', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#191970');
+    await shell.setInputValue(input, '#191970');
     await shell.click(By.css('button[aria-label="Search color"]'));
     await shell.waitForText('Custom Color');
     expect(await shell.getBodyText()).to.include('Custom Color');
@@ -368,7 +368,7 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-057: Color Lookup unknown query shows "Not found"', async () => {
     const input = await driver.findElement(By.css('input[type="text"]'));
-    await input.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, 'zzzznotacolor999');
+    await shell.setInputValue(input, 'zzzznotacolor999');
     await shell.click(By.css('button[aria-label="Search color"]'));
     await shell.waitForText('Not found');
     expect(await shell.getBodyText()).to.include('Not found');
@@ -413,9 +413,9 @@ describe('Web Functional Suite (WEB-005 to WEB-084)', () => {
 
   it('WEB-064: Contrast Checker shows Fail for identical fg/bg', async () => {
     const inputs = await driver.findElements(By.css('input[type="text"]'));
-    await inputs[0].sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#888888');
-    await inputs[1].sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE, '#888888');
-    await driver.sleep(200);
+    await shell.setInputValue(inputs[0], '#888888');
+    await shell.setInputValue(inputs[1], '#888888');
+    await shell.waitForText('Fail Normal');
     expect(await shell.getBodyText()).to.include('Fail Normal');
   });
 
