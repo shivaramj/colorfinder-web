@@ -1,0 +1,3461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Color Finder — Master Test Report</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0b0b0e; color: #f8fafc; margin: 0; padding: 32px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .card { background: #141418; border: 1px solid #27272a; border-radius: 14px; padding: 16px; }
+    .label { font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.08em; }
+    .val { font-size: 28px; font-weight: 700; margin-top: 6px; }
+    table { width: 100%; border-collapse: collapse; background: #141418; border-radius: 12px; overflow: hidden; }
+    th, td { padding: 10px 14px; border-bottom: 1px solid #27272a; text-align: left; font-size: 13px; }
+    th { background: #1e293b; color: #e2e8f0; }
+    .badge { padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+    .passed { background: #14532d; color: #86efac; }
+    .failed { background: #7f1d1d; color: #fca5a5; }
+    .blocked { background: #713f12; color: #fde047; }
+    .skipped { background: #7c2d12; color: #fdba74; }
+  </style>
+</head>
+<body>
+  <h1>Color Finder — Master Software Test Report</h1>
+  <p style="color:#94a3b8">Generated: 2026-12-22T06:59:09.658Z</p>
+  <div class="cards">
+    <div class="card"><div class="label">Unique Designed</div><div class="val">428</div></div>
+    <div class="card"><div class="label">Executed</div><div class="val">350</div></div>
+    <div class="card"><div class="label">Passed</div><div class="val" style="color:#4ade80">350</div></div>
+    <div class="card"><div class="label">Failed</div><div class="val" style="color:#f87171">0</div></div>
+    <div class="card"><div class="label">Blocked</div><div class="val" style="color:#facc15">78</div></div>
+    <div class="card"><div class="label">Pass Rate</div><div class="val">100%</div></div>
+  </div>
+  <table>
+    <thead><tr><th>ID</th><th>Category</th><th>Scenario</th><th>Status</th><th>Duration</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><code>API-004</code></td>
+        <td>Backend API</td>
+        <td>API-004: Login succeeds with valid seeded credentials (lex@gmail.com)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>325 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-005</code></td>
+        <td>Backend API</td>
+        <td>API-005: Login response omits password_hash</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>152 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-006</code></td>
+        <td>Backend API</td>
+        <td>API-006: Login fails with HTTP 401 for wrong password</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>119 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-007</code></td>
+        <td>Backend API</td>
+        <td>API-007: Login fails with HTTP 401 for unknown email</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>22 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-008</code></td>
+        <td>Backend API</td>
+        <td>API-008: Login fails with HTTP 400 when email is missing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>20 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-009</code></td>
+        <td>Backend API</td>
+        <td>API-009: Login fails with HTTP 400 when password is missing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>17 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-010</code></td>
+        <td>Backend API</td>
+        <td>API-010: Login fails with HTTP 400 for empty JSON body</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>23 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-011</code></td>
+        <td>Backend API</td>
+        <td>API-011: Login accepts form-urlencoded content type</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>143 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-012</code></td>
+        <td>Backend API</td>
+        <td>API-012: Login trims leading/trailing whitespace on email</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>157 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-013</code></td>
+        <td>Backend API</td>
+        <td>API-013: Login handles CORS OPTIONS preflight with 204</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>18 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-014</code></td>
+        <td>Backend API</td>
+        <td>API-014: Login response Content-Type is application/json</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>130 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-015</code></td>
+        <td>Backend API</td>
+        <td>API-015: Signup creates a new synthetic user</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>164 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-016</code></td>
+        <td>Backend API</td>
+        <td>API-016: Signup rejects duplicate email with HTTP 409</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>27 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-017</code></td>
+        <td>Backend API</td>
+        <td>API-017: Signup rejects invalid email format with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>18 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-018</code></td>
+        <td>Backend API</td>
+        <td>API-018: Signup rejects missing email with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-019</code></td>
+        <td>Backend API</td>
+        <td>API-019: Signup rejects missing password with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>16 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-020</code></td>
+        <td>Backend API</td>
+        <td>API-020: Signup works with optional name omitted</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>128 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-021</code></td>
+        <td>Backend API</td>
+        <td>API-021: Newly registered user can immediately log in</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>123 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-022</code></td>
+        <td>Backend API</td>
+        <td>API-022: Signup rejects empty body with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>11 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-023</code></td>
+        <td>Backend API</td>
+        <td>API-023: Signup returns numeric or string insert id</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>150 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-024</code></td>
+        <td>Backend API</td>
+        <td>API-024: Signup handles form-urlencoded input</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>153 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-025</code></td>
+        <td>Backend API</td>
+        <td>API-025: Forgot password succeeds for existing user</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>161 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-026</code></td>
+        <td>Backend API</td>
+        <td>API-026: Login works with newly reset password</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>121 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-027</code></td>
+        <td>Backend API</td>
+        <td>API-027: Old password fails after password reset</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>145 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-028</code></td>
+        <td>Backend API</td>
+        <td>API-028: Forgot password returns HTTP 404 for unknown email</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>42 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-029</code></td>
+        <td>Backend API</td>
+        <td>API-029: Forgot password rejects password shorter than 6 chars with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-030</code></td>
+        <td>Backend API</td>
+        <td>API-030: Forgot password rejects invalid email format with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-031</code></td>
+        <td>Backend API</td>
+        <td>API-031: Forgot password rejects missing email with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>19 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-032</code></td>
+        <td>Backend API</td>
+        <td>API-032: Forgot password rejects missing new_password with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-033</code></td>
+        <td>Backend API</td>
+        <td>API-033: Forgot password accepts exact 6-character password boundary</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>153 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-034</code></td>
+        <td>Backend API</td>
+        <td>API-034: Forgot password handles OPTIONS preflight with 204</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>16 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-035</code></td>
+        <td>Backend API</td>
+        <td>API-035: save_color accepts valid #RRGGBB hex and custom time</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>36 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-036</code></td>
+        <td>Backend API</td>
+        <td>API-036: save_color normalizes lowercase hex without # to uppercase #RRGGBB</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>22 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-037</code></td>
+        <td>Backend API</td>
+        <td>API-037: save_color auto-generates time when omitted</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>35 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-038</code></td>
+        <td>Backend API</td>
+        <td>API-038: save_color rejects missing hex with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>18 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-039</code></td>
+        <td>Backend API</td>
+        <td>API-039: save_color rejects 3-char hex #FFF with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-040</code></td>
+        <td>Backend API</td>
+        <td>API-040: save_color rejects non-hex characters #GGGGGG with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-041</code></td>
+        <td>Backend API</td>
+        <td>API-041: save_color rejects 7-char hex #1234567 with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-042</code></td>
+        <td>Backend API</td>
+        <td>API-042: get_colors returns newly saved color first (ORDER BY id DESC)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>38 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-043</code></td>
+        <td>Backend API</td>
+        <td>API-043: get_colors items include id, hex, and time fields</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>23 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-044</code></td>
+        <td>Backend API</td>
+        <td>API-044: save_color accepts form-urlencoded payload</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>24 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-045</code></td>
+        <td>Backend API</td>
+        <td>API-045: upload_ui accepts multipart image upload</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>82 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-046</code></td>
+        <td>Backend API</td>
+        <td>API-046: upload_ui accepts base64 JSON image upload</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>49 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-047</code></td>
+        <td>Backend API</td>
+        <td>API-047: upload_ui rejects missing image with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>24 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-048</code></td>
+        <td>Backend API</td>
+        <td>API-048: upload_ui defaults score to 0.0 when omitted</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>48 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-049</code></td>
+        <td>Backend API</td>
+        <td>API-049: get_ui_images returns recently uploaded image at top</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>30 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-050</code></td>
+        <td>Backend API</td>
+        <td>API-050: get_ui_images builds full HTTP URLs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>19 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-051</code></td>
+        <td>Backend API</td>
+        <td>API-051: upload_ui rejects invalid base64 payload gracefully</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>37 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-052</code></td>
+        <td>Backend API</td>
+        <td>API-052: upload_ui response includes generated filename and date</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>47 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-053</code></td>
+        <td>Backend API</td>
+        <td>API-053: get_ui_images responds under 500ms locally</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>27 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-054</code></td>
+        <td>Backend API</td>
+        <td>API-054: get_colors responds under 500ms locally</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>19 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-055</code></td>
+        <td>Backend API</td>
+        <td>API-055: lookup_color rejects missing hex parameter with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-056</code></td>
+        <td>Backend API</td>
+        <td>API-056: lookup_color rejects invalid hex with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-057</code></td>
+        <td>Backend API</td>
+        <td>API-057: lookup_color rejects short hex with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>16 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-058</code></td>
+        <td>Backend API</td>
+        <td>API-058: lookup_color handles valid 6-char hex without #</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>95 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-059</code></td>
+        <td>Backend API</td>
+        <td>API-059: lookup_color handles valid 6-char hex with URL-encoded #</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>65 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-060</code></td>
+        <td>Backend API</td>
+        <td>API-060: lookup_color handles lowercase hex</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>65 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-061</code></td>
+        <td>Backend API</td>
+        <td>API-061: lookup_color returns JSON content-type</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>64 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-062</code></td>
+        <td>Backend API</td>
+        <td>API-062: lookup_color handles OPTIONS preflight with 204</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-063</code></td>
+        <td>Backend API</td>
+        <td>API-063: get_colors handles OPTIONS preflight with 204</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>14 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-064</code></td>
+        <td>Backend API</td>
+        <td>API-064: get_ui_images handles OPTIONS preflight with 204</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-065</code></td>
+        <td>Backend API</td>
+        <td>API-065: FastAPI /health returns model_path ui_score_model.tflite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>75 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-066</code></td>
+        <td>Backend API</td>
+        <td>API-066: FastAPI POST /api/ui-score returns 0-100 float score for PNG</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>196 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-067</code></td>
+        <td>Backend API</td>
+        <td>API-067: FastAPI POST /api/ui-score rejects missing file with 422</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-068</code></td>
+        <td>Backend API</td>
+        <td>API-068: FastAPI POST /api/ui-score rejects invalid non-image file with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-069</code></td>
+        <td>Backend API</td>
+        <td>API-069: FastAPI POST /api/ui-score rejects empty 0-byte file with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>9 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-070</code></td>
+        <td>Backend API</td>
+        <td>API-070: FastAPI /api/ui-score returns deterministic score for identical image</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>157 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-071</code></td>
+        <td>Backend API</td>
+        <td>API-071: FastAPI /api/ui-score includes CORS headers</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-072</code></td>
+        <td>Backend API</td>
+        <td>API-072: FastAPI /api/ui-score responds within 3000ms</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>54 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-001</code></td>
+        <td>Backend API</td>
+        <td>API-001: PHP backend get_colors endpoint responds HTTP 200 with JSON</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-002</code></td>
+        <td>Backend API</td>
+        <td>API-002: PHP backend get_ui_images endpoint responds HTTP 200 with JSON</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>18 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>API-003</code></td>
+        <td>Backend API</td>
+        <td>API-003: FastAPI ML /health endpoint reports model loaded</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-001</code></td>
+        <td>Database</td>
+        <td>DB-001: Connects successfully to isolated colorfinder_test database</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-002</code></td>
+        <td>Database</td>
+        <td>DB-002: Required table "users" exists</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>8 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-003</code></td>
+        <td>Database</td>
+        <td>DB-003: Required table "colors" exists</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>4 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-004</code></td>
+        <td>Database</td>
+        <td>DB-004: Required table "uploaded_images" exists</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>5 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-005</code></td>
+        <td>Database</td>
+        <td>DB-005: users table has primary key on id</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>51 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-006</code></td>
+        <td>Database</td>
+        <td>DB-006: users table enforces UNIQUE constraint on email</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>23 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-007</code></td>
+        <td>Database</td>
+        <td>DB-007: users table enforces NOT NULL on password_hash</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-008</code></td>
+        <td>Database</td>
+        <td>DB-008: users table allows NULL on name</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>22 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-009</code></td>
+        <td>Database</td>
+        <td>DB-009: colors table enforces varchar(7) on hex</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-010</code></td>
+        <td>Database</td>
+        <td>DB-010: uploaded_images table has float score column</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>23 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-011</code></td>
+        <td>Database</td>
+        <td>DB-011: Seeded test user lex@gmail.com exists in users table</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>5 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-012</code></td>
+        <td>Database</td>
+        <td>DB-012: Duplicate email insertion throws ER_DUP_ENTRY</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-013</code></td>
+        <td>Database</td>
+        <td>DB-013: Insert and retrieve synthetic color record</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>9 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-014</code></td>
+        <td>Database</td>
+        <td>DB-014: Update synthetic color record</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>11 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-015</code></td>
+        <td>Database</td>
+        <td>DB-015: Delete synthetic color record</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>10 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-016</code></td>
+        <td>Database</td>
+        <td>DB-016: Transaction commit persists color record</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>8 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-017</code></td>
+        <td>Database</td>
+        <td>DB-017: Transaction rollback reverts uncommitted color record</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>8 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-018</code></td>
+        <td>Database</td>
+        <td>DB-018: Insert and retrieve uploaded_images record with user_id</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-019</code></td>
+        <td>Database</td>
+        <td>DB-019: Update uploaded_images score</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>10 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-020</code></td>
+        <td>Database</td>
+        <td>DB-020: Delete uploaded_images record</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>8 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-021</code></td>
+        <td>Database</td>
+        <td>DB-021: Charset of colors table is utf8mb4</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>9 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-022</code></td>
+        <td>Database</td>
+        <td>DB-022: Charset of users table is utf8mb4</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-023</code></td>
+        <td>Database</td>
+        <td>DB-023: Seeded colors count is at least 3</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>4 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-024</code></td>
+        <td>Database</td>
+        <td>DB-024: Ordering colors by id DESC returns newest first</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-025</code></td>
+        <td>Database</td>
+        <td>DB-025: Logical join between uploaded_images.user_id and users.id resolves cleanly</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>4 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>DB-026</code></td>
+        <td>Database</td>
+        <td>DB-026: NOT NULL violation on colors.hex is rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-001</code></td>
+        <td>Validation</td>
+        <td>VAL-001: Empty email on login</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>77 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-002</code></td>
+        <td>Validation</td>
+        <td>VAL-002: Null email on login</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>26 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-003</code></td>
+        <td>Validation</td>
+        <td>VAL-003: Whitespace-only email on login</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-004</code></td>
+        <td>Validation</td>
+        <td>VAL-004: Empty password on login</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>19 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-005</code></td>
+        <td>Validation</td>
+        <td>VAL-005: Null password on login</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>19 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-006</code></td>
+        <td>Validation</td>
+        <td>VAL-006: Invalid email missing @ on signup</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>18 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-007</code></td>
+        <td>Validation</td>
+        <td>VAL-007: Invalid email missing domain on signup</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>20 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-008</code></td>
+        <td>Validation</td>
+        <td>VAL-008: Invalid email with spaces on signup</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>20 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-009</code></td>
+        <td>Validation</td>
+        <td>VAL-009: Unicode / Tamil name accepted on signup</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>133 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-010</code></td>
+        <td>Validation</td>
+        <td>VAL-010: Uppercase email handled on signup</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>129 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-011</code></td>
+        <td>Validation</td>
+        <td>VAL-011: Forgot password length 5 (below min 6) rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-012</code></td>
+        <td>Validation</td>
+        <td>VAL-012: Forgot password length 1 rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-013</code></td>
+        <td>Validation</td>
+        <td>VAL-013: Forgot password empty string rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-014</code></td>
+        <td>Validation</td>
+        <td>VAL-014: Forgot password invalid email rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-015</code></td>
+        <td>Validation</td>
+        <td>VAL-015: save_color empty hex rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>14 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-016</code></td>
+        <td>Validation</td>
+        <td>VAL-016: save_color null hex rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-017</code></td>
+        <td>Validation</td>
+        <td>VAL-017: save_color 0-length # only rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>14 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-018</code></td>
+        <td>Validation</td>
+        <td>VAL-018: save_color 5-char hex #12345 rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>14 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-019</code></td>
+        <td>Validation</td>
+        <td>VAL-019: save_color 8-char ARGB #FF123456 rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-020</code></td>
+        <td>Validation</td>
+        <td>VAL-020: save_color boundary #000000 accepted</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>22 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-021</code></td>
+        <td>Validation</td>
+        <td>VAL-021: save_color boundary #FFFFFF accepted</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-022</code></td>
+        <td>Validation</td>
+        <td>VAL-022: save_color leading/trailing spaces trimmed & accepted</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>20 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-023</code></td>
+        <td>Validation</td>
+        <td>VAL-023: save_color negative number rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-024</code></td>
+        <td>Validation</td>
+        <td>VAL-024: save_color decimal number rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-025</code></td>
+        <td>Validation</td>
+        <td>VAL-025: save_color zero string rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-026</code></td>
+        <td>Validation</td>
+        <td>VAL-026: lookup_color empty query rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-027</code></td>
+        <td>Validation</td>
+        <td>VAL-027: lookup_color 5 chars rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-028</code></td>
+        <td>Validation</td>
+        <td>VAL-028: lookup_color 7 chars rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>11 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-029</code></td>
+        <td>Validation</td>
+        <td>VAL-029: lookup_color non-hex symbols rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>11 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-030</code></td>
+        <td>Validation</td>
+        <td>VAL-030: upload_ui empty JSON rejected</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>19 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-031</code></td>
+        <td>Validation</td>
+        <td>VAL-031: upload_ui negative score clamped/stored as float</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>27 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>VAL-032</code></td>
+        <td>Validation</td>
+        <td>VAL-032: upload_ui decimal score stored accurately</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>26 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-001</code></td>
+        <td>Authentication</td>
+        <td>AUTH-001: Synthetic test user lex@gmail.com logs in successfully</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>167 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-002</code></td>
+        <td>Authentication</td>
+        <td>AUTH-002: Synthetic admin test account logs in successfully</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>132 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-003</code></td>
+        <td>Authentication</td>
+        <td>AUTH-003: Invalid password rejected with 401</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>130 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-004</code></td>
+        <td>Authentication</td>
+        <td>AUTH-004: Empty credentials rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-005</code></td>
+        <td>Authentication</td>
+        <td>AUTH-005: Registration creates hashed password in DB (never plaintext)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>188 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-006</code></td>
+        <td>Authentication</td>
+        <td>AUTH-006: Duplicate registration prevented</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-007</code></td>
+        <td>Authentication</td>
+        <td>AUTH-007: Login fails for unregistered email</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-008</code></td>
+        <td>Authentication</td>
+        <td>AUTH-008: Password reset enforces 6-char minimum</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-009</code></td>
+        <td>Authentication</td>
+        <td>AUTH-009: Password reset updates hash in database</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>146 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-010</code></td>
+        <td>Authentication</td>
+        <td>AUTH-010: Login succeeds with updated password after reset</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>113 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-011</code></td>
+        <td>Authentication</td>
+        <td>AUTH-011: Login rejects previous password after reset</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>120 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-012</code></td>
+        <td>Authentication</td>
+        <td>AUTH-012: Login response never leaks password_hash</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>122 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-013</code></td>
+        <td>Authentication</td>
+        <td>AUTH-013: Forgot password rejects non-existent user with 404</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>20 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-014</code></td>
+        <td>Authentication</td>
+        <td>AUTH-014: Case-sensitive password check rejects wrong casing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>121 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-015</code></td>
+        <td>Authentication</td>
+        <td>AUTH-015: User object returned by login contains id, email, name, created_at</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>121 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-016</code></td>
+        <td>Authentication</td>
+        <td>AUTH-016: Signup rejects malformed email</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-017</code></td>
+        <td>Authentication</td>
+        <td>AUTH-017: Legacy plaintext password in DB upgrades to bcrypt on login</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>135 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-018</code></td>
+        <td>Authentication</td>
+        <td>AUTH-018: Web AppContext stores user session in localStorage key cf_user_prefs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-019</code></td>
+        <td>Authentication</td>
+        <td>AUTH-019: Android LoginActivity stores user session in USER_PREFS SharedPreferences</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>4 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-020</code></td>
+        <td>Authentication</td>
+        <td>AUTH-020: Android ProfileActivity clears activity stack on logout</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-021</code></td>
+        <td>Authentication</td>
+        <td>AUTH-021: Web ProfilePage clears user session on logout</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AUTH-022</code></td>
+        <td>Authentication</td>
+        <td>AUTH-022: Documented gap check — PHP backend endpoints do not require bearer token (sessionless)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-001</code></td>
+        <td>Integration</td>
+        <td>INT-001: Register synthetic user via API and verify user record in MySQL</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>173 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-002</code></td>
+        <td>Integration</td>
+        <td>INT-002: Login via API with newly created user succeeds across platforms</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>121 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-003</code></td>
+        <td>Integration</td>
+        <td>INT-003: Save color via API and verify persistence in MySQL colors table</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>64 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-004</code></td>
+        <td>Integration</td>
+        <td>INT-004: Saved color appears in get_colors.php response</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-005</code></td>
+        <td>Integration</td>
+        <td>INT-005: ML TFLite score feeds directly into PHP upload_ui.php and MySQL</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>110 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-006</code></td>
+        <td>Integration</td>
+        <td>INT-006: Uploaded image appears in get_ui_images.php feed</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>22 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-007</code></td>
+        <td>Integration</td>
+        <td>INT-007: Password reset via API updates login capability immediately</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>242 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-008</code></td>
+        <td>Integration</td>
+        <td>INT-008: Delete disposable color in DB and verify get_colors.php reflects removal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>39 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-009</code></td>
+        <td>Integration</td>
+        <td>INT-009: Web color_lookup.json and Android color_lookup.json share identical schema</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>93 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-010</code></td>
+        <td>Integration</td>
+        <td>INT-010: Web and Android share identical TFLite model weights (ui_score_model.tflite)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-011</code></td>
+        <td>Integration</td>
+        <td>INT-011: Shade Generator factors (90,70,50,30,10) match between Web and Android</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-012</code></td>
+        <td>Integration</td>
+        <td>INT-012: Color Harmony 6 modes match between Web and Android</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>4 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-013</code></td>
+        <td>Integration</td>
+        <td>INT-013: Color Blindness 3 matrices (Protanopia, Deuteranopia, Tritanopia) match</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-014</code></td>
+        <td>Integration</td>
+        <td>INT-014: Contrast Checker WCAG thresholds (4.5, 3.0) match between Web and Android</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-015</code></td>
+        <td>Integration</td>
+        <td>INT-015: Palette Templates 5 curated themes match between Web and Android</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-016</code></td>
+        <td>Integration</td>
+        <td>INT-016: Color Converter outputs HEX, RGB, HSL, CMYK on both platforms</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-017</code></td>
+        <td>Integration</td>
+        <td>INT-017: Vite dev proxy routes /api to FastAPI :8000</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-018</code></td>
+        <td>Integration</td>
+        <td>INT-018: Multiple rapid color saves preserve strict DESC order in API & DB</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>66 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-019</code></td>
+        <td>Integration</td>
+        <td>INT-019: Uploaded file exists physically in isolated backend uploads/ui_images/</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>16 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-020</code></td>
+        <td>Integration</td>
+        <td>INT-020: Seeded user lex@gmail.com exists in DB and authenticates via PHP API</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>141 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-021</code></td>
+        <td>Integration</td>
+        <td>INT-021: Cross-platform color sync roundtrip (#112233)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-022</code></td>
+        <td>Integration</td>
+        <td>INT-022: Cross-platform color sync roundtrip (#223344)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>20 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-023</code></td>
+        <td>Integration</td>
+        <td>INT-023: Cross-platform color sync roundtrip (#334455)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-024</code></td>
+        <td>Integration</td>
+        <td>INT-024: Cross-platform color sync roundtrip (#445566)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>20 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-025</code></td>
+        <td>Integration</td>
+        <td>INT-025: Cross-platform color sync roundtrip (#556677)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>23 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-026</code></td>
+        <td>Integration</td>
+        <td>INT-026: Cross-platform color sync roundtrip (#667788)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>32 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-027</code></td>
+        <td>Integration</td>
+        <td>INT-027: Cross-platform color sync roundtrip (#778899)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>24 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-028</code></td>
+        <td>Integration</td>
+        <td>INT-028: Cross-platform color sync roundtrip (#8899AA)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>21 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-029</code></td>
+        <td>Integration</td>
+        <td>INT-029: Cross-platform color sync roundtrip (#99AABB)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>19 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>INT-030</code></td>
+        <td>Integration</td>
+        <td>INT-030: Cross-platform color sync roundtrip (#AABBCC)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>19 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-001</code></td>
+        <td>Security</td>
+        <td>SEC-001: PHP login uses prepared statements (PDO::prepare) to prevent SQL injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>5 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-002</code></td>
+        <td>Security</td>
+        <td>SEC-002: PHP signup uses prepared statements (PDO::prepare)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-003</code></td>
+        <td>Security</td>
+        <td>SEC-003: PHP forgot_password uses prepared statements (PDO::prepare)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-004</code></td>
+        <td>Security</td>
+        <td>SEC-004: PHP save_color uses prepared statements (PDO::prepare)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-005</code></td>
+        <td>Security</td>
+        <td>SEC-005: PHP upload_ui uses prepared statements (PDO::prepare)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-006</code></td>
+        <td>Security</td>
+        <td>SEC-006: Passwords hashed with PHP PASSWORD_DEFAULT (bcrypt)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-007</code></td>
+        <td>Security</td>
+        <td>SEC-007: Login unsets password_hash before returning JSON</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-008</code></td>
+        <td>Security</td>
+        <td>SEC-008: SQL injection payload in login email safely rejected with 401</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>102 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-009</code></td>
+        <td>Security</td>
+        <td>SEC-009: Invalid hex XSS payload rejected by save_color.php</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>18 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-010</code></td>
+        <td>Security</td>
+        <td>SEC-010: Path traversal in upload_ui filename neutralized via basename + random_bytes</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-011</code></td>
+        <td>Security</td>
+        <td>SEC-011: Review DB config for empty root password (finding documented)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>35 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-012</code></td>
+        <td>Security</td>
+        <td>SEC-012: Review CORS wildcard policy in config.php (finding documented)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-013</code></td>
+        <td>Security</td>
+        <td>SEC-013: Review PHP API endpoints for missing session/JWT auth middleware</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-014</code></td>
+        <td>Security</td>
+        <td>SEC-014: Review forgot_password.php for missing OTP/email token verification</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-015</code></td>
+        <td>Security</td>
+        <td>SEC-015: Review upload_ui.php for MIME/extension allowlist validation</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-016</code></td>
+        <td>Security</td>
+        <td>SEC-016: Review Android ApiClient.java for cleartext HTTP usage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-017</code></td>
+        <td>Security</td>
+        <td>SEC-017: Review Android Manifest for allowBackup flag</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-018</code></td>
+        <td>Security</td>
+        <td>SEC-018: Review Android local.properties for exposed secrets</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-019</code></td>
+        <td>Security</td>
+        <td>SEC-019: Review Web frontend source for hardcoded private API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-020</code></td>
+        <td>Security</td>
+        <td>SEC-020: Review FastAPI backend/main.py for safe PIL image parsing & bounds clamping</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-021</code></td>
+        <td>Security</td>
+        <td>SEC-021: Review FastAPI backend/main.py for absence of eval/exec/shell injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-022</code></td>
+        <td>Security</td>
+        <td>SEC-022: Run npm audit on Web project dependencies</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>4810 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-023</code></td>
+        <td>Security</td>
+        <td>SEC-023: Verify testing/.gitignore excludes .env and reports/</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-024</code></td>
+        <td>Security</td>
+        <td>SEC-024: Verify PHP error disclosure check on malformed JSON input</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-025</code></td>
+        <td>Security</td>
+        <td>SEC-025: Verify FastAPI rejects oversized/corrupt payload cleanly with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>20 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-026</code></td>
+        <td>Security</td>
+        <td>SEC-026: Verify isolated test database is never production colorfinder</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-001</code></td>
+        <td>Performance</td>
+        <td>PERF-001: FastAPI /health baseline (1 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2163 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-002</code></td>
+        <td>Performance</td>
+        <td>PERF-002: FastAPI /health light concurrency (5 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2027 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-003</code></td>
+        <td>Performance</td>
+        <td>PERF-003: FastAPI /health moderate concurrency (10 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2038 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-004</code></td>
+        <td>Performance</td>
+        <td>PERF-004: PHP get_colors.php baseline (1 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2059 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-005</code></td>
+        <td>Performance</td>
+        <td>PERF-005: PHP get_colors.php concurrency (5 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2035 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-006</code></td>
+        <td>Performance</td>
+        <td>PERF-006: PHP get_colors.php burst (10 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2044 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-007</code></td>
+        <td>Performance</td>
+        <td>PERF-007: PHP get_ui_images.php baseline (1 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2061 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-008</code></td>
+        <td>Performance</td>
+        <td>PERF-008: PHP get_ui_images.php concurrency (5 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2047 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-009</code></td>
+        <td>Performance</td>
+        <td>PERF-009: PHP lookup_color.php valid hex (1 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2036 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-010</code></td>
+        <td>Performance</td>
+        <td>PERF-010: PHP lookup_color.php concurrent (3 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2033 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-011</code></td>
+        <td>Performance</td>
+        <td>PERF-011: PHP login.php POST load (2 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2056 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-012</code></td>
+        <td>Performance</td>
+        <td>PERF-012: PHP save_color.php POST load (2 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2044 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-013</code></td>
+        <td>Performance</td>
+        <td>PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2023 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-014</code></td>
+        <td>Performance</td>
+        <td>PERF-014: Web Vite root concurrent load (10 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2029 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-015</code></td>
+        <td>Performance</td>
+        <td>PERF-015: Web color_lookup.json large payload transfer (2 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2062 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>PERF-016</code></td>
+        <td>Performance</td>
+        <td>PERF-016: Recovery check: FastAPI /health after workload (1 conn, 2s)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2016 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-001</code></td>
+        <td>Reliability</td>
+        <td>REL-001: Browser refresh preserves logged-in user session in localStorage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1883 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-002</code></td>
+        <td>Reliability</td>
+        <td>REL-002: Browser back and forward navigation works across tool routes</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1370 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-003</code></td>
+        <td>Reliability</td>
+        <td>REL-003: Unknown route redirects gracefully to Splash (no crash/404 white screen)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>518 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-004</code></td>
+        <td>Reliability</td>
+        <td>REL-004: Controlled API timeout handling with Axios timeout=50ms throws cleanly</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>71 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-005</code></td>
+        <td>Reliability</td>
+        <td>REL-005: Unreachable ML backend falls back gracefully in UI Score without crash</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1961 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-006</code></td>
+        <td>Reliability</td>
+        <td>REL-006: Invalid localStorage JSON in cf_user_prefs recovers without crashing app</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1001 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-007</code></td>
+        <td>Reliability</td>
+        <td>REL-007: PHP backend recovers cleanly after 400 error on next valid request</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>330 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-008</code></td>
+        <td>Reliability</td>
+        <td>REL-008: FastAPI ML backend recovers cleanly after corrupt image 400 error</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>386 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-009</code></td>
+        <td>Reliability</td>
+        <td>REL-009: Repeated color_lookup.json fetches return consistent 200 status</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>743 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-010</code></td>
+        <td>Reliability</td>
+        <td>REL-010: Duplicate color capture in Web UI does not crash Recent Colors</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>611 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-011</code></td>
+        <td>Reliability</td>
+        <td>REL-011: Android UiScoreActivity catches TFLite load exceptions safely</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>5 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>REL-012</code></td>
+        <td>Reliability</td>
+        <td>REL-012: PHP config.php includes SQLite fallback if MySQL is unavailable</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-001</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-001: ML /health reports model_loaded=true and ui_score_model.tflite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>63 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-002</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-002: Blue synthetic UI image scores within valid [0, 100] range</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>163 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-003</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-003: High-contrast white image scores deterministically</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>123 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-004</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-004: Dark-mode UI image (18,18,20) produces valid numeric score</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>68 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-005</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-005: Non-square portrait image (120x300) resizes to 224x224 cleanly</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>79 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-006</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-006: Non-square landscape image (400x180) resizes to 224x224 cleanly</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>63 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-007</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-007: Different color distributions produce distinct TFLite scores</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>117 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-008</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-008: Rejects empty upload with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>11 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-009</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-009: Rejects plain text file disguised as PNG with HTTP 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>8 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-010</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-010: Rejects missing multipart field with HTTP 422</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>10 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-011</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-011: Android labels.txt & nlp dictionary exist for offline NLP/classification</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AI-012</code></td>
+        <td>AI / TFLite</td>
+        <td>AI-012: TFLite model response includes model metadata field</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>48 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-001</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-001: Website launches and displays Splash screen title "Color Finder"</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3106 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-002</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-002: Page title includes Color Finder</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>36 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-003</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-003: Login route /login renders email, password, and Login button</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>731 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-004</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-004: Home dashboard /app/home renders all 8 color tools</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>949 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-005</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-005: Splash screen shows DESIGN SYSTEM TOOL subtitle</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1209 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-006</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-006: Splash screen shows version v2.0.1</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>50 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-007</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-007: Clicking Splash navigates immediately to /login</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>632 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-008</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-008: Bottom navigation bar renders 5 tabs on /app/home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>229 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-009</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-009: Bottom nav Picker tab navigates to /app/picker</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>543 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-010</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-010: Bottom nav UI Score tab navigates to /app/ui-score</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>711 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-011</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-011: Bottom nav Lookup tab navigates to /app/lookup</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>632 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-012</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-012: Bottom nav Profile tab navigates to /app/profile</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>598 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-013</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-013: Empty login submission shows validation toast</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>792 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-014</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-014: Login password visibility toggle switches input type</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>808 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-015</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-015: Login navigates to Sign Up via link</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>582 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-016</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-016: Login navigates to Forgot Password via link</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>760 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-017</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-017: Valid login with lex@gmail.com redirects to /app/home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1753 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-018</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-018: Profile displays logged-in user email lex@gmail.com</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>238 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-019</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-019: Profile Logout clears session and returns to /login</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>887 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-020</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-020: Sign Up page validates empty full name</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1093 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-021</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-021: Sign Up page validates empty email</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>969 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-022</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-022: Sign Up page validates mismatched passwords</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1502 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-023</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-023: Sign Up page validates short password (&lt;6 chars)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1054 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-024</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-024: Sign Up creates synthetic account and redirects to /app/home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3163 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-025</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-025: Forgot Password validates empty email</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>899 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-026</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-026: Forgot Password validates short password</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1225 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-027</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-027: Forgot Password resets and navigates to /login</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1017 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-028</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-028: Forgot Password Back to Login link works</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1330 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-029</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-029: Home displays all 8 tool cards</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>361 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-030</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-030: Opening Shade Generator navigates to /app/tools/shade-generator</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>943 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-031</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-031: Shade Generator renders 90%, 70%, 50%, 30%, 10% labels</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>54 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-032</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-032: Shade Generator updates swatches on valid HEX input</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>487 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-033</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-033: Shade Generator Randomize button generates new color</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>603 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-034</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-034: Clicking a shade card shows copy toast</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>587 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-035</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-035: Shade Generator Back button returns to Home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>613 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-036</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-036: Color Harmony opens from Home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>824 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-037</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-037: Color Harmony default Complementary displays PRIMARY and COMPLEMENTARY</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>80 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-038</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-038: Color Harmony Analogous chip displays 3 swatches</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>591 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-039</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-039: Color Harmony Triadic chip displays 3 swatches</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>567 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-040</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-040: Color Harmony Tetradic chip displays 4 swatches (ACCENT 3)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>650 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-041</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-041: Color Harmony Split-Comp chip works</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>624 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-042</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-042: Color Harmony Monochromatic chip works</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>616 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-043</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-043: Color Harmony swatch click copies hex</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>806 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-044</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-044: Color Converter opens from Home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>891 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-045</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-045: Color Converter displays HEX #13C8EC by default</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>77 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-046</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-046: Color Converter displays RGB section</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>90 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-047</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-047: Color Converter displays HSL section</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>62 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-048</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-048: Color Converter displays CMYK PRINT FORMAT section</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>55 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-049</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-049: Clicking HEX card triggers clipboard toast</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>610 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-050</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-050: Color Converter Back button returns to Home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>594 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-051</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-051: Color Name Finder opens from Home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>860 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-052</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-052: Color Name Finder identifies Electric Blue for #3B82F6</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>49 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-053</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-053: Color Name Finder identifies Red for #FF0000</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>431 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-054</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-054: Color Lookup page loads database count</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>333 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-055</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-055: Color Lookup exact search finds "100 Mph"</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>909 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-056</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-056: Color Lookup hex search #191970 shows Custom Color</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>766 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-057</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-057: Color Lookup unknown query shows "Not found"</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1174 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-058</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-058: Color Lookup displays NEARBY COLORS swatches</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>47 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-059</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-059: Clicking HEX CODE card copies hex on Lookup page</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1253 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-060</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-060: Clicking nearby swatch updates found color</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>408 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-061</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-061: Contrast Checker opens from Home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>909 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-062</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-062: Contrast Checker default black/white ratio is 21.0 and AAA</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>50 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-063</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-063: Contrast Checker Swap colors button toggles fg/bg</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>564 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-064</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-064: Contrast Checker shows Fail for identical fg/bg</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>638 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-065</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-065: Color Blindness opens from Home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>810 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-066</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-066: Color Blindness displays all 4 vision cards</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>68 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-067</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-067: Color Blindness RANDOM button updates color</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>607 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-068</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-068: Clicking simulated swatch copies hex</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>605 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-069</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-069: Palette Templates opens and displays 5 curated templates</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1006 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-070</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-070: Palette Templates Copy button triggers toast</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>506 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-071</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-071: Palette Templates Download button triggers toast</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>529 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-072</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-072: Mood to Palette opens from Home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1300 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-073</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-073: Mood to Palette toggles emotion tags and generates colors</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>944 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-074</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-074: Mood to Palette Clear resets selected count to 0</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>618 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-075</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-075: Color Picker hub shows Use Camera, Upload Image, Recent Colors</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>342 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-076</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-076: Image Picker page renders upload area and color bar</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>371 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-077</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-077: Image Picker loads sample PNG and allows saving color</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1259 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-078</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-078: Recent Colors page lists sampled colors</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>273 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-079</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-079: Camera Picker page hides bottom navigation bar</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1189 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-080</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-080: UI Score page uploads screenshot and runs TFLite / heuristic analysis</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1765 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-081</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-081: UI Score History icon opens /app/uploaded-images with scored entry</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>937 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-082</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-082: Profile Uploaded images card navigates to /app/uploaded-images</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>998 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-083</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-083: Profile Captured colors card navigates to /app/captured-colors</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>865 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>WEB-084</code></td>
+        <td>Web Selenium</td>
+        <td>WEB-084: Captured Colors page renders saved color cards with timestamps</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>316 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-001</code></td>
+        <td>Accessibility</td>
+        <td>ACC-001: No horizontal overflow on /app/home at 1920x1080 (Desktop Full HD)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3175 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-002</code></td>
+        <td>Accessibility</td>
+        <td>ACC-002: No horizontal overflow on /app/home at 1366x768 (Laptop HD)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>944 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-003</code></td>
+        <td>Accessibility</td>
+        <td>ACC-003: No horizontal overflow on /app/home at 1024x768 (Tablet Landscape)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2937 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-004</code></td>
+        <td>Accessibility</td>
+        <td>ACC-004: No horizontal overflow on /app/home at 768x1024 (Tablet Portrait)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>918 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-005</code></td>
+        <td>Accessibility</td>
+        <td>ACC-005: No horizontal overflow on /app/home at 390x844 (Mobile iPhone 14)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1177 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-006</code></td>
+        <td>Accessibility</td>
+        <td>ACC-006: No horizontal overflow on /app/home at 360x800 (Mobile Android Standard)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1207 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-007</code></td>
+        <td>Accessibility</td>
+        <td>ACC-007: Login page passes automated axe-core critical accessibility check</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1923 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-008</code></td>
+        <td>Accessibility</td>
+        <td>ACC-008: Home page passes automated axe-core critical accessibility check</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>11652 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-009</code></td>
+        <td>Accessibility</td>
+        <td>ACC-009: Login form inputs have associated &lt;label> elements</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>9519 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-010</code></td>
+        <td>Accessibility</td>
+        <td>ACC-010: Bottom navigation buttons all have aria-label attributes</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>9793 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-011</code></td>
+        <td>Accessibility</td>
+        <td>ACC-011: Keyboard Tab focus moves between Login email and password inputs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>4725 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-012</code></td>
+        <td>Accessibility</td>
+        <td>ACC-012: Document has single visible &lt;h1> heading on /app/home</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>895 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-013</code></td>
+        <td>Accessibility</td>
+        <td>ACC-013: Contrast Checker page renders accessible buttons on mobile 360x800</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1224 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-014</code></td>
+        <td>Accessibility</td>
+        <td>ACC-014: Color Lookup page passes automated axe-core critical check</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1865 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-015</code></td>
+        <td>Accessibility</td>
+        <td>ACC-015: Android XML layouts specify contentDescription/text on interactive controls</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>86 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>ACC-016</code></td>
+        <td>Accessibility</td>
+        <td>ACC-016: Page title is non-empty and descriptive</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>37 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-001</code></td>
+        <td>Android Appium</td>
+        <td>AND-001: Verify debug APK exists at configured output path</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>3 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-002</code></td>
+        <td>Android Appium</td>
+        <td>AND-002: Verify AndroidManifest declares com.example.colorfinder2 & SplashActivity</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>4 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-003</code></td>
+        <td>Android Appium</td>
+        <td>AND-003: Appium launches SplashActivity on connected Android device [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-004</code></td>
+        <td>Android Appium</td>
+        <td>AND-004: SplashActivity transitions to LoginActivity after 4s delay [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-005</code></td>
+        <td>Android Appium</td>
+        <td>AND-005: LoginActivity displays email, password, and login button [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-006</code></td>
+        <td>Android Appium</td>
+        <td>AND-006: LoginActivity password visibility toggle button is clickable [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-007</code></td>
+        <td>Android Appium</td>
+        <td>AND-007: LoginActivity empty submit keeps user on LoginActivity [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-008</code></td>
+        <td>Android Appium</td>
+        <td>AND-008: LoginActivity navigates to SignUpActivity via Sign up now [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-009</code></td>
+        <td>Android Appium</td>
+        <td>AND-009: SignUpActivity back button returns to LoginActivity [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-010</code></td>
+        <td>Android Appium</td>
+        <td>AND-010: LoginActivity navigates to ForgotPasswordActivity [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-011</code></td>
+        <td>Android Appium</td>
+        <td>AND-011: ForgotPasswordActivity displays email & new password fields [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-012</code></td>
+        <td>Android Appium</td>
+        <td>AND-012: ForgotPasswordActivity validates empty email [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-013</code></td>
+        <td>Android Appium</td>
+        <td>AND-013: ForgotPasswordActivity validates password &lt; 6 chars [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-014</code></td>
+        <td>Android Appium</td>
+        <td>AND-014: SignUpActivity displays full name, email, password, confirm password [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-015</code></td>
+        <td>Android Appium</td>
+        <td>AND-015: SignUpActivity validates mismatched password & confirm password [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-016</code></td>
+        <td>Android Appium</td>
+        <td>AND-016: LoginActivity authenticates with lex@gmail.com / lex123 [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-017</code></td>
+        <td>Android Appium</td>
+        <td>AND-017: MainActivity launches HomeFragment by default [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-018</code></td>
+        <td>Android Appium</td>
+        <td>AND-018: MainActivity bottom nav displays 5 tabs (Home, Picker, UI Score, Lookup, Profile) [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-019</code></td>
+        <td>Android Appium</td>
+        <td>AND-019: HomeFragment displays Shade Generator card [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-020</code></td>
+        <td>Android Appium</td>
+        <td>AND-020: HomeFragment displays Color Harmony card [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-021</code></td>
+        <td>Android Appium</td>
+        <td>AND-021: HomeFragment displays Color Converter card [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-022</code></td>
+        <td>Android Appium</td>
+        <td>AND-022: HomeFragment displays Color Name Finder card [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-023</code></td>
+        <td>Android Appium</td>
+        <td>AND-023: HomeFragment displays Contrast Checker card [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-024</code></td>
+        <td>Android Appium</td>
+        <td>AND-024: HomeFragment displays Palette Templates card [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-025</code></td>
+        <td>Android Appium</td>
+        <td>AND-025: HomeFragment displays Color Blindness card [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-026</code></td>
+        <td>Android Appium</td>
+        <td>AND-026: ShadeGeneratorFragment opens from HomeFragment [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-027</code></td>
+        <td>Android Appium</td>
+        <td>AND-027: ShadeGeneratorFragment displays 90% TINT to 10% SHADE cards [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-028</code></td>
+        <td>Android Appium</td>
+        <td>AND-028: ShadeGeneratorFragment HEX input updates shades [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-029</code></td>
+        <td>Android Appium</td>
+        <td>AND-029: ShadeGeneratorFragment Randomize card updates base color [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-030</code></td>
+        <td>Android Appium</td>
+        <td>AND-030: ShadeGeneratorFragment tap copies HEX to Android clipboard [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-031</code></td>
+        <td>Android Appium</td>
+        <td>AND-031: ColorHarmonyFragment opens from HomeFragment [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-032</code></td>
+        <td>Android Appium</td>
+        <td>AND-032: ColorHarmonyFragment Complementary chip generates 2 colors [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-033</code></td>
+        <td>Android Appium</td>
+        <td>AND-033: ColorHarmonyFragment Analogous chip generates 3 colors [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-034</code></td>
+        <td>Android Appium</td>
+        <td>AND-034: ColorHarmonyFragment Triadic chip generates 3 colors [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-035</code></td>
+        <td>Android Appium</td>
+        <td>AND-035: ColorHarmonyFragment Tetradic chip generates 4 colors [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-036</code></td>
+        <td>Android Appium</td>
+        <td>AND-036: ColorHarmonyFragment Split-Complementary chip generates 3 colors [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-037</code></td>
+        <td>Android Appium</td>
+        <td>AND-037: ColorHarmonyFragment Monochromatic chip generates 4 colors [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-038</code></td>
+        <td>Android Appium</td>
+        <td>AND-038: ColorConverterFragment opens from HomeFragment [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-039</code></td>
+        <td>Android Appium</td>
+        <td>AND-039: ColorConverterFragment displays Selected Color circle [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-040</code></td>
+        <td>Android Appium</td>
+        <td>AND-040: ColorConverterFragment displays HEX, RGB, HSL, CMYK cards [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-041</code></td>
+        <td>Android Appium</td>
+        <td>AND-041: ColorNameFinderFragment opens from HomeFragment [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-042</code></td>
+        <td>Android Appium</td>
+        <td>AND-042: ColorNameFinderFragment resolves closest color name [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-043</code></td>
+        <td>Android Appium</td>
+        <td>AND-043: ContrastCheckerFragment opens from HomeFragment [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-044</code></td>
+        <td>Android Appium</td>
+        <td>AND-044: ContrastCheckerFragment computes WCAG contrast ratio [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-045</code></td>
+        <td>Android Appium</td>
+        <td>AND-045: ContrastCheckerFragment updates Normal & Large AAA/AA/Fail badges [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-046</code></td>
+        <td>Android Appium</td>
+        <td>AND-046: PaletteTemplatesFragment opens from HomeFragment [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-047</code></td>
+        <td>Android Appium</td>
+        <td>AND-047: PaletteTemplatesFragment displays Ocean Breeze & Sunset Glow [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-048</code></td>
+        <td>Android Appium</td>
+        <td>AND-048: PaletteTemplatesFragment copy icon copies palette HEX codes [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-049</code></td>
+        <td>Android Appium</td>
+        <td>AND-049: ColorBlindnessFragment opens from HomeFragment [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-050</code></td>
+        <td>Android Appium</td>
+        <td>AND-050: ColorBlindnessFragment simulates Protanopia, Deuteranopia, Tritanopia [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-051</code></td>
+        <td>Android Appium</td>
+        <td>AND-051: ColorBlindnessFragment randomize button picks new color [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-052</code></td>
+        <td>Android Appium</td>
+        <td>AND-052: ColorPickerFragment opens via bottom nav Picker tab [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-053</code></td>
+        <td>Android Appium</td>
+        <td>AND-053: ColorPickerFragment Use Camera card opens CameraFragment [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-054</code></td>
+        <td>Android Appium</td>
+        <td>AND-054: CameraFragment hides bottom navigation bar [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-055</code></td>
+        <td>Android Appium</td>
+        <td>AND-055: CameraFragment displays live reticle & HEX preview [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-056</code></td>
+        <td>Android Appium</td>
+        <td>AND-056: CameraFragment capture button saves color to history & server [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-057</code></td>
+        <td>Android Appium</td>
+        <td>AND-057: ColorPickerFragment Upload Image launches gallery picker [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-058</code></td>
+        <td>Android Appium</td>
+        <td>AND-058: ColorPickerFragment Recent Colors opens RecentColorsActivity [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-059</code></td>
+        <td>Android Appium</td>
+        <td>AND-059: UiScoreActivity opens via bottom nav tab 3 [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-060</code></td>
+        <td>Android Appium</td>
+        <td>AND-060: UiScoreActivity loads ui_score_model.tflite without crash [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-061</code></td>
+        <td>Android Appium</td>
+        <td>AND-061: UiScoreActivity Pick Image opens gallery intent [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-062</code></td>
+        <td>Android Appium</td>
+        <td>AND-062: UiScoreActivity Analyze without image shows prompt toast [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-063</code></td>
+        <td>Android Appium</td>
+        <td>AND-063: UiScoreActivity computes 0-100 score and saves to UI_HISTORY [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-064</code></td>
+        <td>Android Appium</td>
+        <td>AND-064: ColorLookupActivity opens via bottom nav tab 4 [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-065</code></td>
+        <td>Android Appium</td>
+        <td>AND-065: ColorLookupActivity loads assets/color_lookup.json [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-066</code></td>
+        <td>Android Appium</td>
+        <td>AND-066: ColorLookupActivity exact search updates gradient card [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-067</code></td>
+        <td>Android Appium</td>
+        <td>AND-067: ColorLookupActivity hex search (#191970) displays Custom Color [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-068</code></td>
+        <td>Android Appium</td>
+        <td>AND-068: ColorLookupActivity unknown query displays Not found [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-069</code></td>
+        <td>Android Appium</td>
+        <td>AND-069: ColorLookupActivity populates 3 nearby color circles [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-070</code></td>
+        <td>Android Appium</td>
+        <td>AND-070: ProfileActivity opens via bottom nav tab 5 [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-071</code></td>
+        <td>Android Appium</td>
+        <td>AND-071: ProfileActivity displays saved user name and email from USER_PREFS [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-072</code></td>
+        <td>Android Appium</td>
+        <td>AND-072: ProfileActivity Uploaded images card opens UploadedImagesActivity [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-073</code></td>
+        <td>Android Appium</td>
+        <td>AND-073: UploadedImagesActivity fetches and lists UI score records [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-074</code></td>
+        <td>Android Appium</td>
+        <td>AND-074: ProfileActivity Captured colors card opens CapturedColorsActivity [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-075</code></td>
+        <td>Android Appium</td>
+        <td>AND-075: CapturedColorsActivity displays 2-column gradient cards [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-076</code></td>
+        <td>Android Appium</td>
+        <td>AND-076: ProfileActivity Logout clears stack and returns to LoginActivity [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-077</code></td>
+        <td>Android Appium</td>
+        <td>AND-077: Android Back button pops fragment backstack cleanly [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-078</code></td>
+        <td>Android Appium</td>
+        <td>AND-078: App background and foreground transition preserves state [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-079</code></td>
+        <td>Android Appium</td>
+        <td>AND-079: App handles offline network gracefully with error toast [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>AND-080</code></td>
+        <td>Android Appium</td>
+        <td>AND-080: App restart preserves USER_PREFS session data [BLOCKED: Appium/UiAutomator2 session unavailable (connect ECONNREFUSED 127.0.0.1:4723)]</td>
+        <td><span class="badge blocked">BLOCKED</span></td>
+        <td>0 ms</td>
+      </tr></tbody>
+  </table>
+</body>
+</html>
