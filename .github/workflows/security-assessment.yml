@@ -2,6 +2,7 @@ name: Security Assessment
 on:
   push:
     branches: [main, master]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -10,18 +11,35 @@ permissions:
 jobs:
   security:
     runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+          MYSQL_DATABASE: colorfinder_test
+        ports:
+          - 3306:3306
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: pdo_mysql
       - name: Audit Node.js dependencies
         run: |
           npm audit --audit-level=high || true
           cd testing && (npm ci || npm install) && npm audit --audit-level=high || true
-      - name: Run Defensive Security Suite
-        working-directory: testing
-        run: npm run test:security
+      - name: Seed DB & Run Defensive Security Suite
+        env:
+          API_BASE_URL: http://127.0.0.1:8088
+        run: |
+          cd testing && npm run seed && cd ..
+          php -S 127.0.0.1:8088 -t php-backend &
+          sleep 2
+          cd testing && npm run test:security
       - name: Upload sanitized security report
         if: always()
         uses: actions/upload-artifact@v4

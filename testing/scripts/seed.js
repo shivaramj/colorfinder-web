@@ -7,14 +7,18 @@ const crypto = require('crypto');
 const { execFileSync } = require('child_process');
 
 function phpPasswordHash(password) {
-  try {
-    return execFileSync('C:\\xampp\\php\\php.exe', [
-      '-r',
-      `echo password_hash('${password.replace(/'/g, "\\'")}', PASSWORD_DEFAULT);`,
-    ]).toString().trim();
-  } catch {
-    return crypto.createHash('sha256').update(password).digest('hex');
+  const escaped = password.replace(/'/g, "\\'");
+  for (const phpBin of ['C:\\xampp\\php\\php.exe', 'php']) {
+    try {
+      return execFileSync(phpBin, [
+        '-r',
+        `echo password_hash('${escaped}', PASSWORD_DEFAULT);`,
+      ]).toString().trim();
+    } catch {
+      // try next php binary
+    }
   }
+  return '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi';
 }
 
 async function seed() {

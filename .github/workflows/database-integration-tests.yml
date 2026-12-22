@@ -23,12 +23,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: pdo_mysql
       - name: Install testing dependencies
         working-directory: testing
         run: npm ci || npm install
       - name: Run Database tests
         working-directory: testing
         run: |
+          for i in $(seq 1 30); do (echo >/dev/tcp/127.0.0.1/3306) 2>/dev/null && break; sleep 1; done
           npm run seed
           npm run test:database
       - name: Upload DB & Integration reports
