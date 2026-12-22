@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">colorfinder</string>
+
+    <string name="home">Home</string>
+    <string name="dev_icon">&lt;/&gt;</string>
+    <string name="app_title">Color Finder</string>
+    <string name="app_subtitle">Professional color tools for designers and developers</string>
+
+    <string name="palette_generator">Palette Generator</string>
+    <string name="palette_generator_sub">Generate random color palettes</string>
+    <string name="color_harmony">Color Harmony</string>
+    <string name="color_harmony_sub">Create harmonious color schemes</string>
+    <string name="color_converter">Color Converter</string>
+    <string name="color_converter_sub">Convert between color formats</string>
+    <string name="color_name_finder">Color Name Finder</string>
+    <string name="color_name_finder_sub">Find names for any color</string>
+    <string name="contrast_checker">Contrast Checker</string>
+    <string name="contrast_checker_sub">Check WCAG compliance</string>
+    <string name="palette_templates">Palette Templates</string>
+    <string name="palette_templates_sub">Browse pre-made palettes</string>
+    <string name="color_blindness">Color Blindness</string>
+    <string name="color_blindness_sub">Simulate color vision deficiency</string>
+    <string name="mood_palettes">Mood Palettes</string>
+    <string name="mood_palettes_sub">Palettes by emotion</string>
+
+    <string name="quick_tips">Quick Tips</string>
+    <string name="quick_tips_content">• Tap any color to copy it to clipboard
+• Use the picker to extract colors from images
+• Check contrast ratios for accessibility</string>
+
+    <string name="nav_picker">Picker</string>
+    <string name="nav_shades">Shades</string>
+
+    <string name="palette_generator_icon">🎨</string>
+    <string name="color_harmony_icon">🎯</string>
+    <string name="color_converter_icon">🔄</string>
+    <string name="color_name_icon">🔤</string>
+    <string name="contrast_checker_icon">✓</string>
+    <string name="palette_templates_icon">📋</string>
+    <string name="color_blindness_icon">👁️</string>
+    <string name="mood_palettes_icon">😊</string>
+
+    <string name="color_name_title">Color Name</string>
+    <string name="color_name_subtitle">Find the closest name for any color</string>
+    <string name="select_color">Select Color</string>
+    <string name="closest_match">Closest Match</string>
+    <string name="color_name_info">The color name finder matches your color against a database of common named colors.
+Note: The match is approximate and may not be exact.</string>
+    <string name="back_button">Back</string>
+    <string name="copy_button">Copy</string>
+    <string name="save_button">Save</string>
+    <string name="codes">Codes</string>
+    <string name="tints_shades">Tints &amp; Shades</string>
+    <string name="harmonies">Harmonies</string>
+    <string name="color_blindness_details">Color Blindness Details</string>
+    <string name="color_bot_title">Color Bot</string>
+    <string name="color_bot_greeting">Hi! I\'m Color Bot.</string>
+    <string name="color_bot_prompt">Try asking me for &quot;a palette for a finance app&quot; or about &quot;#FF5733&quot;.</string>
+    <string name="color_bot_user_message">Generate a palette for a modern tech startup.</string>
+    <string name="color_bot_response_header">Of course! Here is a sleek and professional palette for a tech startup:</string>
+    <string name="color_bot_input_hint">Ask about hex codes, palettes, etc.</string>
+    <string name="color_bot_generate_shades">Generate shades</string>
+    <string name="color_bot_find_complementary">Find complementary</string>
+
+    <string name="color_picker_title">Color Picker</string>
+    <string name="color_picker_subtitle">Capture colors from camera or images</string>
+    <string name="use_camera">Use Camera</string>
+    <string name="use_camera_subtitle">Pick colors in real-time</string>
+    <string name="upload_image">Upload Image</string>
+    <string name="upload_image_subtitle">Pick colors from any image</string>
+    <string name="how_to_use">How to use:</string>
+    <string name="how_to_use_camera">Camera: Point at any surface to pick colors in real-time</string>
+    <string name="how_to_use_upload">Upload: Choose an image and tap anywhere to pick colors</string>
+    <string name="how_to_use_note">Note: Camera access requires permission from your device.</string>
+    <string name="recent_colors">Recent colors</string>
+</resources>

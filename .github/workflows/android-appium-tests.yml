@@ -13,7 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      ANDROID_PROJECT_DIR: ${{ github.workspace }}/colorfinder2   # change if your project is elsewhere
+      ANDROID_PROJECT_DIR: ${{ github.workspace }}/colorfinder2
+      ANDROID_APP_PATH: ${{ github.workspace }}/colorfinder2/app/build/outputs/apk/debug/app-debug.apk
+      ANDROID_DEVICE_NAME: emulator-5554
+      ANDROID_PLATFORM_VERSION: '14'
     steps:
       - uses: actions/checkout@v4
 
@@ -24,7 +27,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Install testing dependencies and UiAutomator2
         working-directory: testing
@@ -35,8 +38,7 @@ jobs:
       - name: Build debug APK
         run: |
           if [ ! -f "$ANDROID_PROJECT_DIR/gradlew" ]; then
-            echo "::error::No gradlew in $ANDROID_PROJECT_DIR. Found these instead:"
-            find "$GITHUB_WORKSPACE" -name gradlew -not -path '*/node_modules/*'
+            echo "::error::No gradlew in $ANDROID_PROJECT_DIR"
             exit 1
           fi
           cd "$ANDROID_PROJECT_DIR"
@@ -60,10 +62,11 @@ jobs:
           disable-linux-hw-accel: false
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
-          working-directory: testing
           script: |
+            cd testing
             mkdir -p reports
-            npx appium --port 4723 > reports/appium.log 2>&1 & timeout 60 sh -c 'until curl -sf http://127.0.0.1:4723/status; do sleep 2; done'
+            npx appium --port 4723 > reports/appium.log 2>&1 &
+            timeout 60 sh -c 'until curl -sf http://127.0.0.1:4723/status; do sleep 2; done'
             npm run test:android
 
       - name: Upload Android reports

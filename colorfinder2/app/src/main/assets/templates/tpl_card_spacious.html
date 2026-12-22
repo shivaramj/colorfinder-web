@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Spacious Layout</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #702663 0%, #E75156 50%, #F89B29 100%);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 32px;
+        }
+        .header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        .card-container {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+            text-align: center;
+        }
+        .card-color-preview {
+            width: 100%;
+            height: 200px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+            background: linear-gradient(45deg, #702663, #E75156);
+        }
+        .card-title {
+            font-size: 24px;
+            color: #333;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .card-desc {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        .card-meta {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 24px;
+            padding: 16px 0;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+        }
+        .meta-item {
+            text-align: center;
+        }
+        .meta-number {
+            font-size: 20px;
+            font-weight: 700;
+            color: #702663;
+        }
+        .meta-label {
+            font-size: 12px;
+            color: #999;
+            margin-top: 4px;
+        }
+        .cta-center {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+        }
+        .btn {
+            padding: 14px 32px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .btn-primary {
+            background: #702663;
+            color: white;
+        }
+        .btn-primary:hover {
+            background: #5a1f50;
+        }
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #702663;
+        }
+        .btn-secondary:hover {
+            background: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Color Showcase</h1>
+            <p>Featured palette with spacious layout</p>
+        </div>
+        <div class="card-container">
+            <div class="card">
+                <div class="card-color-preview"></div>
+                <div class="card-title">Synthwave Collection</div>
+                <div class="card-desc">A vibrant retro-inspired color palette perfect for modern digital designs. Combines bold purples, reds, and yellows.</div>
+                <div class="card-meta">
+                    <div class="meta-item">
+                        <div class="meta-number">12</div>
+                        <div class="meta-label">Colors</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-number">4.8</div>
+                        <div class="meta-label">Rating</div>
+                    </div>
+                    <div class="meta-item">
+                        <div class="meta-number">2.3k</div>
+                        <div class="meta-label">Favorites</div>
+                    </div>
+                </div>
+                <div class="cta-center">
+                    <button class="btn btn-primary">Learn More</button>
+                    <button class="btn btn-secondary">Save</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

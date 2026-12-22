@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimal Clean Layout</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #fafafa;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .header h1 {
+            font-size: 32px;
+            color: #1a1a1a;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .header p {
+            font-size: 14px;
+            color: #666;
+        }
+        .palette-container {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+        }
+        .color-block {
+            display: flex;
+            align-items: flex-end;
+            height: 120px;
+            padding: 12px;
+            border-bottom: 1px solid #f0f0f0;
+            transition: all 0.2s ease;
+        }
+        .color-block:last-child {
+            border-bottom: none;
+        }
+        .color-block:hover {
+            background: #f8f8f8;
+        }
+        .color-preview {
+            width: 48px;
+            height: 48px;
+            border-radius: 6px;
+            margin-right: 16px;
+            flex-shrink: 0;
+        }
+        .color-info {
+            flex: 1;
+        }
+        .color-name {
+            font-size: 13px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 4px;
+        }
+        .color-code {
+            font-size: 12px;
+            color: #999;
+            font-family: 'Monaco', monospace;
+        }
+        .copy-btn {
+            background: #702663;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 11px;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        .copy-btn:hover {
+            background: #5a1f50;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+        }
+        .footer p {
+            font-size: 12px;
+            color: #999;
+        }
+        .export-link {
+            display: inline-block;
+            margin-top: 16px;
+            padding: 10px 20px;
+            background: #702663;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+        .export-link:hover {
+            background: #5a1f50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Palette</h1>
+            <p>Clean and minimal color extraction</p>
+        </div>
+        <div class="palette-container">
+            <div class="color-block">
+                <div class="color-preview" style="background: #702663;"></div>
+                <div class="color-info">
+                    <div class="color-name">Primary</div>
+                    <div class="color-code">#702663</div>
+                </div>
+                <button class="copy-btn">Copy</button>
+            </div>
+            <div class="color-block">
+                <div class="color-preview" style="background: #E75156;"></div>
+                <div class="color-info">
+                    <div class="color-name">Secondary</div>
+                    <div class="color-code">#E75156</div>
+                </div>
+                <button class="copy-btn">Copy</button>
+            </div>
+            <div class="color-block">
+                <div class="color-preview" style="background: #F89B29;"></div>
+                <div class="color-info">
+                    <div class="color-name">Tertiary</div>
+                    <div class="color-code">#F89B29</div>
+                </div>
+                <button class="copy-btn">Copy</button>
+            </div>
+            <div class="color-block">
+                <div class="color-preview" style="background: #2D1B2E;"></div>
+                <div class="color-info">
+                    <div class="color-name">Neutral</div>
+                    <div class="color-code">#2D1B2E</div>
+                </div>
+                <button class="copy-btn">Copy</button>
+            </div>
+        </div>
+        <div class="footer">
+            <p>Extracted from your design</p>
+            <a href="#" class="export-link">Export Palette</a>
+        </div>
+    </div>
+</body>
+</html>

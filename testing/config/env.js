@@ -2,11 +2,17 @@ const fs = require('fs');
 const path = require('path');
 require('dotenv').config({ path: path.resolve(__dirname, '../.env') });
 
+const repoAndroidRoot = path.resolve(__dirname, '../../colorfinder2');
+const localAndroidRoot = 'C:\\Users\\Shivaram\\Downloads\\app\\shiva app\\shiva app\\colorfinder2\\colorfinder2';
+const resolvedAndroidRoot = fs.existsSync(repoAndroidRoot) ? repoAndroidRoot : localAndroidRoot;
+const repoApkPath = path.join(repoAndroidRoot, 'app/build/outputs/apk/debug/app-debug.apk');
+const localApkPath = path.join(localAndroidRoot, 'app/build/outputs/apk/debug/app-debug.apk');
+
 const config = {
   webBaseUrl: process.env.WEB_BASE_URL || 'http://127.0.0.1:5173',
   apiBaseUrl: process.env.API_BASE_URL || 'http://127.0.0.1:8088',
   mlApiBaseUrl: process.env.ML_API_BASE_URL || 'http://127.0.0.1:8000',
-  androidAppPath: process.env.ANDROID_APP_PATH || '',
+  androidAppPath: process.env.ANDROID_APP_PATH || (fs.existsSync(repoApkPath) ? repoApkPath : localApkPath),
   androidPackage: process.env.ANDROID_PACKAGE || 'com.example.colorfinder2',
   androidActivity: process.env.ANDROID_ACTIVITY || '.SplashActivity',
   appiumServerUrl: process.env.APPIUM_SERVER_URL || 'http://127.0.0.1:4723',
@@ -35,7 +41,7 @@ const config = {
   paths: {
     root: path.resolve(__dirname, '..'),
     webRoot: path.resolve(__dirname, '../..'),
-    androidRoot: 'C:\\Users\\Shivaram\\Downloads\\app\\shiva app\\shiva app\\colorfinder2\\colorfinder2',
+    androidRoot: resolvedAndroidRoot,
     phpBackendSrc: fs.existsSync('C:\\xampp\\htdocs\\colorfinder2')
       ? 'C:\\xampp\\htdocs\\colorfinder2'
       : path.resolve(__dirname, '../../php-backend'),

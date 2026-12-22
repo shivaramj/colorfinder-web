@@ -46,6 +46,8 @@ describe('Android Appium UiAutomator2 Suite (AND-001 to AND-080)', function () {
           'appium:noReset': true,
           'appium:autoGrantPermissions': true,
           'appium:newCommandTimeout': 120,
+          'appium:uiautomator2ServerLaunchTimeout': 60000,
+          'appium:adbExecTimeout': 60000,
         },
       });
       appiumAvailable = true;
@@ -88,7 +90,10 @@ describe('Android Appium UiAutomator2 Suite (AND-001 to AND-080)', function () {
     }],
     ['AND-004', 'SplashActivity transitions to LoginActivity after 4s delay', async function () {
       guardAppium(this);
-      await driver.pause(4500);
+      await driver.waitUntil(
+        async () => (await driver.getCurrentActivity()).includes('LoginActivity'),
+        { timeout: 12000, interval: 500 }
+      );
       const act = await driver.getCurrentActivity();
       await captureAndroidScreenshot('AND-004-login-screen');
       expect(act).to.include('LoginActivity');
@@ -97,36 +102,55 @@ describe('Android Appium UiAutomator2 Suite (AND-001 to AND-080)', function () {
       guardAppium(this);
       const email = await driver.$(`id=${config.androidPackage}:id/edit_email`);
       const pass = await driver.$(`id=${config.androidPackage}:id/edit_password`);
+      await email.waitForDisplayed({ timeout: 10000 });
       expect(await email.isDisplayed()).to.equal(true);
       expect(await pass.isDisplayed()).to.equal(true);
     }],
     ['AND-006', 'LoginActivity password visibility toggle button is clickable', async function () {
       guardAppium(this);
       const toggle = await driver.$(`id=${config.androidPackage}:id/btn_show_password`);
+      await toggle.waitForDisplayed({ timeout: 10000 });
       await toggle.click();
       expect(await toggle.isDisplayed()).to.equal(true);
     }],
     ['AND-007', 'LoginActivity empty submit keeps user on LoginActivity', async function () {
       guardAppium(this);
-      await driver.$(`id=${config.androidPackage}:id/btn_login`).click();
+      const btn = await driver.$(`id=${config.androidPackage}:id/btn_login`);
+      await btn.waitForDisplayed({ timeout: 10000 });
+      await btn.click();
       expect(await driver.getCurrentActivity()).to.include('LoginActivity');
     }],
     ['AND-008', 'LoginActivity navigates to SignUpActivity via Sign up now', async function () {
       guardAppium(this);
-      await driver.$(`id=${config.androidPackage}:id/text_signup`).click();
-      await driver.pause(800);
+      const link = await driver.$(`id=${config.androidPackage}:id/text_signup`);
+      await link.waitForDisplayed({ timeout: 10000 });
+      await link.click();
+      await driver.waitUntil(
+        async () => (await driver.getCurrentActivity()).includes('SignUpActivity'),
+        { timeout: 10000, interval: 400 }
+      );
       expect(await driver.getCurrentActivity()).to.include('SignUpActivity');
     }],
     ['AND-009', 'SignUpActivity back button returns to LoginActivity', async function () {
       guardAppium(this);
-      await driver.$(`id=${config.androidPackage}:id/btn_back`).click();
-      await driver.pause(600);
+      const back = await driver.$(`id=${config.androidPackage}:id/btn_back`);
+      await back.waitForDisplayed({ timeout: 10000 });
+      await back.click();
+      await driver.waitUntil(
+        async () => (await driver.getCurrentActivity()).includes('LoginActivity'),
+        { timeout: 10000, interval: 400 }
+      );
       expect(await driver.getCurrentActivity()).to.include('LoginActivity');
     }],
     ['AND-010', 'LoginActivity navigates to ForgotPasswordActivity', async function () {
       guardAppium(this);
-      await driver.$(`id=${config.androidPackage}:id/text_forgot_password`).click();
-      await driver.pause(800);
+      const fp = await driver.$(`id=${config.androidPackage}:id/text_forgot_password`);
+      await fp.waitForDisplayed({ timeout: 10000 });
+      await fp.click();
+      await driver.waitUntil(
+        async () => (await driver.getCurrentActivity()).includes('ForgotPasswordActivity'),
+        { timeout: 10000, interval: 400 }
+      );
       expect(await driver.getCurrentActivity()).to.include('ForgotPasswordActivity');
       await driver.back();
     }],

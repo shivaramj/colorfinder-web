@@ -23,6 +23,12 @@ testing/.tmp_php_backend/
 testing/.env
 testing/mochawesome-report/
 
+# Android build outputs
+colorfinder2/.gradle/
+colorfinder2/build/
+colorfinder2/app/build/
+colorfinder2/local.properties
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

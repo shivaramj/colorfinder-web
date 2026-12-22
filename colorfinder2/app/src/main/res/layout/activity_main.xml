@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".MainActivity">
+
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="100dp"
+        android:clipToPadding="false" />
+
+    <!-- Custom Floating Nav Bar -->
+    <LinearLayout
+        android:id="@+id/custom_nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/bottom_nav_background"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingHorizontal="8dp">
+
+        <!-- Tab 1: Home -->
+        <FrameLayout
+            android:id="@+id/tab_home"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+            <View
+                android:id="@+id/indicator_home"
+                android:layout_width="48dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/nav_indicator"
+                android:visibility="visible" />
+            <ImageView
+                android:id="@+id/icon_home"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_home"
+                app:tint="#000000" />
+        </FrameLayout>
+
+        <!-- Tab 2: Picker -->
+        <FrameLayout
+            android:id="@+id/tab_picker"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+            <View
+                android:id="@+id/indicator_picker"
+                android:layout_width="48dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/nav_indicator"
+                android:visibility="gone" />
+            <ImageView
+                android:id="@+id/icon_picker"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_picker"
+                app:tint="#FFFFFF" />
+        </FrameLayout>
+
+        <!-- Tab 3: Chatbot (UI Score) -->
+        <FrameLayout
+            android:id="@+id/tab_chatbot"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+            <View
+                android:id="@+id/indicator_chatbot"
+                android:layout_width="48dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/nav_indicator"
+                android:visibility="gone" />
+            <ImageView
+                android:id="@+id/icon_chat"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_harmony"
+                app:tint="#FFFFFF" />
+        </FrameLayout>
+
+        <!-- Tab 4: Lookup -->
+        <FrameLayout
+            android:id="@+id/tab_lookup"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+            <View
+                android:id="@+id/indicator_lookup"
+                android:layout_width="48dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/nav_indicator"
+                android:visibility="gone" />
+            <ImageView
+                android:id="@+id/icon_lookup"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_chatbot"
+                app:tint="#FFFFFF" />
+        </FrameLayout>
+
+        <!-- Tab 5: Profile -->
+        <FrameLayout
+            android:id="@+id/tab_profile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+            <View
+                android:id="@+id/indicator_profile"
+                android:layout_width="48dp"
+                android:layout_height="32dp"
+                android:layout_gravity="center"
+                android:background="@drawable/nav_indicator"
+                android:visibility="gone" />
+            <ImageView
+                android:id="@+id/icon_profile"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_profile"
+                app:tint="#FFFFFF" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

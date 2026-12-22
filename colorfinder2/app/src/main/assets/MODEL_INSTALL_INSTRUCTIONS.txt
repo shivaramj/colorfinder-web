@@ -1,0 +1,17 @@
+To add a MobileNetV2 TFLite model to this demo:
+
+1) Download a MobileNetV2 .tflite file (224x224) from an official source or your own build.
+   Example sources:
+    - TensorFlow Hub or the TensorFlow model zoo (download and extract the .tflite)
+
+2) Place the file at:
+   app/src/main/assets/mobilenet_v2_1.0_224.tflite
+
+3) (Optional) Place a labels file at:
+   app/src/main/assets/labels.txt
+
+Quick download helpers provided in `scripts/`:
+ - scripts/download_mobilenet_tflite.ps1  (PowerShell)
+ - scripts/download_mobilenet_tflite.sh   (bash)
+
+Run one of these scripts with a direct URL to a .tflite file to save it into the assets folder.

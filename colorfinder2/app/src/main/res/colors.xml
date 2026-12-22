@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ui_bg">#F0F4F8</color>
+    
+    <color name="icon_blue">#3B82F6</color>
+    <color name="icon_purple">#8B5CF6</color>
+    <color name="icon_green">#10B981</color>
+    <color name="icon_orange">#F59E0B</color>
+    <color name="icon_red">#EF4444</color>
+    <color name="icon_pink">#EC4899</color>
+    <color name="icon_teal">#14B8A6</color>
+    <color name="icon_yellow">#FBBF24</color>
+    <color name="primary">#6200EE</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="accent">#03DAC5</color>
+    <color name="quick_start_start">#8A2387</color>
+    <color name="quick_start_end">#F27121</color>
+    <color name="panel_bg">#FFFFFF</color>
+
+    <!-- Nature UI Colors -->
+    <color name="nature_ui_background">#F5F5F0</color>
+    <color name="nature_ui_card_background">#FBFBF8</color>
+    <color name="nature_ui_text_primary">#333333</color>
+    <color name="nature_ui_text_secondary">#666666</color>
+    <color name="nature_ui_icon_tint_1">#C5BADD</color>
+    <color name="nature_ui_icon_tint_2">#D1C8E1</color>
+    <color name="nature_ui_icon_tint_3">#C8B2C8</color>
+    <color name="nature_ui_icon_tint_4">#D1B2B2</color>
+    <color name="nature_ui_icon_tint_5">#E1C8C8</color>
+    <color name="nature_ui_icon_tint_6">#E1D1B2</color>
+    <color name="nature_ui_icon_tint_7">#D1E1B2</color>
+    <color name="nature_ui_icon_tint_8">#B2E1B2</color>
+    <color name="bottom_nav_selected_bg">#D7EAD7</color>
+</resources>

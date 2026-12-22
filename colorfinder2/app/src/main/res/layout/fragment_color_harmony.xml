@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".ColorHarmonyFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="Harmony"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium" />
+
+        </RelativeLayout>
+
+        <!-- Base Color Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/base_color_card"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            app:cardCornerRadius="40dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <!-- This view will be tinted by the code -->
+                <View
+                    android:id="@+id/base_color_view"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/white" />
+
+                <!-- Gradient Overlay -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/home_card_gradient"
+                    android:alpha="0.8"/>
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_margin="24dp"
+                    android:src="@drawable/ic_shades"
+                    app:tint="#FFFFFF"
+                    android:alpha="0.5"/>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:layout_margin="32dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="BASE COLOR"
+                        android:textColor="#FFFFFF"
+                        android:alpha="0.6"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.1" />
+
+                    <TextView
+                        android:id="@+id/base_color_name_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Royal Blue"
+                        android:textColor="#FFFFFF"
+                        android:textSize="28sp"
+                        android:fontFamily="sans-serif-medium" />
+
+                    <EditText
+                        android:id="@+id/base_color_hex_input"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:background="@android:color/transparent"
+                        android:text="#3B82F6"
+                        android:textColor="#FFFFFF"
+                        android:alpha="0.5"
+                        android:textSize="14sp"
+                        android:inputType="text"
+                        android:imeOptions="actionDone" />
+                </LinearLayout>
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Harmony Selection -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:scrollbars="none">
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/harmony_chip_group"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:singleSelection="true"
+                app:selectionRequired="true"
+                app:singleLine="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_complementary"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="56dp"
+                    android:text="COMPLEMENTARY"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:chipBackgroundColor="#1A1A1A"
+                    app:chipCornerRadius="28dp"
+                    app:chipStrokeWidth="1dp"
+                    app:chipStrokeColor="#333333"
+                    app:checkedIconVisible="true"
+                    app:checkedIconTint="#3B82F6"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_analogous"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="56dp"
+                    android:text="ANALOGOUS"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:chipBackgroundColor="#1A1A1A"
+                    app:chipCornerRadius="28dp"
+                    app:chipStrokeWidth="1dp"
+                    app:chipStrokeColor="#333333"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_triadic"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="56dp"
+                    android:text="TRIADIC"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:chipBackgroundColor="#1A1A1A"
+                    app:chipCornerRadius="28dp"
+                    app:chipStrokeWidth="1dp"
+                    app:chipStrokeColor="#333333"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_tetradic"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="56dp"
+                    android:text="TETRADIC"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:chipBackgroundColor="#1A1A1A"
+                    app:chipCornerRadius="28dp"
+                    app:chipStrokeWidth="1dp"
+                    app:chipStrokeColor="#333333"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_split_comp"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="56dp"
+                    android:text="SPLIT COMP."
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:chipBackgroundColor="#1A1A1A"
+                    app:chipCornerRadius="28dp"
+                    app:chipStrokeWidth="1dp"
+                    app:chipStrokeColor="#333333"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_monochromatic"
+                    style="@style/Widget.MaterialComponents.Chip.Choice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="56dp"
+                    android:text="MONOCHROMATIC"
+                    android:textColor="#FFFFFF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:chipBackgroundColor="#1A1A1A"
+                    app:chipCornerRadius="28dp"
+                    app:chipStrokeWidth="1dp"
+                    app:chipStrokeColor="#333333"/>
+
+            </com.google.android.material.chip.ChipGroup>
+        </HorizontalScrollView>
+
+        <!-- Generated Palette Grid -->
+        <LinearLayout
+            android:id="@+id/palette_container_wrapper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            
+            <GridLayout
+                android:id="@+id/palette_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:columnCount="2"
+                android:alignmentMode="alignMargins"
+                android:columnOrderPreserved="false" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <!-- Functional ID for compatibility -->
+        <LinearLayout
+            android:id="@+id/base_color_container"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            android:orientation="horizontal" />
+
+    </LinearLayout>
+</ScrollView>

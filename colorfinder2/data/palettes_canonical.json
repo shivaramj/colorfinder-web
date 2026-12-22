@@ -1,0 +1,1100 @@
+[
+  {
+    "text": "black",
+    "colors": [
+      "#000000",
+      "#000000",
+      "#000000",
+      "#000000"
+    ]
+  },
+  {
+    "text": "white",
+    "colors": [
+      "#ffffff",
+      "#ffffff",
+      "#ffffff",
+      "#ffffff"
+    ]
+  },
+  {
+    "text": "gray",
+    "colors": [
+      "#808080",
+      "#808080",
+      "#808080",
+      "#808080"
+    ]
+  },
+  {
+    "text": "gray palette",
+    "colors": [
+      "#808080",
+      "#808080",
+      "#808080",
+      "#808080"
+    ]
+  },
+  {
+    "text": "grays",
+    "colors": [
+      "#808080",
+      "#808080",
+      "#808080",
+      "#808080"
+    ]
+  },
+  {
+    "text": "grey",
+    "colors": [
+      "#808080",
+      "#808080",
+      "#808080",
+      "#808080"
+    ]
+  },
+  {
+    "text": "grey palette",
+    "colors": [
+      "#808080",
+      "#808080",
+      "#808080",
+      "#808080"
+    ]
+  },
+  {
+    "text": "greys",
+    "colors": [
+      "#808080",
+      "#808080",
+      "#808080",
+      "#808080"
+    ]
+  },
+  {
+    "text": "red",
+    "colors": [
+      "#ff0000",
+      "#ff0000",
+      "#ff0000",
+      "#ff0000"
+    ]
+  },
+  {
+    "text": "red palette",
+    "colors": [
+      "#ff0000",
+      "#ff0000",
+      "#ff0000",
+      "#ff0000"
+    ]
+  },
+  {
+    "text": "reds",
+    "colors": [
+      "#ff0000",
+      "#ff0000",
+      "#ff0000",
+      "#ff0000"
+    ]
+  },
+  {
+    "text": "green",
+    "colors": [
+      "#00ff00",
+      "#00ff00",
+      "#00ff00",
+      "#00ff00"
+    ]
+  },
+  {
+    "text": "green palette",
+    "colors": [
+      "#00ff00",
+      "#00ff00",
+      "#00ff00",
+      "#00ff00"
+    ]
+  },
+  {
+    "text": "greens",
+    "colors": [
+      "#00ff00",
+      "#00ff00",
+      "#00ff00",
+      "#00ff00"
+    ]
+  },
+  {
+    "text": "blue",
+    "colors": [
+      "#0000ff",
+      "#0000ff",
+      "#0000ff",
+      "#0000ff"
+    ]
+  },
+  {
+    "text": "blue palette",
+    "colors": [
+      "#0000ff",
+      "#0000ff",
+      "#0000ff",
+      "#0000ff"
+    ]
+  },
+  {
+    "text": "blues",
+    "colors": [
+      "#0000ff",
+      "#0000ff",
+      "#0000ff",
+      "#0000ff"
+    ]
+  },
+  {
+    "text": "cyan",
+    "colors": [
+      "#00ffff",
+      "#00ffff",
+      "#00ffff",
+      "#00ffff"
+    ]
+  },
+  {
+    "text": "cyan palette",
+    "colors": [
+      "#00ffff",
+      "#00ffff",
+      "#00ffff",
+      "#00ffff"
+    ]
+  },
+  {
+    "text": "cyans",
+    "colors": [
+      "#00ffff",
+      "#00ffff",
+      "#00ffff",
+      "#00ffff"
+    ]
+  },
+  {
+    "text": "magenta",
+    "colors": [
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff"
+    ]
+  },
+  {
+    "text": "magenta palette",
+    "colors": [
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff"
+    ]
+  },
+  {
+    "text": "magentas",
+    "colors": [
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff"
+    ]
+  },
+  {
+    "text": "yellow",
+    "colors": [
+      "#ffff00",
+      "#ffff00",
+      "#ffff00",
+      "#ffff00"
+    ]
+  },
+  {
+    "text": "yellow palette",
+    "colors": [
+      "#ffff00",
+      "#ffff00",
+      "#ffff00",
+      "#ffff00"
+    ]
+  },
+  {
+    "text": "yellows",
+    "colors": [
+      "#ffff00",
+      "#ffff00",
+      "#ffff00",
+      "#ffff00"
+    ]
+  },
+  {
+    "text": "dark red",
+    "colors": [
+      "#8b0000",
+      "#8b0000",
+      "#8b0000",
+      "#8b0000"
+    ]
+  },
+  {
+    "text": "dark red palette",
+    "colors": [
+      "#8b0000",
+      "#8b0000",
+      "#8b0000",
+      "#8b0000"
+    ]
+  },
+  {
+    "text": "dark reds",
+    "colors": [
+      "#8b0000",
+      "#8b0000",
+      "#8b0000",
+      "#8b0000"
+    ]
+  },
+  {
+    "text": "dark green",
+    "colors": [
+      "#006400",
+      "#006400",
+      "#006400",
+      "#006400"
+    ]
+  },
+  {
+    "text": "dark green palette",
+    "colors": [
+      "#006400",
+      "#006400",
+      "#006400",
+      "#006400"
+    ]
+  },
+  {
+    "text": "dark greens",
+    "colors": [
+      "#006400",
+      "#006400",
+      "#006400",
+      "#006400"
+    ]
+  },
+  {
+    "text": "dark blue",
+    "colors": [
+      "#00008b",
+      "#00008b",
+      "#00008b",
+      "#00008b"
+    ]
+  },
+  {
+    "text": "dark blue palette",
+    "colors": [
+      "#00008b",
+      "#00008b",
+      "#00008b",
+      "#00008b"
+    ]
+  },
+  {
+    "text": "dark blues",
+    "colors": [
+      "#00008b",
+      "#00008b",
+      "#00008b",
+      "#00008b"
+    ]
+  },
+  {
+    "text": "dark gray",
+    "colors": [
+      "#404040",
+      "#404040",
+      "#404040",
+      "#404040"
+    ]
+  },
+  {
+    "text": "dark gray palette",
+    "colors": [
+      "#404040",
+      "#404040",
+      "#404040",
+      "#404040"
+    ]
+  },
+  {
+    "text": "dark grays",
+    "colors": [
+      "#404040",
+      "#404040",
+      "#404040",
+      "#404040"
+    ]
+  },
+  {
+    "text": "light red",
+    "colors": [
+      "#ffb3b3",
+      "#ffb3b3",
+      "#ffb3b3",
+      "#ffb3b3"
+    ]
+  },
+  {
+    "text": "light red palette",
+    "colors": [
+      "#ffb3b3",
+      "#ffb3b3",
+      "#ffb3b3",
+      "#ffb3b3"
+    ]
+  },
+  {
+    "text": "light reds",
+    "colors": [
+      "#ffb3b3",
+      "#ffb3b3",
+      "#ffb3b3",
+      "#ffb3b3"
+    ]
+  },
+  {
+    "text": "light green",
+    "colors": [
+      "#90ee90",
+      "#90ee90",
+      "#90ee90",
+      "#90ee90"
+    ]
+  },
+  {
+    "text": "light green palette",
+    "colors": [
+      "#90ee90",
+      "#90ee90",
+      "#90ee90",
+      "#90ee90"
+    ]
+  },
+  {
+    "text": "light greens",
+    "colors": [
+      "#90ee90",
+      "#90ee90",
+      "#90ee90",
+      "#90ee90"
+    ]
+  },
+  {
+    "text": "light blue",
+    "colors": [
+      "#add8e6",
+      "#add8e6",
+      "#add8e6",
+      "#add8e6"
+    ]
+  },
+  {
+    "text": "light blue palette",
+    "colors": [
+      "#add8e6",
+      "#add8e6",
+      "#add8e6",
+      "#add8e6"
+    ]
+  },
+  {
+    "text": "light blues",
+    "colors": [
+      "#add8e6",
+      "#add8e6",
+      "#add8e6",
+      "#add8e6"
+    ]
+  },
+  {
+    "text": "light gray",
+    "colors": [
+      "#d3d3d3",
+      "#d3d3d3",
+      "#d3d3d3",
+      "#d3d3d3"
+    ]
+  },
+  {
+    "text": "light gray palette",
+    "colors": [
+      "#d3d3d3",
+      "#d3d3d3",
+      "#d3d3d3",
+      "#d3d3d3"
+    ]
+  },
+  {
+    "text": "light grays",
+    "colors": [
+      "#d3d3d3",
+      "#d3d3d3",
+      "#d3d3d3",
+      "#d3d3d3"
+    ]
+  },
+  {
+    "text": "orange",
+    "colors": [
+      "#ff8800",
+      "#ff8800",
+      "#ff8800",
+      "#ff8800"
+    ]
+  },
+  {
+    "text": "orange palette",
+    "colors": [
+      "#ff8800",
+      "#ff8800",
+      "#ff8800",
+      "#ff8800"
+    ]
+  },
+  {
+    "text": "oranges",
+    "colors": [
+      "#ff8800",
+      "#ff8800",
+      "#ff8800",
+      "#ff8800"
+    ]
+  },
+  {
+    "text": "brown",
+    "colors": [
+      "#8b4513",
+      "#8b4513",
+      "#8b4513",
+      "#8b4513"
+    ]
+  },
+  {
+    "text": "brown palette",
+    "colors": [
+      "#8b4513",
+      "#8b4513",
+      "#8b4513",
+      "#8b4513"
+    ]
+  },
+  {
+    "text": "browns",
+    "colors": [
+      "#8b4513",
+      "#8b4513",
+      "#8b4513",
+      "#8b4513"
+    ]
+  },
+  {
+    "text": "gold",
+    "colors": [
+      "#ffd700",
+      "#ffd700",
+      "#ffd700",
+      "#ffd700"
+    ]
+  },
+  {
+    "text": "gold palette",
+    "colors": [
+      "#ffd700",
+      "#ffd700",
+      "#ffd700",
+      "#ffd700"
+    ]
+  },
+  {
+    "text": "golds",
+    "colors": [
+      "#ffd700",
+      "#ffd700",
+      "#ffd700",
+      "#ffd700"
+    ]
+  },
+  {
+    "text": "pink",
+    "colors": [
+      "#ffc0cb",
+      "#ffc0cb",
+      "#ffc0cb",
+      "#ffc0cb"
+    ]
+  },
+  {
+    "text": "pink palette",
+    "colors": [
+      "#ffc0cb",
+      "#ffc0cb",
+      "#ffc0cb",
+      "#ffc0cb"
+    ]
+  },
+  {
+    "text": "pinks",
+    "colors": [
+      "#ffc0cb",
+      "#ffc0cb",
+      "#ffc0cb",
+      "#ffc0cb"
+    ]
+  },
+  {
+    "text": "purple",
+    "colors": [
+      "#800080",
+      "#800080",
+      "#800080",
+      "#800080"
+    ]
+  },
+  {
+    "text": "purple palette",
+    "colors": [
+      "#800080",
+      "#800080",
+      "#800080",
+      "#800080"
+    ]
+  },
+  {
+    "text": "purples",
+    "colors": [
+      "#800080",
+      "#800080",
+      "#800080",
+      "#800080"
+    ]
+  },
+  {
+    "text": "violet",
+    "colors": [
+      "#ee82ee",
+      "#ee82ee",
+      "#ee82ee",
+      "#ee82ee"
+    ]
+  },
+  {
+    "text": "violet palette",
+    "colors": [
+      "#ee82ee",
+      "#ee82ee",
+      "#ee82ee",
+      "#ee82ee"
+    ]
+  },
+  {
+    "text": "violets",
+    "colors": [
+      "#ee82ee",
+      "#ee82ee",
+      "#ee82ee",
+      "#ee82ee"
+    ]
+  },
+  {
+    "text": "turquoise",
+    "colors": [
+      "#40e0d0",
+      "#40e0d0",
+      "#40e0d0",
+      "#40e0d0"
+    ]
+  },
+  {
+    "text": "turquoise palette",
+    "colors": [
+      "#40e0d0",
+      "#40e0d0",
+      "#40e0d0",
+      "#40e0d0"
+    ]
+  },
+  {
+    "text": "turquoises",
+    "colors": [
+      "#40e0d0",
+      "#40e0d0",
+      "#40e0d0",
+      "#40e0d0"
+    ]
+  },
+  {
+    "text": "teal",
+    "colors": [
+      "#008080",
+      "#008080",
+      "#008080",
+      "#008080"
+    ]
+  },
+  {
+    "text": "teal palette",
+    "colors": [
+      "#008080",
+      "#008080",
+      "#008080",
+      "#008080"
+    ]
+  },
+  {
+    "text": "teals",
+    "colors": [
+      "#008080",
+      "#008080",
+      "#008080",
+      "#008080"
+    ]
+  },
+  {
+    "text": "navy",
+    "colors": [
+      "#000080",
+      "#000080",
+      "#000080",
+      "#000080"
+    ]
+  },
+  {
+    "text": "navy palette",
+    "colors": [
+      "#000080",
+      "#000080",
+      "#000080",
+      "#000080"
+    ]
+  },
+  {
+    "text": "navys",
+    "colors": [
+      "#000080",
+      "#000080",
+      "#000080",
+      "#000080"
+    ]
+  },
+  {
+    "text": "indigo",
+    "colors": [
+      "#4b0082",
+      "#4b0082",
+      "#4b0082",
+      "#4b0082"
+    ]
+  },
+  {
+    "text": "indigo palette",
+    "colors": [
+      "#4b0082",
+      "#4b0082",
+      "#4b0082",
+      "#4b0082"
+    ]
+  },
+  {
+    "text": "indigos",
+    "colors": [
+      "#4b0082",
+      "#4b0082",
+      "#4b0082",
+      "#4b0082"
+    ]
+  },
+  {
+    "text": "olive",
+    "colors": [
+      "#808000",
+      "#808000",
+      "#808000",
+      "#808000"
+    ]
+  },
+  {
+    "text": "olive palette",
+    "colors": [
+      "#808000",
+      "#808000",
+      "#808000",
+      "#808000"
+    ]
+  },
+  {
+    "text": "olives",
+    "colors": [
+      "#808000",
+      "#808000",
+      "#808000",
+      "#808000"
+    ]
+  },
+  {
+    "text": "khaki",
+    "colors": [
+      "#f0e68c",
+      "#f0e68c",
+      "#f0e68c",
+      "#f0e68c"
+    ]
+  },
+  {
+    "text": "khaki palette",
+    "colors": [
+      "#f0e68c",
+      "#f0e68c",
+      "#f0e68c",
+      "#f0e68c"
+    ]
+  },
+  {
+    "text": "khakis",
+    "colors": [
+      "#f0e68c",
+      "#f0e68c",
+      "#f0e68c",
+      "#f0e68c"
+    ]
+  },
+  {
+    "text": "beige",
+    "colors": [
+      "#f5f5dc",
+      "#f5f5dc",
+      "#f5f5dc",
+      "#f5f5dc"
+    ]
+  },
+  {
+    "text": "beige palette",
+    "colors": [
+      "#f5f5dc",
+      "#f5f5dc",
+      "#f5f5dc",
+      "#f5f5dc"
+    ]
+  },
+  {
+    "text": "beiges",
+    "colors": [
+      "#f5f5dc",
+      "#f5f5dc",
+      "#f5f5dc",
+      "#f5f5dc"
+    ]
+  },
+  {
+    "text": "tan",
+    "colors": [
+      "#d2b48c",
+      "#d2b48c",
+      "#d2b48c",
+      "#d2b48c"
+    ]
+  },
+  {
+    "text": "tan palette",
+    "colors": [
+      "#d2b48c",
+      "#d2b48c",
+      "#d2b48c",
+      "#d2b48c"
+    ]
+  },
+  {
+    "text": "tans",
+    "colors": [
+      "#d2b48c",
+      "#d2b48c",
+      "#d2b48c",
+      "#d2b48c"
+    ]
+  },
+  {
+    "text": "maroon",
+    "colors": [
+      "#800000",
+      "#800000",
+      "#800000",
+      "#800000"
+    ]
+  },
+  {
+    "text": "maroon palette",
+    "colors": [
+      "#800000",
+      "#800000",
+      "#800000",
+      "#800000"
+    ]
+  },
+  {
+    "text": "maroons",
+    "colors": [
+      "#800000",
+      "#800000",
+      "#800000",
+      "#800000"
+    ]
+  },
+  {
+    "text": "lime",
+    "colors": [
+      "#00ff00",
+      "#00ff00",
+      "#00ff00",
+      "#00ff00"
+    ]
+  },
+  {
+    "text": "lime palette",
+    "colors": [
+      "#00ff00",
+      "#00ff00",
+      "#00ff00",
+      "#00ff00"
+    ]
+  },
+  {
+    "text": "limes",
+    "colors": [
+      "#00ff00",
+      "#00ff00",
+      "#00ff00",
+      "#00ff00"
+    ]
+  },
+  {
+    "text": "aqua",
+    "colors": [
+      "#00ffff",
+      "#00ffff",
+      "#00ffff",
+      "#00ffff"
+    ]
+  },
+  {
+    "text": "aqua palette",
+    "colors": [
+      "#00ffff",
+      "#00ffff",
+      "#00ffff",
+      "#00ffff"
+    ]
+  },
+  {
+    "text": "aquas",
+    "colors": [
+      "#00ffff",
+      "#00ffff",
+      "#00ffff",
+      "#00ffff"
+    ]
+  },
+  {
+    "text": "fuchsia",
+    "colors": [
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff"
+    ]
+  },
+  {
+    "text": "fuchsia palette",
+    "colors": [
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff"
+    ]
+  },
+  {
+    "text": "fuchsias",
+    "colors": [
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff",
+      "#ff00ff"
+    ]
+  },
+  {
+    "text": "scarlet",
+    "colors": [
+      "#ff2400",
+      "#ff2400",
+      "#ff2400",
+      "#ff2400"
+    ]
+  },
+  {
+    "text": "scarlet palette",
+    "colors": [
+      "#ff2400",
+      "#ff2400",
+      "#ff2400",
+      "#ff2400"
+    ]
+  },
+  {
+    "text": "scarlets",
+    "colors": [
+      "#ff2400",
+      "#ff2400",
+      "#ff2400",
+      "#ff2400"
+    ]
+  },
+  {
+    "text": "crimson",
+    "colors": [
+      "#dc143c",
+      "#dc143c",
+      "#dc143c",
+      "#dc143c"
+    ]
+  },
+  {
+    "text": "crimson palette",
+    "colors": [
+      "#dc143c",
+      "#dc143c",
+      "#dc143c",
+      "#dc143c"
+    ]
+  },
+  {
+    "text": "crimsons",
+    "colors": [
+      "#dc143c",
+      "#dc143c",
+      "#dc143c",
+      "#dc143c"
+    ]
+  },
+  {
+    "text": "red and blue",
+    "colors": [
+      "#ff0000",
+      "#0000ff",
+      "#ff0000",
+      "#0000ff"
+    ]
+  },
+  {
+    "text": "red and green",
+    "colors": [
+      "#ff0000",
+      "#00ff00",
+      "#ff0000",
+      "#00ff00"
+    ]
+  },
+  {
+    "text": "red and yellow",
+    "colors": [
+      "#ff0000",
+      "#ffff00",
+      "#ff0000",
+      "#ffff00"
+    ]
+  },
+  {
+    "text": "blue and yellow",
+    "colors": [
+      "#0000ff",
+      "#ffff00",
+      "#0000ff",
+      "#ffff00"
+    ]
+  },
+  {
+    "text": "blue and green",
+    "colors": [
+      "#0000ff",
+      "#00ff00",
+      "#0000ff",
+      "#00ff00"
+    ]
+  },
+  {
+    "text": "green and yellow",
+    "colors": [
+      "#00ff00",
+      "#ffff00",
+      "#00ff00",
+      "#ffff00"
+    ]
+  },
+  {
+    "text": "warm colors",
+    "colors": [
+      "#ff0000",
+      "#ff8800",
+      "#ffff00",
+      "#ff0000"
+    ]
+  },
+  {
+    "text": "cool colors",
+    "colors": [
+      "#0000ff",
+      "#00ffff",
+      "#00ff00",
+      "#0000ff"
+    ]
+  },
+  {
+    "text": "dark colors",
+    "colors": [
+      "#000000",
+      "#8b0000",
+      "#006400",
+      "#00008b"
+    ]
+  },
+  {
+    "text": "light colors",
+    "colors": [
+      "#ffffff",
+      "#ffb3b3",
+      "#90ee90",
+      "#add8e6"
+    ]
+  },
+  {
+    "text": "pastel colors",
+    "colors": [
+      "#ffb3b3",
+      "#90ee90",
+      "#add8e6",
+      "#ffb3d9"
+    ]
+  },
+  {
+    "text": "earth tones",
+    "colors": [
+      "#8b4513",
+      "#d2b48c",
+      "#808000",
+      "#a0826d"
+    ]
+  }
+]

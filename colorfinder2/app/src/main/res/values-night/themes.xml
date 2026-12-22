@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Colorfinder2" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Color attributes -->
+        <item name="colorPrimary">@color/nature_ui_text_primary</item>
+        <item name="colorOnPrimary">@color/nature_ui_background</item>
+        <item name="colorPrimaryContainer">@color/nature_ui_card_background</item>
+        <item name="colorOnPrimaryContainer">@color/nature_ui_text_primary</item>
+        <item name="colorSecondary">@color/nature_ui_text_secondary</item>
+        <item name="colorOnSecondary">@color/nature_ui_background</item>
+        <item name="colorSecondaryContainer">@color/nature_ui_card_background</item>
+        <item name="colorOnSecondaryContainer">@color/nature_ui_text_secondary</item>
+        <item name="colorTertiary">@color/nature_ui_icon_tint_1</item>
+        <item name="colorOnTertiary">@color/nature_ui_text_primary</item>
+        <item name="colorTertiaryContainer">@color/nature_ui_card_background</item>
+        <item name="colorOnTertiaryContainer">@color/nature_ui_text_primary</item>
+        <item name="colorError">@color/icon_red</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/icon_red</item>
+        <item name="colorOnErrorContainer">@color/white</item>
+        <item name="android:colorBackground">@color/nature_ui_background</item>
+        <item name="colorOnBackground">@color/nature_ui_text_primary</item>
+        <item name="colorSurface">@color/nature_ui_background</item>
+        <item name="colorOnSurface">@color/nature_ui_text_primary</item>
+        <item name="colorSurfaceVariant">@color/nature_ui_card_background</item>
+        <item name="colorOnSurfaceVariant">@color/nature_ui_text_secondary</item>
+        <item name="colorOutline">@color/nature_ui_text_secondary</item>
+        <item name="colorOutlineVariant">@color/nature_ui_text_secondary</item>
+        <item name="colorSurfaceInverse">@color/nature_ui_text_primary</item>
+        <item name="colorOnSurfaceInverse">@color/nature_ui_background</item>
+        <item name="colorPrimaryInverse">@color/nature_ui_text_primary</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
