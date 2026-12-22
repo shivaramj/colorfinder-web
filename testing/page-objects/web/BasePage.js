@@ -1,4 +1,4 @@
-const { By, until } = require('selenium-webdriver');
+const { By, Key, until } = require('selenium-webdriver');
 const { config } = require('../../config/env');
 
 class BasePage {
@@ -27,7 +27,9 @@ class BasePage {
 
   async type(locator, text, clearFirst = true) {
     const el = await this.waitVisible(locator);
-    if (clearFirst) await el.clear();
+    if (clearFirst) {
+      await el.sendKeys(Key.chord(Key.CONTROL, 'a'), Key.BACK_SPACE);
+    }
     await el.sendKeys(text);
     return el;
   }

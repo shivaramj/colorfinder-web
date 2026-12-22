@@ -10,7 +10,7 @@ async function createWebDriver() {
   if (browser === 'chrome') {
     const options = new chrome.Options();
     if (config.headless) options.addArguments('--headless=new');
-    options.addArguments('--no-sandbox', '--disable-dev-shm-usage', '--window-size=1366,900');
+    options.addArguments('--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu', '--window-size=1366,900');
     return new Builder().forBrowser('chrome').setChromeOptions(options).build();
   }
   const options = new edge.Options();
