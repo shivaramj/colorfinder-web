@@ -16,6 +16,10 @@ permissions:
   contents: write
   actions: read
 
+concurrency:
+  group: consolidated-report
+  cancel-in-progress: false
+
 jobs:
   consolidate:
     runs-on: ubuntu-latest
