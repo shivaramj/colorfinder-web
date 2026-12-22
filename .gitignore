@@ -18,7 +18,13 @@ backend/__pycache__/
 
 # Testing artifacts & secrets
 testing/node_modules/
-testing/reports/
+testing/reports/*
+!testing/reports/excel/
+!testing/reports/excel/MASTER_SOFTWARE_TEST_REPORT.xlsx
+!testing/reports/html/
+!testing/reports/html/index.html
+!testing/reports/json/
+!testing/reports/json/master-results.json
 testing/.tmp_php_backend/
 testing/.env
 testing/mochawesome-report/
