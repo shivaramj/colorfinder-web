@@ -63,11 +63,10 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           script: |
-            cd testing
-            mkdir -p reports
-            npx appium --port 4723 > reports/appium.log 2>&1 &
+            mkdir -p testing/reports
+            cd testing && npx appium --port 4723 > reports/appium.log 2>&1 &
             timeout 60 sh -c 'until curl -sf http://127.0.0.1:4723/status; do sleep 2; done'
-            npm run test:android
+            cd testing && npm run test:android
 
       - name: Upload Android reports
         if: always()
