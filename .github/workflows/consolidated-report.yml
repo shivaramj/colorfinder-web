@@ -1,26 +1,56 @@
 name: Consolidated Report
 on:
-  push:
-    branches: [main, master]
+  workflow_run:
+    workflows:
+      - Web Selenium Tests
+      - Android Appium Tests
+      - Backend API Tests
+      - Database & Integration Tests
+      - Security Assessment
+      - Performance Tests
+      - Full Regression Tests
+    types: [completed]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  actions: read
 
 jobs:
   consolidate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+
       - name: Install testing dependencies
         working-directory: testing
         run: npm ci || npm install
-      - name: Generate Excel and HTML reports
+
+      - name: Download artifacts from triggering workflow run
+        if: github.event_name == 'workflow_run'
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ github.event.workflow_run.id }}
+          path: testing/downloaded-artifacts
+
+      - name: Collect downloaded suite JSONs
+        if: github.event_name == 'workflow_run'
+        run: |
+          mkdir -p testing/reports/json
+          find testing/downloaded-artifacts -type f -name '*.json' -exec cp -f {} testing/reports/json/ \; || true
+
+      - name: Merge suite results and regenerate Excel & HTML reports
         working-directory: testing
-        run: npm run report
+        run: node scripts/merge-and-report.js
+
       - name: Write GitHub Step Summary
         working-directory: testing
         run: |
@@ -52,6 +82,20 @@ jobs:
             ];
             fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
           "
+
+      - name: Commit updated Excel, HTML, and JSON reports to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f testing/reports/excel/MASTER_SOFTWARE_TEST_REPORT.xlsx testing/reports/html/index.html testing/reports/json/master-results.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Master Excel & HTML test reports [skip ci]"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          else
+            echo "No report changes to commit."
+          fi
+
       - name: Upload consolidated reports
         if: always()
         uses: actions/upload-artifact@v4
