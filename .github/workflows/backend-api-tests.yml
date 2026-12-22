@@ -43,11 +43,11 @@ jobs:
           ML_API_BASE_URL: http://127.0.0.1:8000
         run: |
           for i in $(seq 1 30); do (echo >/dev/tcp/127.0.0.1/3306) 2>/dev/null && break; sleep 1; done
-          cd testing && npm run seed && cd ..
+          (cd testing && npm run seed)
           php -S 127.0.0.1:8088 -t php-backend &
-          cd backend && uvicorn main:app --host 127.0.0.1 --port 8000 &
+          (cd backend && uvicorn main:app --host 127.0.0.1 --port 8000) &
           for i in $(seq 1 30); do curl -s http://127.0.0.1:8000/health >/dev/null && break; sleep 1; done
-          cd ../testing && npm run test:api
+          cd testing && npm run test:api
       - name: Upload API reports
         if: always()
         uses: actions/upload-artifact@v4

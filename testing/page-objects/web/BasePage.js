@@ -19,6 +19,8 @@ class BasePage {
 
   async click(locator, timeout = 10000) {
     const el = await this.waitVisible(locator, timeout);
+    await this.driver.executeScript('arguments[0].scrollIntoView({block:"center"});', el);
+    await this.driver.sleep(100);
     await el.click();
     return el;
   }
