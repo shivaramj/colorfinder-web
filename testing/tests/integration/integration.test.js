@@ -39,15 +39,16 @@ describe('Cross-Platform Integration Suite (INT-001 to INT-030)', () => {
   });
 
   it('INT-003: Save color via API and verify persistence in MySQL colors table', async () => {
-    const res = await api.post('/api/save_color.php', { hex: '#ABCDEF', time: 'TEST_INT_03' });
+    const tag = `TEST_INT_03_${Date.now()}`;
+    const res = await api.post('/api/save_color.php', { hex: '#ABCDEF', time: tag });
     expect(res.status).to.equal(200);
-    const [rows] = await conn.query('SELECT * FROM colors WHERE hex = ? AND time = ?', ['#ABCDEF', 'TEST_INT_03']);
+    const [rows] = await conn.query('SELECT * FROM colors WHERE hex = ? AND time = ?', ['#ABCDEF', tag]);
     expect(rows.length).to.equal(1);
   });
 
   it('INT-004: Saved color appears in get_colors.php response', async () => {
     const res = await api.get('/api/get_colors.php');
-    const found = res.data.colors.some((c) => c.hex === '#ABCDEF' && c.time === 'TEST_INT_03');
+    const found = res.data.colors.some((c) => c.hex === '#ABCDEF' && String(c.time).startsWith('TEST_INT_03'));
     expect(found).to.equal(true);
   });
 
