@@ -1,0 +1,40 @@
+name: Database & Integration Tests
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  db-integration:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+          MYSQL_DATABASE: colorfinder_test
+        ports:
+          - 3306:3306
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install testing dependencies
+        working-directory: testing
+        run: npm ci
+      - name: Run DB & Integration tests
+        working-directory: testing
+        run: |
+          npm run seed
+          npm run test:database
+          npm run test:integration
+      - name: Upload DB & Integration reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: db-integration-reports
+          path: testing/reports/

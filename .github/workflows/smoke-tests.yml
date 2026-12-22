@@ -1,0 +1,30 @@
+name: Smoke Tests
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install testing dependencies
+        working-directory: testing
+        run: npm ci
+      - name: Verify test inventory
+        working-directory: testing
+        run: npm run verify:coverage
+      - name: Upload test inventory
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-reports
+          path: testing/reports/

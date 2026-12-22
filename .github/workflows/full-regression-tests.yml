@@ -1,0 +1,29 @@
+name: Full Regression Tests
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install dependencies
+        working-directory: testing
+        run: npm ci
+      - name: Run full regression suite
+        working-directory: testing
+        run: npm run test:all
+      - name: Publish Master Excel & HTML Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: full-regression-reports
+          path: testing/reports/
