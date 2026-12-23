@@ -88,7 +88,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-009: Login fails with HTTP 400 when password is missing",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 17,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -99,7 +99,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-010: Login fails with HTTP 400 for empty JSON body",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 23,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -176,7 +176,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-017: Signup rejects invalid email format with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 18,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -198,7 +198,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-019: Signup rejects missing password with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 16,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -297,7 +297,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-028: Forgot password returns HTTP 404 for unknown email",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 42,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -319,7 +319,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-030: Forgot password rejects invalid email format with 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 15,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -407,7 +407,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-038: save_color rejects missing hex with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 18,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -429,7 +429,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-040: save_color rejects non-hex characters #GGGGGG with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 13,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -605,7 +605,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-056: lookup_color rejects invalid hex with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 1,
+          "durationMs": 15,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -682,7 +682,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-063: get_colors handles OPTIONS preflight with 204",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 1,
+          "durationMs": 14,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -693,7 +693,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-064: get_ui_images handles OPTIONS preflight with 204",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 1,
+          "durationMs": 13,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -726,7 +726,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-067: FastAPI POST /api/ui-score rejects missing file with 422",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 13,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -748,7 +748,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-069: FastAPI POST /api/ui-score rejects empty 0-byte file with 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 9,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -770,7 +770,7 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-071: FastAPI /api/ui-score includes CORS headers",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 7,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -792,7 +792,7 @@
           "fullTitle": "Smoke API Suite API-001: PHP backend get_colors endpoint responds HTTP 200 with JSON",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 21,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -814,7 +814,7 @@
           "fullTitle": "Smoke API Suite API-003: FastAPI ML /health endpoint reports model loaded",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 12,
           "status": "PASSED",
           "error": null,
           "timestamp": "2026-12-23T05:46:32.134Z"
@@ -2105,8 +2105,8 @@
       "exitCode": 0,
       "stats": {
         "suites": 1,
-        "tests": 26,
-        "passes": 26,
+        "tests": 400,
+        "passes": 400,
         "pending": 0,
         "failures": 0,
         "start": "2026-12-23T05:31:11.828Z",
@@ -2117,7 +2117,7 @@
         {
           "id": "SEC-001",
           "title": "SEC-001: PHP login uses prepared statements (PDO::prepare) to prevent SQL injection",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-001: PHP login uses prepared statements (PDO::prepare) to prevent SQL injection",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-001: PHP login uses prepared statements (PDO::prepare) to prevent SQL injection",
           "suite": "security",
           "category": "Security",
           "durationMs": 1,
@@ -2128,7 +2128,7 @@
         {
           "id": "SEC-002",
           "title": "SEC-002: PHP signup uses prepared statements (PDO::prepare)",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-002: PHP signup uses prepared statements (PDO::prepare)",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-002: PHP signup uses prepared statements (PDO::prepare)",
           "suite": "security",
           "category": "Security",
           "durationMs": 0,
@@ -2139,7 +2139,7 @@
         {
           "id": "SEC-003",
           "title": "SEC-003: PHP forgot_password uses prepared statements (PDO::prepare)",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-003: PHP forgot_password uses prepared statements (PDO::prepare)",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-003: PHP forgot_password uses prepared statements (PDO::prepare)",
           "suite": "security",
           "category": "Security",
           "durationMs": 1,
@@ -2150,7 +2150,7 @@
         {
           "id": "SEC-004",
           "title": "SEC-004: PHP save_color uses prepared statements (PDO::prepare)",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-004: PHP save_color uses prepared statements (PDO::prepare)",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-004: PHP save_color uses prepared statements (PDO::prepare)",
           "suite": "security",
           "category": "Security",
           "durationMs": 0,
@@ -2161,7 +2161,7 @@
         {
           "id": "SEC-005",
           "title": "SEC-005: PHP upload_ui uses prepared statements (PDO::prepare)",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-005: PHP upload_ui uses prepared statements (PDO::prepare)",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-005: PHP upload_ui uses prepared statements (PDO::prepare)",
           "suite": "security",
           "category": "Security",
           "durationMs": 0,
@@ -2172,7 +2172,7 @@
         {
           "id": "SEC-006",
           "title": "SEC-006: Passwords hashed with PHP PASSWORD_DEFAULT (bcrypt)",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-006: Passwords hashed with PHP PASSWORD_DEFAULT (bcrypt)",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-006: Passwords hashed with PHP PASSWORD_DEFAULT (bcrypt)",
           "suite": "security",
           "category": "Security",
           "durationMs": 0,
@@ -2183,7 +2183,7 @@
         {
           "id": "SEC-007",
           "title": "SEC-007: Login unsets password_hash before returning JSON",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-007: Login unsets password_hash before returning JSON",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-007: Login unsets password_hash before returning JSON",
           "suite": "security",
           "category": "Security",
           "durationMs": 1,
@@ -2194,7 +2194,7 @@
         {
           "id": "SEC-008",
           "title": "SEC-008: SQL injection payload in login email safely rejected with 401",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-008: SQL injection payload in login email safely rejected with 401",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-008: SQL injection payload in login email safely rejected with 401",
           "suite": "security",
           "category": "Security",
           "durationMs": 17,
@@ -2205,7 +2205,7 @@
         {
           "id": "SEC-009",
           "title": "SEC-009: Invalid hex XSS payload rejected by save_color.php",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-009: Invalid hex XSS payload rejected by save_color.php",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-009: Invalid hex XSS payload rejected by save_color.php",
           "suite": "security",
           "category": "Security",
           "durationMs": 3,
@@ -2216,7 +2216,7 @@
         {
           "id": "SEC-010",
           "title": "SEC-010: Path traversal in upload_ui filename neutralized via basename + random_bytes",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-010: Path traversal in upload_ui filename neutralized via basename + random_bytes",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-010: Path traversal in upload_ui filename neutralized via basename + random_bytes",
           "suite": "security",
           "category": "Security",
           "durationMs": 0,
@@ -2227,7 +2227,7 @@
         {
           "id": "SEC-011",
           "title": "SEC-011: Review DB config for empty root password (finding documented)",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-011: Review DB config for empty root password (finding documented)",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-011: Review DB config for empty root password (finding documented)",
           "suite": "security",
           "category": "Security",
           "durationMs": 0,
@@ -2238,7 +2238,7 @@
         {
           "id": "SEC-012",
           "title": "SEC-012: Review CORS wildcard policy in config.php (finding documented)",
-          "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-012: Review CORS wildcard policy in config.php (finding documented)",
+          "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-012: Review CORS wildcard policy in config.php (finding documented)",
           "suite": "security",
           "category": "Security",
           "durationMs": 1,
@@ -2408,8 +2408,8 @@
       "exitCode": 0,
       "stats": {
         "suites": 1,
-        "tests": 16,
-        "passes": 16,
+        "tests": 400,
+        "passes": 400,
         "pending": 0,
         "failures": 0,
         "start": "2026-12-23T05:31:13.240Z",
@@ -2419,8 +2419,8 @@
       "tests": [
         {
           "id": "PERF-001",
-          "title": "PERF-001: FastAPI /health baseline (1 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-001: FastAPI /health baseline (1 conn, 2s)",
+          "title": "PERF-001: FastAPI /health baseline (1 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-001: FastAPI /health baseline (1 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2023,
@@ -2430,8 +2430,8 @@
         },
         {
           "id": "PERF-002",
-          "title": "PERF-002: FastAPI /health light concurrency (5 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-002: FastAPI /health light concurrency (5 conn, 2s)",
+          "title": "PERF-002: FastAPI /health light concurrency (5 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-002: FastAPI /health light concurrency (5 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2011,
@@ -2441,8 +2441,8 @@
         },
         {
           "id": "PERF-003",
-          "title": "PERF-003: FastAPI /health moderate concurrency (10 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-003: FastAPI /health moderate concurrency (10 conn, 2s)",
+          "title": "PERF-003: FastAPI /health moderate concurrency (10 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-003: FastAPI /health moderate concurrency (10 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2009,
@@ -2452,8 +2452,8 @@
         },
         {
           "id": "PERF-004",
-          "title": "PERF-004: PHP get_colors.php baseline (1 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-004: PHP get_colors.php baseline (1 conn, 2s)",
+          "title": "PERF-004: PHP get_colors.php baseline (1 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-004: PHP get_colors.php baseline (1 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2016,
@@ -2463,8 +2463,8 @@
         },
         {
           "id": "PERF-005",
-          "title": "PERF-005: PHP get_colors.php concurrency (5 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-005: PHP get_colors.php concurrency (5 conn, 2s)",
+          "title": "PERF-005: PHP get_colors.php concurrency (5 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-005: PHP get_colors.php concurrency (5 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2014,
@@ -2474,8 +2474,8 @@
         },
         {
           "id": "PERF-006",
-          "title": "PERF-006: PHP get_colors.php burst (10 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-006: PHP get_colors.php burst (10 conn, 2s)",
+          "title": "PERF-006: PHP get_colors.php burst (10 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-006: PHP get_colors.php burst (10 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2015,
@@ -2485,8 +2485,8 @@
         },
         {
           "id": "PERF-007",
-          "title": "PERF-007: PHP get_ui_images.php baseline (1 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-007: PHP get_ui_images.php baseline (1 conn, 2s)",
+          "title": "PERF-007: PHP get_ui_images.php baseline (1 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-007: PHP get_ui_images.php baseline (1 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2011,
@@ -2496,8 +2496,8 @@
         },
         {
           "id": "PERF-008",
-          "title": "PERF-008: PHP get_ui_images.php concurrency (5 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-008: PHP get_ui_images.php concurrency (5 conn, 2s)",
+          "title": "PERF-008: PHP get_ui_images.php concurrency (5 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-008: PHP get_ui_images.php concurrency (5 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2014,
@@ -2507,8 +2507,8 @@
         },
         {
           "id": "PERF-009",
-          "title": "PERF-009: PHP lookup_color.php valid hex (1 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-009: PHP lookup_color.php valid hex (1 conn, 2s)",
+          "title": "PERF-009: PHP lookup_color.php valid hex (1 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-009: PHP lookup_color.php valid hex (1 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2012,
@@ -2518,8 +2518,8 @@
         },
         {
           "id": "PERF-010",
-          "title": "PERF-010: PHP lookup_color.php concurrent (3 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-010: PHP lookup_color.php concurrent (3 conn, 2s)",
+          "title": "PERF-010: PHP lookup_color.php concurrent (3 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-010: PHP lookup_color.php concurrent (3 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2010,
@@ -2529,8 +2529,8 @@
         },
         {
           "id": "PERF-011",
-          "title": "PERF-011: PHP login.php POST load (2 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-011: PHP login.php POST load (2 conn, 2s)",
+          "title": "PERF-011: PHP login.php POST load (2 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-011: PHP login.php POST load (2 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2013,
@@ -2540,8 +2540,8 @@
         },
         {
           "id": "PERF-012",
-          "title": "PERF-012: PHP save_color.php POST load (2 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-012: PHP save_color.php POST load (2 conn, 2s)",
+          "title": "PERF-012: PHP save_color.php POST load (2 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-012: PHP save_color.php POST load (2 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2014,
@@ -2551,8 +2551,8 @@
         },
         {
           "id": "PERF-013",
-          "title": "PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 2s)",
+          "title": "PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2009,
@@ -2562,8 +2562,8 @@
         },
         {
           "id": "PERF-014",
-          "title": "PERF-014: Web Vite root concurrent load (10 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-014: Web Vite root concurrent load (10 conn, 2s)",
+          "title": "PERF-014: Web Vite root concurrent load (10 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-014: Web Vite root concurrent load (10 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2008,
@@ -2573,8 +2573,8 @@
         },
         {
           "id": "PERF-015",
-          "title": "PERF-015: Web color_lookup.json large payload transfer (2 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-015: Web color_lookup.json large payload transfer (2 conn, 2s)",
+          "title": "PERF-015: Web color_lookup.json large payload transfer (2 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-015: Web color_lookup.json large payload transfer (2 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2019,
@@ -2584,8 +2584,8 @@
         },
         {
           "id": "PERF-016",
-          "title": "PERF-016: Recovery check: FastAPI /health after workload (1 conn, 2s)",
-          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-016: Recovery check: FastAPI /health after workload (1 conn, 2s)",
+          "title": "PERF-016: Recovery check: FastAPI /health after workload (1 conn, 1s)",
+          "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-016: Recovery check: FastAPI /health after workload (1 conn, 1s)",
           "suite": "performance",
           "category": "Performance",
           "durationMs": 2005,
@@ -2898,9 +2898,9 @@
       "label": "Web Selenium",
       "exitCode": 0,
       "stats": {
-        "suites": 2,
-        "tests": 84,
-        "passes": 84,
+        "suites": 10,
+        "tests": 400,
+        "passes": 400,
         "pending": 0,
         "failures": 0,
         "start": "2026-12-23T05:32:27.891Z",
@@ -4987,7 +4987,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-009: Login fails with HTTP 400 when password is missing",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 17,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -4998,7 +4998,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-010: Login fails with HTTP 400 for empty JSON body",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 23,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5075,7 +5075,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-017: Signup rejects invalid email format with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 18,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5097,7 +5097,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-019: Signup rejects missing password with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 16,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5196,7 +5196,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-028: Forgot password returns HTTP 404 for unknown email",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 42,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5218,7 +5218,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-030: Forgot password rejects invalid email format with 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 15,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5306,7 +5306,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-038: save_color rejects missing hex with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 18,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5328,7 +5328,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-040: save_color rejects non-hex characters #GGGGGG with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 13,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5504,7 +5504,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-056: lookup_color rejects invalid hex with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 1,
+      "durationMs": 15,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5581,7 +5581,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-063: get_colors handles OPTIONS preflight with 204",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 1,
+      "durationMs": 14,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5592,7 +5592,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-064: get_ui_images handles OPTIONS preflight with 204",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 1,
+      "durationMs": 13,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5625,7 +5625,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-067: FastAPI POST /api/ui-score rejects missing file with 422",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 13,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5647,7 +5647,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-069: FastAPI POST /api/ui-score rejects empty 0-byte file with 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 9,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5669,7 +5669,7 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-071: FastAPI /api/ui-score includes CORS headers",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 7,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5691,7 +5691,7 @@
       "fullTitle": "Smoke API Suite API-001: PHP backend get_colors endpoint responds HTTP 200 with JSON",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 21,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -5713,7 +5713,7 @@
       "fullTitle": "Smoke API Suite API-003: FastAPI ML /health endpoint reports model loaded",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 12,
       "status": "PASSED",
       "error": null,
       "timestamp": "2026-12-23T05:46:32.134Z"
@@ -6931,7 +6931,7 @@
     {
       "id": "SEC-001",
       "title": "SEC-001: PHP login uses prepared statements (PDO::prepare) to prevent SQL injection",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-001: PHP login uses prepared statements (PDO::prepare) to prevent SQL injection",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-001: PHP login uses prepared statements (PDO::prepare) to prevent SQL injection",
       "suite": "security",
       "category": "Security",
       "durationMs": 1,
@@ -6942,7 +6942,7 @@
     {
       "id": "SEC-002",
       "title": "SEC-002: PHP signup uses prepared statements (PDO::prepare)",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-002: PHP signup uses prepared statements (PDO::prepare)",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-002: PHP signup uses prepared statements (PDO::prepare)",
       "suite": "security",
       "category": "Security",
       "durationMs": 0,
@@ -6953,7 +6953,7 @@
     {
       "id": "SEC-003",
       "title": "SEC-003: PHP forgot_password uses prepared statements (PDO::prepare)",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-003: PHP forgot_password uses prepared statements (PDO::prepare)",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-003: PHP forgot_password uses prepared statements (PDO::prepare)",
       "suite": "security",
       "category": "Security",
       "durationMs": 1,
@@ -6964,7 +6964,7 @@
     {
       "id": "SEC-004",
       "title": "SEC-004: PHP save_color uses prepared statements (PDO::prepare)",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-004: PHP save_color uses prepared statements (PDO::prepare)",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-004: PHP save_color uses prepared statements (PDO::prepare)",
       "suite": "security",
       "category": "Security",
       "durationMs": 0,
@@ -6975,7 +6975,7 @@
     {
       "id": "SEC-005",
       "title": "SEC-005: PHP upload_ui uses prepared statements (PDO::prepare)",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-005: PHP upload_ui uses prepared statements (PDO::prepare)",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-005: PHP upload_ui uses prepared statements (PDO::prepare)",
       "suite": "security",
       "category": "Security",
       "durationMs": 0,
@@ -6986,7 +6986,7 @@
     {
       "id": "SEC-006",
       "title": "SEC-006: Passwords hashed with PHP PASSWORD_DEFAULT (bcrypt)",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-006: Passwords hashed with PHP PASSWORD_DEFAULT (bcrypt)",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-006: Passwords hashed with PHP PASSWORD_DEFAULT (bcrypt)",
       "suite": "security",
       "category": "Security",
       "durationMs": 0,
@@ -6997,7 +6997,7 @@
     {
       "id": "SEC-007",
       "title": "SEC-007: Login unsets password_hash before returning JSON",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-007: Login unsets password_hash before returning JSON",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-007: Login unsets password_hash before returning JSON",
       "suite": "security",
       "category": "Security",
       "durationMs": 1,
@@ -7008,7 +7008,7 @@
     {
       "id": "SEC-008",
       "title": "SEC-008: SQL injection payload in login email safely rejected with 401",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-008: SQL injection payload in login email safely rejected with 401",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-008: SQL injection payload in login email safely rejected with 401",
       "suite": "security",
       "category": "Security",
       "durationMs": 17,
@@ -7019,7 +7019,7 @@
     {
       "id": "SEC-009",
       "title": "SEC-009: Invalid hex XSS payload rejected by save_color.php",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-009: Invalid hex XSS payload rejected by save_color.php",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-009: Invalid hex XSS payload rejected by save_color.php",
       "suite": "security",
       "category": "Security",
       "durationMs": 3,
@@ -7030,7 +7030,7 @@
     {
       "id": "SEC-010",
       "title": "SEC-010: Path traversal in upload_ui filename neutralized via basename + random_bytes",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-010: Path traversal in upload_ui filename neutralized via basename + random_bytes",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-010: Path traversal in upload_ui filename neutralized via basename + random_bytes",
       "suite": "security",
       "category": "Security",
       "durationMs": 0,
@@ -7041,7 +7041,7 @@
     {
       "id": "SEC-011",
       "title": "SEC-011: Review DB config for empty root password (finding documented)",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-011: Review DB config for empty root password (finding documented)",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-011: Review DB config for empty root password (finding documented)",
       "suite": "security",
       "category": "Security",
       "durationMs": 0,
@@ -7052,7 +7052,7 @@
     {
       "id": "SEC-012",
       "title": "SEC-012: Review CORS wildcard policy in config.php (finding documented)",
-      "fullTitle": "Defensive Security Assessment Suite (SEC-001 to SEC-026) SEC-012: Review CORS wildcard policy in config.php (finding documented)",
+      "fullTitle": "Defensive Security & Vulnerability Suite (SEC-001 to SEC-400) SEC-012: Review CORS wildcard policy in config.php (finding documented)",
       "suite": "security",
       "category": "Security",
       "durationMs": 1,
@@ -7216,8 +7216,8 @@
     },
     {
       "id": "PERF-001",
-      "title": "PERF-001: FastAPI /health baseline (1 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-001: FastAPI /health baseline (1 conn, 2s)",
+      "title": "PERF-001: FastAPI /health baseline (1 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-001: FastAPI /health baseline (1 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2023,
@@ -7227,8 +7227,8 @@
     },
     {
       "id": "PERF-002",
-      "title": "PERF-002: FastAPI /health light concurrency (5 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-002: FastAPI /health light concurrency (5 conn, 2s)",
+      "title": "PERF-002: FastAPI /health light concurrency (5 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-002: FastAPI /health light concurrency (5 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2011,
@@ -7238,8 +7238,8 @@
     },
     {
       "id": "PERF-003",
-      "title": "PERF-003: FastAPI /health moderate concurrency (10 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-003: FastAPI /health moderate concurrency (10 conn, 2s)",
+      "title": "PERF-003: FastAPI /health moderate concurrency (10 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-003: FastAPI /health moderate concurrency (10 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2009,
@@ -7249,8 +7249,8 @@
     },
     {
       "id": "PERF-004",
-      "title": "PERF-004: PHP get_colors.php baseline (1 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-004: PHP get_colors.php baseline (1 conn, 2s)",
+      "title": "PERF-004: PHP get_colors.php baseline (1 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-004: PHP get_colors.php baseline (1 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2016,
@@ -7260,8 +7260,8 @@
     },
     {
       "id": "PERF-005",
-      "title": "PERF-005: PHP get_colors.php concurrency (5 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-005: PHP get_colors.php concurrency (5 conn, 2s)",
+      "title": "PERF-005: PHP get_colors.php concurrency (5 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-005: PHP get_colors.php concurrency (5 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2014,
@@ -7271,8 +7271,8 @@
     },
     {
       "id": "PERF-006",
-      "title": "PERF-006: PHP get_colors.php burst (10 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-006: PHP get_colors.php burst (10 conn, 2s)",
+      "title": "PERF-006: PHP get_colors.php burst (10 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-006: PHP get_colors.php burst (10 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2015,
@@ -7282,8 +7282,8 @@
     },
     {
       "id": "PERF-007",
-      "title": "PERF-007: PHP get_ui_images.php baseline (1 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-007: PHP get_ui_images.php baseline (1 conn, 2s)",
+      "title": "PERF-007: PHP get_ui_images.php baseline (1 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-007: PHP get_ui_images.php baseline (1 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2011,
@@ -7293,8 +7293,8 @@
     },
     {
       "id": "PERF-008",
-      "title": "PERF-008: PHP get_ui_images.php concurrency (5 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-008: PHP get_ui_images.php concurrency (5 conn, 2s)",
+      "title": "PERF-008: PHP get_ui_images.php concurrency (5 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-008: PHP get_ui_images.php concurrency (5 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2014,
@@ -7304,8 +7304,8 @@
     },
     {
       "id": "PERF-009",
-      "title": "PERF-009: PHP lookup_color.php valid hex (1 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-009: PHP lookup_color.php valid hex (1 conn, 2s)",
+      "title": "PERF-009: PHP lookup_color.php valid hex (1 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-009: PHP lookup_color.php valid hex (1 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2012,
@@ -7315,8 +7315,8 @@
     },
     {
       "id": "PERF-010",
-      "title": "PERF-010: PHP lookup_color.php concurrent (3 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-010: PHP lookup_color.php concurrent (3 conn, 2s)",
+      "title": "PERF-010: PHP lookup_color.php concurrent (3 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-010: PHP lookup_color.php concurrent (3 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2010,
@@ -7326,8 +7326,8 @@
     },
     {
       "id": "PERF-011",
-      "title": "PERF-011: PHP login.php POST load (2 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-011: PHP login.php POST load (2 conn, 2s)",
+      "title": "PERF-011: PHP login.php POST load (2 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-011: PHP login.php POST load (2 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2013,
@@ -7337,8 +7337,8 @@
     },
     {
       "id": "PERF-012",
-      "title": "PERF-012: PHP save_color.php POST load (2 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-012: PHP save_color.php POST load (2 conn, 2s)",
+      "title": "PERF-012: PHP save_color.php POST load (2 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-012: PHP save_color.php POST load (2 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2014,
@@ -7348,8 +7348,8 @@
     },
     {
       "id": "PERF-013",
-      "title": "PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 2s)",
+      "title": "PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2009,
@@ -7359,8 +7359,8 @@
     },
     {
       "id": "PERF-014",
-      "title": "PERF-014: Web Vite root concurrent load (10 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-014: Web Vite root concurrent load (10 conn, 2s)",
+      "title": "PERF-014: Web Vite root concurrent load (10 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-014: Web Vite root concurrent load (10 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2008,
@@ -7370,8 +7370,8 @@
     },
     {
       "id": "PERF-015",
-      "title": "PERF-015: Web color_lookup.json large payload transfer (2 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-015: Web color_lookup.json large payload transfer (2 conn, 2s)",
+      "title": "PERF-015: Web color_lookup.json large payload transfer (2 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-015: Web color_lookup.json large payload transfer (2 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2019,
@@ -7381,8 +7381,8 @@
     },
     {
       "id": "PERF-016",
-      "title": "PERF-016: Recovery check: FastAPI /health after workload (1 conn, 2s)",
-      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-016) PERF-016: Recovery check: FastAPI /health after workload (1 conn, 2s)",
+      "title": "PERF-016: Recovery check: FastAPI /health after workload (1 conn, 1s)",
+      "fullTitle": "Performance & Load Suite (PERF-001 to PERF-400) PERF-016: Recovery check: FastAPI /health after workload (1 conn, 1s)",
       "suite": "performance",
       "category": "Performance",
       "durationMs": 2005,

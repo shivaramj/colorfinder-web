@@ -78,7 +78,7 @@
         <td>Backend API</td>
         <td>API-009: Login fails with HTTP 400 when password is missing</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>17 ms</td>
       </tr>
 
       <tr>
@@ -86,7 +86,7 @@
         <td>Backend API</td>
         <td>API-010: Login fails with HTTP 400 for empty JSON body</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>23 ms</td>
       </tr>
 
       <tr>
@@ -142,7 +142,7 @@
         <td>Backend API</td>
         <td>API-017: Signup rejects invalid email format with HTTP 400</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>18 ms</td>
       </tr>
 
       <tr>
@@ -158,7 +158,7 @@
         <td>Backend API</td>
         <td>API-019: Signup rejects missing password with HTTP 400</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>16 ms</td>
       </tr>
 
       <tr>
@@ -230,7 +230,7 @@
         <td>Backend API</td>
         <td>API-028: Forgot password returns HTTP 404 for unknown email</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>3 ms</td>
+        <td>42 ms</td>
       </tr>
 
       <tr>
@@ -246,7 +246,7 @@
         <td>Backend API</td>
         <td>API-030: Forgot password rejects invalid email format with 400</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>15 ms</td>
       </tr>
 
       <tr>
@@ -310,7 +310,7 @@
         <td>Backend API</td>
         <td>API-038: save_color rejects missing hex with HTTP 400</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>18 ms</td>
       </tr>
 
       <tr>
@@ -326,7 +326,7 @@
         <td>Backend API</td>
         <td>API-040: save_color rejects non-hex characters #GGGGGG with HTTP 400</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>13 ms</td>
       </tr>
 
       <tr>
@@ -454,7 +454,7 @@
         <td>Backend API</td>
         <td>API-056: lookup_color rejects invalid hex with HTTP 400</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>15 ms</td>
       </tr>
 
       <tr>
@@ -510,7 +510,7 @@
         <td>Backend API</td>
         <td>API-063: get_colors handles OPTIONS preflight with 204</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>14 ms</td>
       </tr>
 
       <tr>
@@ -518,7 +518,7 @@
         <td>Backend API</td>
         <td>API-064: get_ui_images handles OPTIONS preflight with 204</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>13 ms</td>
       </tr>
 
       <tr>
@@ -542,7 +542,7 @@
         <td>Backend API</td>
         <td>API-067: FastAPI POST /api/ui-score rejects missing file with 422</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>13 ms</td>
       </tr>
 
       <tr>
@@ -558,7 +558,7 @@
         <td>Backend API</td>
         <td>API-069: FastAPI POST /api/ui-score rejects empty 0-byte file with 400</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>9 ms</td>
       </tr>
 
       <tr>
@@ -574,7 +574,7 @@
         <td>Backend API</td>
         <td>API-071: FastAPI /api/ui-score includes CORS headers</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>7 ms</td>
       </tr>
 
       <tr>
@@ -590,7 +590,7 @@
         <td>Backend API</td>
         <td>API-001: PHP backend get_colors endpoint responds HTTP 200 with JSON</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>3 ms</td>
+        <td>21 ms</td>
       </tr>
 
       <tr>
@@ -606,7 +606,7 @@
         <td>Backend API</td>
         <td>API-003: FastAPI ML /health endpoint reports model loaded</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>12 ms</td>
       </tr>
 
       <tr>
@@ -1694,13 +1694,3005 @@
         <td>Security</td>
         <td>SEC-026: Verify isolated test database is never production colorfinder</td>
         <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-027</code></td>
+        <td>Security</td>
+        <td>SEC-027: Login SQLi probe #1 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>17 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-028</code></td>
+        <td>Security</td>
+        <td>SEC-028: Login SQLi probe #2 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>16 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-029</code></td>
+        <td>Security</td>
+        <td>SEC-029: Login SQLi probe #3 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-030</code></td>
+        <td>Security</td>
+        <td>SEC-030: Login SQLi probe #4 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>13 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-031</code></td>
+        <td>Security</td>
+        <td>SEC-031: Login SQLi probe #5 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>14 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-032</code></td>
+        <td>Security</td>
+        <td>SEC-032: Login SQLi probe #6 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-033</code></td>
+        <td>Security</td>
+        <td>SEC-033: Login SQLi probe #7 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>14 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-034</code></td>
+        <td>Security</td>
+        <td>SEC-034: Login SQLi probe #8 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>14 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-035</code></td>
+        <td>Security</td>
+        <td>SEC-035: Login SQLi probe #9 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-036</code></td>
+        <td>Security</td>
+        <td>SEC-036: Login SQLi probe #10 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>15 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-037</code></td>
+        <td>Security</td>
+        <td>SEC-037: Login SQLi probe #11 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>14 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-038</code></td>
+        <td>Security</td>
+        <td>SEC-038: Login SQLi probe #12 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>29 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-039</code></td>
+        <td>Security</td>
+        <td>SEC-039: Login SQLi probe #13 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>24 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-040</code></td>
+        <td>Security</td>
+        <td>SEC-040: Login SQLi probe #14 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>10 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-041</code></td>
+        <td>Security</td>
+        <td>SEC-041: Login SQLi probe #15 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>10 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-042</code></td>
+        <td>Security</td>
+        <td>SEC-042: Login SQLi probe #16 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>12 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-043</code></td>
+        <td>Security</td>
+        <td>SEC-043: Login SQLi probe #17 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>32 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-044</code></td>
+        <td>Security</td>
+        <td>SEC-044: Login SQLi probe #18 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>24 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-045</code></td>
+        <td>Security</td>
+        <td>SEC-045: Login SQLi probe #19 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>44 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-046</code></td>
+        <td>Security</td>
+        <td>SEC-046: Login SQLi probe #20 safely rejected (no 200 / no SQL stack leak)</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>14 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-047</code></td>
+        <td>Security</td>
+        <td>SEC-047: Signup SQLi/invalid-email probe #1 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>35 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-048</code></td>
+        <td>Security</td>
+        <td>SEC-048: Signup SQLi/invalid-email probe #2 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-049</code></td>
+        <td>Security</td>
+        <td>SEC-049: Signup SQLi/invalid-email probe #3 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-050</code></td>
+        <td>Security</td>
+        <td>SEC-050: Signup SQLi/invalid-email probe #4 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-051</code></td>
+        <td>Security</td>
+        <td>SEC-051: Signup SQLi/invalid-email probe #5 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>9 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-052</code></td>
+        <td>Security</td>
+        <td>SEC-052: Signup SQLi/invalid-email probe #6 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-053</code></td>
+        <td>Security</td>
+        <td>SEC-053: Signup SQLi/invalid-email probe #7 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-054</code></td>
+        <td>Security</td>
+        <td>SEC-054: Signup SQLi/invalid-email probe #8 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-055</code></td>
+        <td>Security</td>
+        <td>SEC-055: Signup SQLi/invalid-email probe #9 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-056</code></td>
+        <td>Security</td>
+        <td>SEC-056: Signup SQLi/invalid-email probe #10 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>9 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-057</code></td>
+        <td>Security</td>
+        <td>SEC-057: Signup SQLi/invalid-email probe #11 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-058</code></td>
+        <td>Security</td>
+        <td>SEC-058: Signup SQLi/invalid-email probe #12 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-059</code></td>
+        <td>Security</td>
+        <td>SEC-059: Signup SQLi/invalid-email probe #13 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-060</code></td>
+        <td>Security</td>
+        <td>SEC-060: Signup SQLi/invalid-email probe #14 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-061</code></td>
+        <td>Security</td>
+        <td>SEC-061: Signup SQLi/invalid-email probe #15 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-062</code></td>
+        <td>Security</td>
+        <td>SEC-062: Signup SQLi/invalid-email probe #16 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-063</code></td>
+        <td>Security</td>
+        <td>SEC-063: Signup SQLi/invalid-email probe #17 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>5 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-064</code></td>
+        <td>Security</td>
+        <td>SEC-064: Signup SQLi/invalid-email probe #18 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-065</code></td>
+        <td>Security</td>
+        <td>SEC-065: Signup SQLi/invalid-email probe #19 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-066</code></td>
+        <td>Security</td>
+        <td>SEC-066: Signup SQLi/invalid-email probe #20 safely rejected with 400</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-067</code></td>
+        <td>Security</td>
+        <td>SEC-067: save_color rejects XSS/injection hex payload #1</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-068</code></td>
+        <td>Security</td>
+        <td>SEC-068: save_color rejects XSS/injection hex payload #2</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-069</code></td>
+        <td>Security</td>
+        <td>SEC-069: save_color rejects XSS/injection hex payload #3</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-070</code></td>
+        <td>Security</td>
+        <td>SEC-070: save_color rejects XSS/injection hex payload #4</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-071</code></td>
+        <td>Security</td>
+        <td>SEC-071: save_color rejects XSS/injection hex payload #5</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-072</code></td>
+        <td>Security</td>
+        <td>SEC-072: save_color rejects XSS/injection hex payload #6</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-073</code></td>
+        <td>Security</td>
+        <td>SEC-073: save_color rejects XSS/injection hex payload #7</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-074</code></td>
+        <td>Security</td>
+        <td>SEC-074: save_color rejects XSS/injection hex payload #8</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>9 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-075</code></td>
+        <td>Security</td>
+        <td>SEC-075: save_color rejects XSS/injection hex payload #9</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-076</code></td>
+        <td>Security</td>
+        <td>SEC-076: save_color rejects XSS/injection hex payload #10</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-077</code></td>
+        <td>Security</td>
+        <td>SEC-077: save_color rejects XSS/injection hex payload #11</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-078</code></td>
+        <td>Security</td>
+        <td>SEC-078: save_color rejects XSS/injection hex payload #12</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-079</code></td>
+        <td>Security</td>
+        <td>SEC-079: save_color rejects XSS/injection hex payload #13</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-080</code></td>
+        <td>Security</td>
+        <td>SEC-080: save_color rejects XSS/injection hex payload #14</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-081</code></td>
+        <td>Security</td>
+        <td>SEC-081: save_color rejects XSS/injection hex payload #15</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-082</code></td>
+        <td>Security</td>
+        <td>SEC-082: save_color rejects XSS/injection hex payload #16</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-083</code></td>
+        <td>Security</td>
+        <td>SEC-083: save_color rejects XSS/injection hex payload #17</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-084</code></td>
+        <td>Security</td>
+        <td>SEC-084: save_color rejects XSS/injection hex payload #18</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-085</code></td>
+        <td>Security</td>
+        <td>SEC-085: save_color rejects XSS/injection hex payload #19</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-086</code></td>
+        <td>Security</td>
+        <td>SEC-086: save_color rejects XSS/injection hex payload #20</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>5 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-087</code></td>
+        <td>Security</td>
+        <td>SEC-087: lookup_color rejects invalid/injection query #1</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>8 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-088</code></td>
+        <td>Security</td>
+        <td>SEC-088: lookup_color rejects invalid/injection query #2</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-089</code></td>
+        <td>Security</td>
+        <td>SEC-089: lookup_color rejects invalid/injection query #3</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-090</code></td>
+        <td>Security</td>
+        <td>SEC-090: lookup_color rejects invalid/injection query #4</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-091</code></td>
+        <td>Security</td>
+        <td>SEC-091: lookup_color rejects invalid/injection query #5</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-092</code></td>
+        <td>Security</td>
+        <td>SEC-092: lookup_color rejects invalid/injection query #6</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-093</code></td>
+        <td>Security</td>
+        <td>SEC-093: lookup_color rejects invalid/injection query #7</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>5 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-094</code></td>
+        <td>Security</td>
+        <td>SEC-094: lookup_color rejects invalid/injection query #8</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-095</code></td>
+        <td>Security</td>
+        <td>SEC-095: lookup_color rejects invalid/injection query #9</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-096</code></td>
+        <td>Security</td>
+        <td>SEC-096: lookup_color rejects invalid/injection query #10</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-097</code></td>
+        <td>Security</td>
+        <td>SEC-097: lookup_color rejects invalid/injection query #11</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-098</code></td>
+        <td>Security</td>
+        <td>SEC-098: lookup_color rejects invalid/injection query #12</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-099</code></td>
+        <td>Security</td>
+        <td>SEC-099: lookup_color rejects invalid/injection query #13</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-100</code></td>
+        <td>Security</td>
+        <td>SEC-100: lookup_color rejects invalid/injection query #14</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-101</code></td>
+        <td>Security</td>
+        <td>SEC-101: lookup_color rejects invalid/injection query #15</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-102</code></td>
+        <td>Security</td>
+        <td>SEC-102: lookup_color rejects invalid/injection query #16</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-103</code></td>
+        <td>Security</td>
+        <td>SEC-103: lookup_color rejects invalid/injection query #17</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>7 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-104</code></td>
+        <td>Security</td>
+        <td>SEC-104: lookup_color rejects invalid/injection query #18</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-105</code></td>
+        <td>Security</td>
+        <td>SEC-105: lookup_color rejects invalid/injection query #19</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-106</code></td>
+        <td>Security</td>
+        <td>SEC-106: lookup_color rejects invalid/injection query #20</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>6 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-107</code></td>
+        <td>Security</td>
+        <td>SEC-107: Web file src\App.css contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>25 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-108</code></td>
+        <td>Security</td>
+        <td>SEC-108: Web file src\App.css contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-109</code></td>
+        <td>Security</td>
+        <td>SEC-109: Web file src\App.css contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-110</code></td>
+        <td>Security</td>
+        <td>SEC-110: Web file src\App.css contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-111</code></td>
+        <td>Security</td>
+        <td>SEC-111: Web file src\App.css contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-112</code></td>
+        <td>Security</td>
+        <td>SEC-112: Web file src\App.css contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-113</code></td>
+        <td>Security</td>
+        <td>SEC-113: Web file src\App.css contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-114</code></td>
+        <td>Security</td>
+        <td>SEC-114: Web file src\App.css contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
         <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-115</code></td>
+        <td>Security</td>
+        <td>SEC-115: Web file src\App.css contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-116</code></td>
+        <td>Security</td>
+        <td>SEC-116: Web file src\App.css contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>4 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-117</code></td>
+        <td>Security</td>
+        <td>SEC-117: Web file src\App.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-118</code></td>
+        <td>Security</td>
+        <td>SEC-118: Web file src\App.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-119</code></td>
+        <td>Security</td>
+        <td>SEC-119: Web file src\App.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-120</code></td>
+        <td>Security</td>
+        <td>SEC-120: Web file src\App.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-121</code></td>
+        <td>Security</td>
+        <td>SEC-121: Web file src\App.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-122</code></td>
+        <td>Security</td>
+        <td>SEC-122: Web file src\App.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-123</code></td>
+        <td>Security</td>
+        <td>SEC-123: Web file src\App.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-124</code></td>
+        <td>Security</td>
+        <td>SEC-124: Web file src\App.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-125</code></td>
+        <td>Security</td>
+        <td>SEC-125: Web file src\App.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-126</code></td>
+        <td>Security</td>
+        <td>SEC-126: Web file src\App.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-127</code></td>
+        <td>Security</td>
+        <td>SEC-127: Web file src\components\ColorPickerInput.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-128</code></td>
+        <td>Security</td>
+        <td>SEC-128: Web file src\components\ColorPickerInput.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-129</code></td>
+        <td>Security</td>
+        <td>SEC-129: Web file src\components\ColorPickerInput.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-130</code></td>
+        <td>Security</td>
+        <td>SEC-130: Web file src\components\ColorPickerInput.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-131</code></td>
+        <td>Security</td>
+        <td>SEC-131: Web file src\components\ColorPickerInput.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-132</code></td>
+        <td>Security</td>
+        <td>SEC-132: Web file src\components\ColorPickerInput.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-133</code></td>
+        <td>Security</td>
+        <td>SEC-133: Web file src\components\ColorPickerInput.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-134</code></td>
+        <td>Security</td>
+        <td>SEC-134: Web file src\components\ColorPickerInput.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-135</code></td>
+        <td>Security</td>
+        <td>SEC-135: Web file src\components\ColorPickerInput.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-136</code></td>
+        <td>Security</td>
+        <td>SEC-136: Web file src\components\ColorPickerInput.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-137</code></td>
+        <td>Security</td>
+        <td>SEC-137: Web file src\components\Layout.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-138</code></td>
+        <td>Security</td>
+        <td>SEC-138: Web file src\components\Layout.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-139</code></td>
+        <td>Security</td>
+        <td>SEC-139: Web file src\components\Layout.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-140</code></td>
+        <td>Security</td>
+        <td>SEC-140: Web file src\components\Layout.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-141</code></td>
+        <td>Security</td>
+        <td>SEC-141: Web file src\components\Layout.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-142</code></td>
+        <td>Security</td>
+        <td>SEC-142: Web file src\components\Layout.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-143</code></td>
+        <td>Security</td>
+        <td>SEC-143: Web file src\components\Layout.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-144</code></td>
+        <td>Security</td>
+        <td>SEC-144: Web file src\components\Layout.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-145</code></td>
+        <td>Security</td>
+        <td>SEC-145: Web file src\components\Layout.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-146</code></td>
+        <td>Security</td>
+        <td>SEC-146: Web file src\components\Layout.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-147</code></td>
+        <td>Security</td>
+        <td>SEC-147: Web file src\components\Toast.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-148</code></td>
+        <td>Security</td>
+        <td>SEC-148: Web file src\components\Toast.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-149</code></td>
+        <td>Security</td>
+        <td>SEC-149: Web file src\components\Toast.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-150</code></td>
+        <td>Security</td>
+        <td>SEC-150: Web file src\components\Toast.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-151</code></td>
+        <td>Security</td>
+        <td>SEC-151: Web file src\components\Toast.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-152</code></td>
+        <td>Security</td>
+        <td>SEC-152: Web file src\components\Toast.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-153</code></td>
+        <td>Security</td>
+        <td>SEC-153: Web file src\components\Toast.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-154</code></td>
+        <td>Security</td>
+        <td>SEC-154: Web file src\components\Toast.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-155</code></td>
+        <td>Security</td>
+        <td>SEC-155: Web file src\components\Toast.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-156</code></td>
+        <td>Security</td>
+        <td>SEC-156: Web file src\components\Toast.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-157</code></td>
+        <td>Security</td>
+        <td>SEC-157: Web file src\context\AppContext.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-158</code></td>
+        <td>Security</td>
+        <td>SEC-158: Web file src\context\AppContext.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-159</code></td>
+        <td>Security</td>
+        <td>SEC-159: Web file src\context\AppContext.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-160</code></td>
+        <td>Security</td>
+        <td>SEC-160: Web file src\context\AppContext.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-161</code></td>
+        <td>Security</td>
+        <td>SEC-161: Web file src\context\AppContext.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-162</code></td>
+        <td>Security</td>
+        <td>SEC-162: Web file src\context\AppContext.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-163</code></td>
+        <td>Security</td>
+        <td>SEC-163: Web file src\context\AppContext.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-164</code></td>
+        <td>Security</td>
+        <td>SEC-164: Web file src\context\AppContext.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-165</code></td>
+        <td>Security</td>
+        <td>SEC-165: Web file src\context\AppContext.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-166</code></td>
+        <td>Security</td>
+        <td>SEC-166: Web file src\context\AppContext.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-167</code></td>
+        <td>Security</td>
+        <td>SEC-167: Web file src\index.css contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-168</code></td>
+        <td>Security</td>
+        <td>SEC-168: Web file src\index.css contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-169</code></td>
+        <td>Security</td>
+        <td>SEC-169: Web file src\index.css contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-170</code></td>
+        <td>Security</td>
+        <td>SEC-170: Web file src\index.css contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-171</code></td>
+        <td>Security</td>
+        <td>SEC-171: Web file src\index.css contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-172</code></td>
+        <td>Security</td>
+        <td>SEC-172: Web file src\index.css contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-173</code></td>
+        <td>Security</td>
+        <td>SEC-173: Web file src\index.css contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-174</code></td>
+        <td>Security</td>
+        <td>SEC-174: Web file src\index.css contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-175</code></td>
+        <td>Security</td>
+        <td>SEC-175: Web file src\index.css contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-176</code></td>
+        <td>Security</td>
+        <td>SEC-176: Web file src\index.css contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-177</code></td>
+        <td>Security</td>
+        <td>SEC-177: Web file src\main.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-178</code></td>
+        <td>Security</td>
+        <td>SEC-178: Web file src\main.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-179</code></td>
+        <td>Security</td>
+        <td>SEC-179: Web file src\main.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-180</code></td>
+        <td>Security</td>
+        <td>SEC-180: Web file src\main.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-181</code></td>
+        <td>Security</td>
+        <td>SEC-181: Web file src\main.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-182</code></td>
+        <td>Security</td>
+        <td>SEC-182: Web file src\main.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-183</code></td>
+        <td>Security</td>
+        <td>SEC-183: Web file src\main.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-184</code></td>
+        <td>Security</td>
+        <td>SEC-184: Web file src\main.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-185</code></td>
+        <td>Security</td>
+        <td>SEC-185: Web file src\main.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-186</code></td>
+        <td>Security</td>
+        <td>SEC-186: Web file src\main.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-187</code></td>
+        <td>Security</td>
+        <td>SEC-187: Web file src\pages\CameraPickerPage.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-188</code></td>
+        <td>Security</td>
+        <td>SEC-188: Web file src\pages\CameraPickerPage.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-189</code></td>
+        <td>Security</td>
+        <td>SEC-189: Web file src\pages\CameraPickerPage.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-190</code></td>
+        <td>Security</td>
+        <td>SEC-190: Web file src\pages\CameraPickerPage.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-191</code></td>
+        <td>Security</td>
+        <td>SEC-191: Web file src\pages\CameraPickerPage.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-192</code></td>
+        <td>Security</td>
+        <td>SEC-192: Web file src\pages\CameraPickerPage.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-193</code></td>
+        <td>Security</td>
+        <td>SEC-193: Web file src\pages\CameraPickerPage.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-194</code></td>
+        <td>Security</td>
+        <td>SEC-194: Web file src\pages\CameraPickerPage.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-195</code></td>
+        <td>Security</td>
+        <td>SEC-195: Web file src\pages\CameraPickerPage.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-196</code></td>
+        <td>Security</td>
+        <td>SEC-196: Web file src\pages\CameraPickerPage.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-197</code></td>
+        <td>Security</td>
+        <td>SEC-197: Web file src\pages\CapturedColorsPage.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-198</code></td>
+        <td>Security</td>
+        <td>SEC-198: Web file src\pages\CapturedColorsPage.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-199</code></td>
+        <td>Security</td>
+        <td>SEC-199: Web file src\pages\CapturedColorsPage.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-200</code></td>
+        <td>Security</td>
+        <td>SEC-200: Web file src\pages\CapturedColorsPage.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-201</code></td>
+        <td>Security</td>
+        <td>SEC-201: Web file src\pages\CapturedColorsPage.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-202</code></td>
+        <td>Security</td>
+        <td>SEC-202: Web file src\pages\CapturedColorsPage.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-203</code></td>
+        <td>Security</td>
+        <td>SEC-203: Web file src\pages\CapturedColorsPage.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-204</code></td>
+        <td>Security</td>
+        <td>SEC-204: Web file src\pages\CapturedColorsPage.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-205</code></td>
+        <td>Security</td>
+        <td>SEC-205: Web file src\pages\CapturedColorsPage.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-206</code></td>
+        <td>Security</td>
+        <td>SEC-206: Web file src\pages\CapturedColorsPage.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-207</code></td>
+        <td>Security</td>
+        <td>SEC-207: Web file src\pages\ColorLookupPage.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-208</code></td>
+        <td>Security</td>
+        <td>SEC-208: Web file src\pages\ColorLookupPage.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-209</code></td>
+        <td>Security</td>
+        <td>SEC-209: Web file src\pages\ColorLookupPage.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-210</code></td>
+        <td>Security</td>
+        <td>SEC-210: Web file src\pages\ColorLookupPage.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-211</code></td>
+        <td>Security</td>
+        <td>SEC-211: Web file src\pages\ColorLookupPage.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-212</code></td>
+        <td>Security</td>
+        <td>SEC-212: Web file src\pages\ColorLookupPage.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-213</code></td>
+        <td>Security</td>
+        <td>SEC-213: Web file src\pages\ColorLookupPage.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-214</code></td>
+        <td>Security</td>
+        <td>SEC-214: Web file src\pages\ColorLookupPage.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-215</code></td>
+        <td>Security</td>
+        <td>SEC-215: Web file src\pages\ColorLookupPage.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-216</code></td>
+        <td>Security</td>
+        <td>SEC-216: Web file src\pages\ColorLookupPage.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-217</code></td>
+        <td>Security</td>
+        <td>SEC-217: Web file src\pages\ForgotPasswordPage.tsx contains no unsafe eval()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-218</code></td>
+        <td>Security</td>
+        <td>SEC-218: Web file src\pages\ForgotPasswordPage.tsx contains no dynamic Function() constructor</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-219</code></td>
+        <td>Security</td>
+        <td>SEC-219: Web file src\pages\ForgotPasswordPage.tsx contains no dangerouslySetInnerHTML XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-220</code></td>
+        <td>Security</td>
+        <td>SEC-220: Web file src\pages\ForgotPasswordPage.tsx contains no document.write() XSS sink</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-221</code></td>
+        <td>Security</td>
+        <td>SEC-221: Web file src\pages\ForgotPasswordPage.tsx contains no direct innerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-222</code></td>
+        <td>Security</td>
+        <td>SEC-222: Web file src\pages\ForgotPasswordPage.tsx contains no direct outerHTML assignment</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-223</code></td>
+        <td>Security</td>
+        <td>SEC-223: Web file src\pages\ForgotPasswordPage.tsx contains no hardcoded Stripe/OpenAI live secret keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-224</code></td>
+        <td>Security</td>
+        <td>SEC-224: Web file src\pages\ForgotPasswordPage.tsx contains no hardcoded AWS access key IDs</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-225</code></td>
+        <td>Security</td>
+        <td>SEC-225: Web file src\pages\ForgotPasswordPage.tsx contains no embedded private keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-226</code></td>
+        <td>Security</td>
+        <td>SEC-226: Web file src\pages\ForgotPasswordPage.tsx contains no hardcoded Google API keys</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-227</code></td>
+        <td>Security</td>
+        <td>SEC-227: PHP file api\forgot_password.php has no eval() code execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-228</code></td>
+        <td>Security</td>
+        <td>SEC-228: PHP file api\forgot_password.php has no shell_exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-229</code></td>
+        <td>Security</td>
+        <td>SEC-229: PHP file api\forgot_password.php has no system() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-230</code></td>
+        <td>Security</td>
+        <td>SEC-230: PHP file api\forgot_password.php has no passthru() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-231</code></td>
+        <td>Security</td>
+        <td>SEC-231: PHP file api\forgot_password.php has no proc_open() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-232</code></td>
+        <td>Security</td>
+        <td>SEC-232: PHP file api\forgot_password.php has no unsafe unserialize()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-233</code></td>
+        <td>Security</td>
+        <td>SEC-233: PHP file api\forgot_password.php has no deprecated unsafe mysql_query()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-234</code></td>
+        <td>Security</td>
+        <td>SEC-234: PHP file api\forgot_password.php has no ambiguous $_REQUEST superglobal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-235</code></td>
+        <td>Security</td>
+        <td>SEC-235: PHP file api\forgot_password.php has no unsafe extract() variable overwrite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-236</code></td>
+        <td>Security</td>
+        <td>SEC-236: PHP file api\forgot_password.php has no raw MD5 password hashing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-237</code></td>
+        <td>Security</td>
+        <td>SEC-237: PHP file api\get_colors.php has no eval() code execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-238</code></td>
+        <td>Security</td>
+        <td>SEC-238: PHP file api\get_colors.php has no shell_exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-239</code></td>
+        <td>Security</td>
+        <td>SEC-239: PHP file api\get_colors.php has no system() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-240</code></td>
+        <td>Security</td>
+        <td>SEC-240: PHP file api\get_colors.php has no passthru() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-241</code></td>
+        <td>Security</td>
+        <td>SEC-241: PHP file api\get_colors.php has no proc_open() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-242</code></td>
+        <td>Security</td>
+        <td>SEC-242: PHP file api\get_colors.php has no unsafe unserialize()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-243</code></td>
+        <td>Security</td>
+        <td>SEC-243: PHP file api\get_colors.php has no deprecated unsafe mysql_query()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-244</code></td>
+        <td>Security</td>
+        <td>SEC-244: PHP file api\get_colors.php has no ambiguous $_REQUEST superglobal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-245</code></td>
+        <td>Security</td>
+        <td>SEC-245: PHP file api\get_colors.php has no unsafe extract() variable overwrite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-246</code></td>
+        <td>Security</td>
+        <td>SEC-246: PHP file api\get_colors.php has no raw MD5 password hashing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-247</code></td>
+        <td>Security</td>
+        <td>SEC-247: PHP file api\get_ui_images.php has no eval() code execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-248</code></td>
+        <td>Security</td>
+        <td>SEC-248: PHP file api\get_ui_images.php has no shell_exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-249</code></td>
+        <td>Security</td>
+        <td>SEC-249: PHP file api\get_ui_images.php has no system() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-250</code></td>
+        <td>Security</td>
+        <td>SEC-250: PHP file api\get_ui_images.php has no passthru() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-251</code></td>
+        <td>Security</td>
+        <td>SEC-251: PHP file api\get_ui_images.php has no proc_open() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-252</code></td>
+        <td>Security</td>
+        <td>SEC-252: PHP file api\get_ui_images.php has no unsafe unserialize()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-253</code></td>
+        <td>Security</td>
+        <td>SEC-253: PHP file api\get_ui_images.php has no deprecated unsafe mysql_query()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-254</code></td>
+        <td>Security</td>
+        <td>SEC-254: PHP file api\get_ui_images.php has no ambiguous $_REQUEST superglobal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-255</code></td>
+        <td>Security</td>
+        <td>SEC-255: PHP file api\get_ui_images.php has no unsafe extract() variable overwrite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-256</code></td>
+        <td>Security</td>
+        <td>SEC-256: PHP file api\get_ui_images.php has no raw MD5 password hashing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-257</code></td>
+        <td>Security</td>
+        <td>SEC-257: PHP file api\login.php has no eval() code execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-258</code></td>
+        <td>Security</td>
+        <td>SEC-258: PHP file api\login.php has no shell_exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-259</code></td>
+        <td>Security</td>
+        <td>SEC-259: PHP file api\login.php has no system() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-260</code></td>
+        <td>Security</td>
+        <td>SEC-260: PHP file api\login.php has no passthru() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-261</code></td>
+        <td>Security</td>
+        <td>SEC-261: PHP file api\login.php has no proc_open() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-262</code></td>
+        <td>Security</td>
+        <td>SEC-262: PHP file api\login.php has no unsafe unserialize()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-263</code></td>
+        <td>Security</td>
+        <td>SEC-263: PHP file api\login.php has no deprecated unsafe mysql_query()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-264</code></td>
+        <td>Security</td>
+        <td>SEC-264: PHP file api\login.php has no ambiguous $_REQUEST superglobal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-265</code></td>
+        <td>Security</td>
+        <td>SEC-265: PHP file api\login.php has no unsafe extract() variable overwrite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-266</code></td>
+        <td>Security</td>
+        <td>SEC-266: PHP file api\login.php has no raw MD5 password hashing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-267</code></td>
+        <td>Security</td>
+        <td>SEC-267: PHP file api\lookup_color.php has no eval() code execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-268</code></td>
+        <td>Security</td>
+        <td>SEC-268: PHP file api\lookup_color.php has no shell_exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-269</code></td>
+        <td>Security</td>
+        <td>SEC-269: PHP file api\lookup_color.php has no system() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-270</code></td>
+        <td>Security</td>
+        <td>SEC-270: PHP file api\lookup_color.php has no passthru() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-271</code></td>
+        <td>Security</td>
+        <td>SEC-271: PHP file api\lookup_color.php has no proc_open() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-272</code></td>
+        <td>Security</td>
+        <td>SEC-272: PHP file api\lookup_color.php has no unsafe unserialize()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-273</code></td>
+        <td>Security</td>
+        <td>SEC-273: PHP file api\lookup_color.php has no deprecated unsafe mysql_query()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-274</code></td>
+        <td>Security</td>
+        <td>SEC-274: PHP file api\lookup_color.php has no ambiguous $_REQUEST superglobal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-275</code></td>
+        <td>Security</td>
+        <td>SEC-275: PHP file api\lookup_color.php has no unsafe extract() variable overwrite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-276</code></td>
+        <td>Security</td>
+        <td>SEC-276: PHP file api\lookup_color.php has no raw MD5 password hashing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-277</code></td>
+        <td>Security</td>
+        <td>SEC-277: PHP file api\save_color.php has no eval() code execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-278</code></td>
+        <td>Security</td>
+        <td>SEC-278: PHP file api\save_color.php has no shell_exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-279</code></td>
+        <td>Security</td>
+        <td>SEC-279: PHP file api\save_color.php has no system() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-280</code></td>
+        <td>Security</td>
+        <td>SEC-280: PHP file api\save_color.php has no passthru() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-281</code></td>
+        <td>Security</td>
+        <td>SEC-281: PHP file api\save_color.php has no proc_open() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-282</code></td>
+        <td>Security</td>
+        <td>SEC-282: PHP file api\save_color.php has no unsafe unserialize()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-283</code></td>
+        <td>Security</td>
+        <td>SEC-283: PHP file api\save_color.php has no deprecated unsafe mysql_query()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-284</code></td>
+        <td>Security</td>
+        <td>SEC-284: PHP file api\save_color.php has no ambiguous $_REQUEST superglobal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-285</code></td>
+        <td>Security</td>
+        <td>SEC-285: PHP file api\save_color.php has no unsafe extract() variable overwrite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-286</code></td>
+        <td>Security</td>
+        <td>SEC-286: PHP file api\save_color.php has no raw MD5 password hashing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-287</code></td>
+        <td>Security</td>
+        <td>SEC-287: PHP file api\signup.php has no eval() code execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-288</code></td>
+        <td>Security</td>
+        <td>SEC-288: PHP file api\signup.php has no shell_exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-289</code></td>
+        <td>Security</td>
+        <td>SEC-289: PHP file api\signup.php has no system() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-290</code></td>
+        <td>Security</td>
+        <td>SEC-290: PHP file api\signup.php has no passthru() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-291</code></td>
+        <td>Security</td>
+        <td>SEC-291: PHP file api\signup.php has no proc_open() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-292</code></td>
+        <td>Security</td>
+        <td>SEC-292: PHP file api\signup.php has no unsafe unserialize()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-293</code></td>
+        <td>Security</td>
+        <td>SEC-293: PHP file api\signup.php has no deprecated unsafe mysql_query()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-294</code></td>
+        <td>Security</td>
+        <td>SEC-294: PHP file api\signup.php has no ambiguous $_REQUEST superglobal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-295</code></td>
+        <td>Security</td>
+        <td>SEC-295: PHP file api\signup.php has no unsafe extract() variable overwrite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-296</code></td>
+        <td>Security</td>
+        <td>SEC-296: PHP file api\signup.php has no raw MD5 password hashing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-297</code></td>
+        <td>Security</td>
+        <td>SEC-297: PHP file api\upload_ui.php has no eval() code execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-298</code></td>
+        <td>Security</td>
+        <td>SEC-298: PHP file api\upload_ui.php has no shell_exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-299</code></td>
+        <td>Security</td>
+        <td>SEC-299: PHP file api\upload_ui.php has no system() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-300</code></td>
+        <td>Security</td>
+        <td>SEC-300: PHP file api\upload_ui.php has no passthru() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-301</code></td>
+        <td>Security</td>
+        <td>SEC-301: PHP file api\upload_ui.php has no proc_open() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-302</code></td>
+        <td>Security</td>
+        <td>SEC-302: PHP file api\upload_ui.php has no unsafe unserialize()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-303</code></td>
+        <td>Security</td>
+        <td>SEC-303: PHP file api\upload_ui.php has no deprecated unsafe mysql_query()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-304</code></td>
+        <td>Security</td>
+        <td>SEC-304: PHP file api\upload_ui.php has no ambiguous $_REQUEST superglobal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-305</code></td>
+        <td>Security</td>
+        <td>SEC-305: PHP file api\upload_ui.php has no unsafe extract() variable overwrite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-306</code></td>
+        <td>Security</td>
+        <td>SEC-306: PHP file api\upload_ui.php has no raw MD5 password hashing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-307</code></td>
+        <td>Security</td>
+        <td>SEC-307: PHP file config.php has no eval() code execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-308</code></td>
+        <td>Security</td>
+        <td>SEC-308: PHP file config.php has no shell_exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-309</code></td>
+        <td>Security</td>
+        <td>SEC-309: PHP file config.php has no system() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-310</code></td>
+        <td>Security</td>
+        <td>SEC-310: PHP file config.php has no passthru() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-311</code></td>
+        <td>Security</td>
+        <td>SEC-311: PHP file config.php has no proc_open() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-312</code></td>
+        <td>Security</td>
+        <td>SEC-312: PHP file config.php has no unsafe unserialize()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-313</code></td>
+        <td>Security</td>
+        <td>SEC-313: PHP file config.php has no deprecated unsafe mysql_query()</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-314</code></td>
+        <td>Security</td>
+        <td>SEC-314: PHP file config.php has no ambiguous $_REQUEST superglobal</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-315</code></td>
+        <td>Security</td>
+        <td>SEC-315: PHP file config.php has no unsafe extract() variable overwrite</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-316</code></td>
+        <td>Security</td>
+        <td>SEC-316: PHP file config.php has no raw MD5 password hashing</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-317</code></td>
+        <td>Security</td>
+        <td>SEC-317: Android BottomNavigationController.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-318</code></td>
+        <td>Security</td>
+        <td>SEC-318: Android BottomNavigationController.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-319</code></td>
+        <td>Security</td>
+        <td>SEC-319: Android BottomNavigationController.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-320</code></td>
+        <td>Security</td>
+        <td>SEC-320: Android BottomNavigationController.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-321</code></td>
+        <td>Security</td>
+        <td>SEC-321: Android BottomNavigationController.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-322</code></td>
+        <td>Security</td>
+        <td>SEC-322: Android BottomNavigationController.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-323</code></td>
+        <td>Security</td>
+        <td>SEC-323: Android BottomNavigationController.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-324</code></td>
+        <td>Security</td>
+        <td>SEC-324: Android BottomNavigationController.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-325</code></td>
+        <td>Security</td>
+        <td>SEC-325: Android CameraFragment.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-326</code></td>
+        <td>Security</td>
+        <td>SEC-326: Android CameraFragment.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-327</code></td>
+        <td>Security</td>
+        <td>SEC-327: Android CameraFragment.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-328</code></td>
+        <td>Security</td>
+        <td>SEC-328: Android CameraFragment.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-329</code></td>
+        <td>Security</td>
+        <td>SEC-329: Android CameraFragment.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-330</code></td>
+        <td>Security</td>
+        <td>SEC-330: Android CameraFragment.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-331</code></td>
+        <td>Security</td>
+        <td>SEC-331: Android CameraFragment.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-332</code></td>
+        <td>Security</td>
+        <td>SEC-332: Android CameraFragment.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-333</code></td>
+        <td>Security</td>
+        <td>SEC-333: Android CapturedColorsActivity.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-334</code></td>
+        <td>Security</td>
+        <td>SEC-334: Android CapturedColorsActivity.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-335</code></td>
+        <td>Security</td>
+        <td>SEC-335: Android CapturedColorsActivity.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-336</code></td>
+        <td>Security</td>
+        <td>SEC-336: Android CapturedColorsActivity.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-337</code></td>
+        <td>Security</td>
+        <td>SEC-337: Android CapturedColorsActivity.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-338</code></td>
+        <td>Security</td>
+        <td>SEC-338: Android CapturedColorsActivity.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-339</code></td>
+        <td>Security</td>
+        <td>SEC-339: Android CapturedColorsActivity.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-340</code></td>
+        <td>Security</td>
+        <td>SEC-340: Android CapturedColorsActivity.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-341</code></td>
+        <td>Security</td>
+        <td>SEC-341: Android ChatbotFragment.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-342</code></td>
+        <td>Security</td>
+        <td>SEC-342: Android ChatbotFragment.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-343</code></td>
+        <td>Security</td>
+        <td>SEC-343: Android ChatbotFragment.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-344</code></td>
+        <td>Security</td>
+        <td>SEC-344: Android ChatbotFragment.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-345</code></td>
+        <td>Security</td>
+        <td>SEC-345: Android ChatbotFragment.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-346</code></td>
+        <td>Security</td>
+        <td>SEC-346: Android ChatbotFragment.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-347</code></td>
+        <td>Security</td>
+        <td>SEC-347: Android ChatbotFragment.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-348</code></td>
+        <td>Security</td>
+        <td>SEC-348: Android ChatbotFragment.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-349</code></td>
+        <td>Security</td>
+        <td>SEC-349: Android ColorBlindnessActivity.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-350</code></td>
+        <td>Security</td>
+        <td>SEC-350: Android ColorBlindnessActivity.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-351</code></td>
+        <td>Security</td>
+        <td>SEC-351: Android ColorBlindnessActivity.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-352</code></td>
+        <td>Security</td>
+        <td>SEC-352: Android ColorBlindnessActivity.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-353</code></td>
+        <td>Security</td>
+        <td>SEC-353: Android ColorBlindnessActivity.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-354</code></td>
+        <td>Security</td>
+        <td>SEC-354: Android ColorBlindnessActivity.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-355</code></td>
+        <td>Security</td>
+        <td>SEC-355: Android ColorBlindnessActivity.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-356</code></td>
+        <td>Security</td>
+        <td>SEC-356: Android ColorBlindnessActivity.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-357</code></td>
+        <td>Security</td>
+        <td>SEC-357: Android ColorBlindnessFragment.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-358</code></td>
+        <td>Security</td>
+        <td>SEC-358: Android ColorBlindnessFragment.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-359</code></td>
+        <td>Security</td>
+        <td>SEC-359: Android ColorBlindnessFragment.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-360</code></td>
+        <td>Security</td>
+        <td>SEC-360: Android ColorBlindnessFragment.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-361</code></td>
+        <td>Security</td>
+        <td>SEC-361: Android ColorBlindnessFragment.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-362</code></td>
+        <td>Security</td>
+        <td>SEC-362: Android ColorBlindnessFragment.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-363</code></td>
+        <td>Security</td>
+        <td>SEC-363: Android ColorBlindnessFragment.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-364</code></td>
+        <td>Security</td>
+        <td>SEC-364: Android ColorBlindnessFragment.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-365</code></td>
+        <td>Security</td>
+        <td>SEC-365: Android ColorBlindnessSimulator.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>2 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-366</code></td>
+        <td>Security</td>
+        <td>SEC-366: Android ColorBlindnessSimulator.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-367</code></td>
+        <td>Security</td>
+        <td>SEC-367: Android ColorBlindnessSimulator.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-368</code></td>
+        <td>Security</td>
+        <td>SEC-368: Android ColorBlindnessSimulator.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-369</code></td>
+        <td>Security</td>
+        <td>SEC-369: Android ColorBlindnessSimulator.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-370</code></td>
+        <td>Security</td>
+        <td>SEC-370: Android ColorBlindnessSimulator.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-371</code></td>
+        <td>Security</td>
+        <td>SEC-371: Android ColorBlindnessSimulator.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-372</code></td>
+        <td>Security</td>
+        <td>SEC-372: Android ColorBlindnessSimulator.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-373</code></td>
+        <td>Security</td>
+        <td>SEC-373: Android ColorConverterActivity.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-374</code></td>
+        <td>Security</td>
+        <td>SEC-374: Android ColorConverterActivity.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-375</code></td>
+        <td>Security</td>
+        <td>SEC-375: Android ColorConverterActivity.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-376</code></td>
+        <td>Security</td>
+        <td>SEC-376: Android ColorConverterActivity.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-377</code></td>
+        <td>Security</td>
+        <td>SEC-377: Android ColorConverterActivity.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-378</code></td>
+        <td>Security</td>
+        <td>SEC-378: Android ColorConverterActivity.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-379</code></td>
+        <td>Security</td>
+        <td>SEC-379: Android ColorConverterActivity.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-380</code></td>
+        <td>Security</td>
+        <td>SEC-380: Android ColorConverterActivity.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-381</code></td>
+        <td>Security</td>
+        <td>SEC-381: Android ColorConverterFragment.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-382</code></td>
+        <td>Security</td>
+        <td>SEC-382: Android ColorConverterFragment.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-383</code></td>
+        <td>Security</td>
+        <td>SEC-383: Android ColorConverterFragment.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-384</code></td>
+        <td>Security</td>
+        <td>SEC-384: Android ColorConverterFragment.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-385</code></td>
+        <td>Security</td>
+        <td>SEC-385: Android ColorConverterFragment.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-386</code></td>
+        <td>Security</td>
+        <td>SEC-386: Android ColorConverterFragment.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-387</code></td>
+        <td>Security</td>
+        <td>SEC-387: Android ColorConverterFragment.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-388</code></td>
+        <td>Security</td>
+        <td>SEC-388: Android ColorConverterFragment.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-389</code></td>
+        <td>Security</td>
+        <td>SEC-389: Android ColorDetailsFragment.java has no Runtime.exec() command injection</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-390</code></td>
+        <td>Security</td>
+        <td>SEC-390: Android ColorDetailsFragment.java has no unguarded WebView JS execution</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-391</code></td>
+        <td>Security</td>
+        <td>SEC-391: Android ColorDetailsFragment.java has no world-readable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-392</code></td>
+        <td>Security</td>
+        <td>SEC-392: Android ColorDetailsFragment.java has no world-writable file storage</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-393</code></td>
+        <td>Security</td>
+        <td>SEC-393: Android ColorDetailsFragment.java has no insecure TrustAllCerts TLS bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-394</code></td>
+        <td>Security</td>
+        <td>SEC-394: Android ColorDetailsFragment.java has no insecure hostname verifier bypass</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-395</code></td>
+        <td>Security</td>
+        <td>SEC-395: Android ColorDetailsFragment.java has no embedded RSA private key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-396</code></td>
+        <td>Security</td>
+        <td>SEC-396: Android ColorDetailsFragment.java has no hardcoded Google API key</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>0 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-397</code></td>
+        <td>Security</td>
+        <td>SEC-397: Android network_security_config.xml exists and is valid XML</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-398</code></td>
+        <td>Security</td>
+        <td>SEC-398: Android backup_rules.xml exists and is structured</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-399</code></td>
+        <td>Security</td>
+        <td>SEC-399: Android proguard-rules.pro exists for release hardening</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>1 ms</td>
+      </tr>
+
+      <tr>
+        <td><code>SEC-400</code></td>
+        <td>Security</td>
+        <td>SEC-400: Android XML resources contain no hardcoded Stripe/AWS secrets</td>
+        <td><span class="badge passed">PASSED</span></td>
+        <td>10 ms</td>
       </tr>
 
       <tr>
         <td><code>PERF-001</code></td>
         <td>Performance</td>
-        <td>PERF-001: FastAPI /health baseline (1 conn, 2s)</td>
+        <td>PERF-001: FastAPI /health baseline (1 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2023 ms</td>
       </tr>
@@ -1708,7 +4700,7 @@
       <tr>
         <td><code>PERF-002</code></td>
         <td>Performance</td>
-        <td>PERF-002: FastAPI /health light concurrency (5 conn, 2s)</td>
+        <td>PERF-002: FastAPI /health light concurrency (5 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2011 ms</td>
       </tr>
@@ -1716,7 +4708,7 @@
       <tr>
         <td><code>PERF-003</code></td>
         <td>Performance</td>
-        <td>PERF-003: FastAPI /health moderate concurrency (10 conn, 2s)</td>
+        <td>PERF-003: FastAPI /health moderate concurrency (10 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2009 ms</td>
       </tr>
@@ -1724,7 +4716,7 @@
       <tr>
         <td><code>PERF-004</code></td>
         <td>Performance</td>
-        <td>PERF-004: PHP get_colors.php baseline (1 conn, 2s)</td>
+        <td>PERF-004: PHP get_colors.php baseline (1 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2016 ms</td>
       </tr>
@@ -1732,7 +4724,7 @@
       <tr>
         <td><code>PERF-005</code></td>
         <td>Performance</td>
-        <td>PERF-005: PHP get_colors.php concurrency (5 conn, 2s)</td>
+        <td>PERF-005: PHP get_colors.php concurrency (5 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2014 ms</td>
       </tr>
@@ -1740,7 +4732,7 @@
       <tr>
         <td><code>PERF-006</code></td>
         <td>Performance</td>
-        <td>PERF-006: PHP get_colors.php burst (10 conn, 2s)</td>
+        <td>PERF-006: PHP get_colors.php burst (10 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2015 ms</td>
       </tr>
@@ -1748,7 +4740,7 @@
       <tr>
         <td><code>PERF-007</code></td>
         <td>Performance</td>
-        <td>PERF-007: PHP get_ui_images.php baseline (1 conn, 2s)</td>
+        <td>PERF-007: PHP get_ui_images.php baseline (1 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2011 ms</td>
       </tr>
@@ -1756,7 +4748,7 @@
       <tr>
         <td><code>PERF-008</code></td>
         <td>Performance</td>
-        <td>PERF-008: PHP get_ui_images.php concurrency (5 conn, 2s)</td>
+        <td>PERF-008: PHP get_ui_images.php concurrency (5 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2014 ms</td>
       </tr>
@@ -1764,7 +4756,7 @@
       <tr>
         <td><code>PERF-009</code></td>
         <td>Performance</td>
-        <td>PERF-009: PHP lookup_color.php valid hex (1 conn, 2s)</td>
+        <td>PERF-009: PHP lookup_color.php valid hex (1 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2012 ms</td>
       </tr>
@@ -1772,7 +4764,7 @@
       <tr>
         <td><code>PERF-010</code></td>
         <td>Performance</td>
-        <td>PERF-010: PHP lookup_color.php concurrent (3 conn, 2s)</td>
+        <td>PERF-010: PHP lookup_color.php concurrent (3 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2010 ms</td>
       </tr>
@@ -1780,7 +4772,7 @@
       <tr>
         <td><code>PERF-011</code></td>
         <td>Performance</td>
-        <td>PERF-011: PHP login.php POST load (2 conn, 2s)</td>
+        <td>PERF-011: PHP login.php POST load (2 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2013 ms</td>
       </tr>
@@ -1788,7 +4780,7 @@
       <tr>
         <td><code>PERF-012</code></td>
         <td>Performance</td>
-        <td>PERF-012: PHP save_color.php POST load (2 conn, 2s)</td>
+        <td>PERF-012: PHP save_color.php POST load (2 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2014 ms</td>
       </tr>
@@ -1796,7 +4788,7 @@
       <tr>
         <td><code>PERF-013</code></td>
         <td>Performance</td>
-        <td>PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 2s)</td>
+        <td>PERF-013: Web Vite root cold-to-warm retrieval (1 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2009 ms</td>
       </tr>
@@ -1804,7 +4796,7 @@
       <tr>
         <td><code>PERF-014</code></td>
         <td>Performance</td>
-        <td>PERF-014: Web Vite root concurrent load (10 conn, 2s)</td>
+        <td>PERF-014: Web Vite root concurrent load (10 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2008 ms</td>
       </tr>
@@ -1812,7 +4804,7 @@
       <tr>
         <td><code>PERF-015</code></td>
         <td>Performance</td>
-        <td>PERF-015: Web color_lookup.json large payload transfer (2 conn, 2s)</td>
+        <td>PERF-015: Web color_lookup.json large payload transfer (2 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2019 ms</td>
       </tr>
@@ -1820,7 +4812,7 @@
       <tr>
         <td><code>PERF-016</code></td>
         <td>Performance</td>
-        <td>PERF-016: Recovery check: FastAPI /health after workload (1 conn, 2s)</td>
+        <td>PERF-016: Recovery check: FastAPI /health after workload (1 conn, 1s)</td>
         <td><span class="badge passed">PASSED</span></td>
         <td>2005 ms</td>
       </tr>

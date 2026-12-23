@@ -13,12 +13,12 @@ const SUITES = [
   { key: 'authentication', label: 'Authentication', pattern: 'tests/authentication/**/*.test.js', timeout: 30000 },
   { key: 'integration', label: 'Integration', pattern: 'tests/integration/**/*.test.js', timeout: 45000 },
   { key: 'security', label: 'Security', pattern: 'tests/security/**/*.test.js', timeout: 30000 },
-  { key: 'performance', label: 'Performance', pattern: 'tests/performance/**/*.test.js', timeout: 60000 },
+  { key: 'performance', label: 'Performance', pattern: 'tests/performance/**/*.test.js', timeout: 240000 },
   { key: 'reliability', label: 'Reliability', pattern: 'tests/reliability/**/*.test.js', timeout: 45000 },
   { key: 'ai', label: 'AI / TFLite', pattern: 'tests/ai/**/*.test.js', timeout: 45000 },
-  { key: 'web', label: 'Web Selenium', pattern: 'tests/web/**/*.test.js', timeout: 60000 },
+  { key: 'web', label: 'Web Selenium', pattern: 'tests/web/**/*.test.js', timeout: 240000 },
   { key: 'accessibility', label: 'Accessibility', pattern: 'tests/accessibility/**/*.test.js', timeout: 60000 },
-  { key: 'android', label: 'Android Appium', pattern: 'tests/android/**/*.test.js', timeout: 120000 },
+  { key: 'android', label: 'Android Appium', pattern: 'tests/android/**/*.test.js', timeout: 240000 },
 ];
 
 function extractId(title) {

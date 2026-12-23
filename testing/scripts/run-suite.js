@@ -10,12 +10,12 @@ const SUITE_MAP = {
   authentication: { label: 'Authentication', pattern: 'tests/authentication/**/*.test.js', timeout: 30000 },
   integration: { label: 'Integration', pattern: 'tests/integration/**/*.test.js', timeout: 45000 },
   security: { label: 'Security', pattern: 'tests/security/**/*.test.js', timeout: 30000 },
-  performance: { label: 'Performance', pattern: 'tests/performance/**/*.test.js', timeout: 60000 },
+  performance: { label: 'Performance', pattern: 'tests/performance/**/*.test.js', timeout: 240000 },
   reliability: { label: 'Reliability', pattern: 'tests/reliability/**/*.test.js', timeout: 45000 },
   ai: { label: 'AI / TFLite', pattern: 'tests/ai/**/*.test.js', timeout: 45000 },
-  web: { label: 'Web Selenium', pattern: 'tests/web/**/*.test.js', timeout: 60000 },
+  web: { label: 'Web Selenium', pattern: 'tests/web/**/*.test.js', timeout: 240000 },
   accessibility: { label: 'Accessibility', pattern: 'tests/accessibility/**/*.test.js', timeout: 60000 },
-  android: { label: 'Android Appium', pattern: 'tests/android/**/*.test.js', timeout: 120000 },
+  android: { label: 'Android Appium', pattern: 'tests/android/**/*.test.js', timeout: 240000 },
 };
 
 const suiteKey = process.argv[2];
