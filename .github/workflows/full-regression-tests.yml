@@ -63,10 +63,12 @@ jobs:
           php -S 127.0.0.1:8088 -t php-backend >testing/reports/logs/php.log 2>&1 &
           (cd backend && uvicorn main:app --host 127.0.0.1 --port 8000) >testing/reports/logs/ml.log 2>&1 &
 
+          # <-- Replace your old curl loop with this -->
           for i in $(seq 1 30); do
             curl -sf http://127.0.0.1:8000/health >/dev/null \
               && curl -sf http://127.0.0.1:5173 >/dev/null \
-              && curl -sf http://127.0.0.1:8088 >/dev/null && break
+              && curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:8088/api/health | grep -qE '^(200|204|401|404)$' \
+              && break
             if [ "$i" -eq 30 ]; then
               cat testing/reports/logs/*.log || true
               exit 1
