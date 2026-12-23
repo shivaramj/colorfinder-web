@@ -14,7 +14,7 @@ export const SignUpPage: React.FC = () => {
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirm, setShowConfirm] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!fullName.trim()) {
       showToast('Enter your full name');
@@ -37,7 +37,7 @@ export const SignUpPage: React.FC = () => {
       return;
     }
 
-    const res = signup(fullName, email, password);
+    const res = await signup(fullName, email, password);
     if (res.success) {
       showToast('Account created successfully!');
       navigate('/app/home', { replace: true });

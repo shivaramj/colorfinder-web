@@ -11,7 +11,7 @@ const localApkPath = path.join(localAndroidRoot, 'app/build/outputs/apk/debug/ap
 const config = {
   webBaseUrl: process.env.WEB_BASE_URL || 'http://127.0.0.1:5173',
   apiBaseUrl: process.env.API_BASE_URL || 'http://127.0.0.1:8088',
-  mlApiBaseUrl: process.env.ML_API_BASE_URL || 'http://127.0.0.1:8000',
+  mlApiBaseUrl: process.env.API_BASE_URL || 'http://127.0.0.1:8088',
   androidAppPath: process.env.ANDROID_APP_PATH || (fs.existsSync(repoApkPath) ? repoApkPath : localApkPath),
   androidPackage: process.env.ANDROID_PACKAGE || 'com.example.colorfinder2',
   androidActivity: process.env.ANDROID_ACTIVITY || '.SplashActivity',

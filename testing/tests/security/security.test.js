@@ -137,13 +137,13 @@ describe('Defensive Security & Vulnerability Suite (SEC-001 to SEC-400)', () => 
   it('SEC-019: Review Web frontend source for hardcoded private API keys', () => {
     expect(readSafe(path.join(webDir, 'src/context/AppContext.tsx'))).to.not.match(/sk-[A-Za-z0-9]{20,}/);
   });
-  it('SEC-020: Review FastAPI backend/main.py for safe PIL image parsing & bounds clamping', () => {
-    const src = readSafe(path.join(webDir, 'backend/main.py'));
-    expect(src).to.include('Image.open(io.BytesIO(raw))').and.include('max(0.0, min(100.0, raw_score))');
+  it('SEC-020: Review PHP ui_score.php for safe image parsing & bounds clamping', () => {
+    const src = readSafe(path.join(webDir, 'php-backend/api/ui_score.php'));
+    expect(src).to.include('getimagesizefromstring').and.include('min(100.0, max(0.0');
   });
-  it('SEC-021: Review FastAPI backend/main.py for absence of eval/exec/shell injection', () => {
-    const src = readSafe(path.join(webDir, 'backend/main.py'));
-    expect(src).to.not.include('eval(').and.not.include('subprocess');
+  it('SEC-021: Review PHP ui_score.php for absence of eval/shell_exec injection', () => {
+    const src = readSafe(path.join(webDir, 'php-backend/api/ui_score.php'));
+    expect(src).to.not.include('eval(').and.not.include('shell_exec');
   });
   it('SEC-022: Run npm audit on Web project dependencies', () => {
     try {
@@ -161,12 +161,12 @@ describe('Defensive Security & Vulnerability Suite (SEC-001 to SEC-400)', () => 
     const res = await api.post('/api/login.php', '{bad_json', { headers: { 'Content-Type': 'application/json' } });
     expect([400, 500]).to.include(res.status);
   });
-  it('SEC-025: Verify FastAPI rejects oversized/corrupt payload cleanly with HTTP 400', async function () {
+  it('SEC-025: Verify PHP ui_score.php rejects oversized/corrupt payload cleanly with HTTP 400', async function () {
     const FormData = require('form-data');
     const form = new FormData();
     form.append('image', Buffer.from('corrupt_bytes_12345'), { filename: 'corrupt.jpg', contentType: 'image/jpeg' });
     try {
-      const res = await axios.post(`${config.mlApiBaseUrl}/api/ui-score`, form, {
+      const res = await axios.post(`${config.apiBaseUrl}/api/ui_score.php`, form, {
         headers: form.getHeaders(),
         validateStatus: () => true,
         timeout: 3000,

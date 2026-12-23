@@ -69,9 +69,9 @@ describe('Performance & Load Suite (PERF-001 to PERF-400)', function () {
 
   // 16 core duration-based Autocannon scenarios (PERF-001..PERF-016)
   const coreScenarios = [
-    ['PERF-001', 'FastAPI /health baseline (1 conn, 1s)', () => ({ url: `${config.mlApiBaseUrl}/health`, connections: 1, duration: 1 }), 500],
-    ['PERF-002', 'FastAPI /health light concurrency (5 conn, 1s)', () => ({ url: `${config.mlApiBaseUrl}/health`, connections: 5, duration: 1 }), 500],
-    ['PERF-003', 'FastAPI /health moderate concurrency (10 conn, 1s)', () => ({ url: `${config.mlApiBaseUrl}/health`, connections: 10, duration: 1 }), 800],
+    ['PERF-001', 'PHP ui_score.php baseline (1 conn, 1s)', () => ({ url: `${config.apiBaseUrl}/api/ui_score.php`, connections: 1, duration: 1 }), 500],
+    ['PERF-002', 'PHP ui_score.php light concurrency (5 conn, 1s)', () => ({ url: `${config.apiBaseUrl}/api/ui_score.php`, connections: 5, duration: 1 }), 500],
+    ['PERF-003', 'PHP ui_score.php moderate concurrency (10 conn, 1s)', () => ({ url: `${config.apiBaseUrl}/api/ui_score.php`, connections: 10, duration: 1 }), 800],
     ['PERF-004', 'PHP get_colors.php baseline (1 conn, 1s)', () => ({ url: `${config.apiBaseUrl}/api/get_colors.php`, connections: 1, duration: 1 }), 500],
     ['PERF-005', 'PHP get_colors.php concurrency (5 conn, 1s)', () => ({ url: `${config.apiBaseUrl}/api/get_colors.php`, connections: 5, duration: 1 }), 800],
     ['PERF-006', 'PHP get_colors.php burst (10 conn, 1s)', () => ({ url: `${config.apiBaseUrl}/api/get_colors.php`, connections: 10, duration: 1 }), 1200],
@@ -98,7 +98,7 @@ describe('Performance & Load Suite (PERF-001 to PERF-400)', function () {
     ['PERF-013', 'Web Vite root cold-to-warm retrieval (1 conn, 1s)', () => ({ url: `${config.webBaseUrl}/`, connections: 1, duration: 1 }), 500],
     ['PERF-014', 'Web Vite root concurrent load (10 conn, 1s)', () => ({ url: `${config.webBaseUrl}/`, connections: 10, duration: 1 }), 800],
     ['PERF-015', 'Web color_lookup.json large payload transfer (2 conn, 1s)', () => ({ url: `${config.webBaseUrl}/data/color_lookup.json`, connections: 2, duration: 1 }), 2000],
-    ['PERF-016', 'Recovery check: FastAPI /health after workload (1 conn, 1s)', () => ({ url: `${config.mlApiBaseUrl}/health`, connections: 1, duration: 1 }), 500],
+    ['PERF-016', 'Recovery check: PHP ui_score.php after workload (1 conn, 1s)', () => ({ url: `${config.apiBaseUrl}/api/ui_score.php`, connections: 1, duration: 1 }), 500],
   ];
 
   for (const [id, title, buildOpts, maxAvgMs] of coreScenarios) {
@@ -122,7 +122,7 @@ describe('Performance & Load Suite (PERF-001 to PERF-400)', function () {
   // PERF-017..PERF-400 (384 bounded amount-based Autocannon load tests across all endpoints, connections 1..8)
   const hexSamples = ['C93F38', '191970', '3B82F6', '8B5CF6', 'EC4899', '13C8EC', '33FFC4', '000000', 'FFFFFF', 'FF4500'];
   const targets = [
-    { name: 'FastAPI /health', build: (c, amt) => ({ url: `${config.mlApiBaseUrl}/health`, connections: c, amount: amt }), maxMs: 500 },
+    { name: 'PHP ui_score', build: (c, amt) => ({ url: `${config.apiBaseUrl}/api/ui_score.php`, connections: c, amount: amt }), maxMs: 500 },
     { name: 'PHP get_colors', build: (c, amt) => ({ url: `${config.apiBaseUrl}/api/get_colors.php`, connections: c, amount: amt }), maxMs: 800 },
     { name: 'PHP get_ui_images', build: (c, amt) => ({ url: `${config.apiBaseUrl}/api/get_ui_images.php`, connections: c, amount: amt }), maxMs: 800 },
     { name: 'Web Vite index', build: (c, amt) => ({ url: `${config.webBaseUrl}/`, connections: c, amount: amt }), maxMs: 500 },

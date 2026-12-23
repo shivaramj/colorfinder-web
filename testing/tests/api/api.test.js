@@ -449,64 +449,64 @@ describe('Backend API Comprehensive Suite (API-004 to API-072)', () => {
     expect(res.status).to.equal(204);
   });
 
-  // FastAPI ML Service API tests (API-065..API-072)
-  it('API-065: FastAPI /health returns model_path ui_score_model.tflite', async () => {
-    const res = await mlApi.get('/health');
+  // PHP UI Score Service API tests (API-065..API-072)
+  it('API-065: PHP /api/ui_score.php GET health returns model_path php_ui_score', async () => {
+    const res = await api.get('/api/ui_score.php');
     expect(res.status).to.equal(200);
-    expect(res.data.model_path).to.equal('ui_score_model.tflite');
+    expect(res.data.model_path).to.equal('php_ui_score');
   });
 
-  it('API-066: FastAPI POST /api/ui-score returns 0-100 float score for PNG', async () => {
+  it('API-066: PHP POST /api/ui_score.php returns 0-100 float score for PNG', async () => {
     const form = new FormData();
     form.append('image', fs.createReadStream(pngPath));
-    const res = await mlApi.post('/api/ui-score', form, { headers: form.getHeaders() });
+    const res = await api.post('/api/ui_score.php', form, { headers: form.getHeaders() });
     expect(res.status).to.equal(200);
     expect(res.data.success).to.equal(true);
-    expect(res.data.source).to.equal('tflite');
+    expect(res.data.source).to.equal('php');
     expect(res.data.score).to.be.within(0, 100);
   });
 
-  it('API-067: FastAPI POST /api/ui-score rejects missing file with 422', async () => {
-    const res = await mlApi.post('/api/ui-score');
+  it('API-067: PHP POST /api/ui_score.php rejects missing file with 422', async () => {
+    const res = await api.post('/api/ui_score.php');
     expect(res.status).to.equal(422);
   });
 
-  it('API-068: FastAPI POST /api/ui-score rejects invalid non-image file with 400', async () => {
+  it('API-068: PHP POST /api/ui_score.php rejects invalid non-image file with 400', async () => {
     const form = new FormData();
     form.append('image', Buffer.from('not an image'), { filename: 'bad.txt', contentType: 'text/plain' });
-    const res = await mlApi.post('/api/ui-score', form, { headers: form.getHeaders() });
+    const res = await api.post('/api/ui_score.php', form, { headers: form.getHeaders() });
     expect(res.status).to.equal(400);
   });
 
-  it('API-069: FastAPI POST /api/ui-score rejects empty 0-byte file with 400', async () => {
+  it('API-069: PHP POST /api/ui_score.php rejects empty 0-byte file with 400', async () => {
     const form = new FormData();
     form.append('image', Buffer.alloc(0), { filename: 'empty.png', contentType: 'image/png' });
-    const res = await mlApi.post('/api/ui-score', form, { headers: form.getHeaders() });
+    const res = await api.post('/api/ui_score.php', form, { headers: form.getHeaders() });
     expect(res.status).to.equal(400);
   });
 
-  it('API-070: FastAPI /api/ui-score returns deterministic score for identical image', async () => {
+  it('API-070: PHP /api/ui_score.php returns deterministic score for identical image', async () => {
     const f1 = new FormData();
     f1.append('image', fs.createReadStream(pngPath));
-    const r1 = await mlApi.post('/api/ui-score', f1, { headers: f1.getHeaders() });
+    const r1 = await api.post('/api/ui_score.php', f1, { headers: f1.getHeaders() });
 
     const f2 = new FormData();
     f2.append('image', fs.createReadStream(pngPath));
-    const r2 = await mlApi.post('/api/ui-score', f2, { headers: f2.getHeaders() });
+    const r2 = await api.post('/api/ui_score.php', f2, { headers: f2.getHeaders() });
 
     expect(r1.data.score).to.equal(r2.data.score);
   });
 
-  it('API-071: FastAPI /api/ui-score includes CORS headers', async () => {
-    const res = await mlApi.get('/health', { headers: { Origin: config.webBaseUrl } });
+  it('API-071: PHP /api/ui_score.php includes CORS headers', async () => {
+    const res = await api.get('/api/ui_score.php', { headers: { Origin: config.webBaseUrl } });
     expect(res.headers['access-control-allow-origin']).to.exist;
   });
 
-  it('API-072: FastAPI /api/ui-score responds within 3000ms', async () => {
+  it('API-072: PHP /api/ui_score.php responds within 3000ms', async () => {
     const start = Date.now();
     const form = new FormData();
     form.append('image', fs.createReadStream(pngPath));
-    const res = await mlApi.post('/api/ui-score', form, { headers: form.getHeaders() });
+    const res = await api.post('/api/ui_score.php', form, { headers: form.getHeaders() });
     expect(res.status).to.equal(200);
     expect(Date.now() - start).to.be.lessThan(3000);
   });

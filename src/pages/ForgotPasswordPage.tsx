@@ -11,7 +11,7 @@ export const ForgotPasswordPage: React.FC = () => {
   const [newPassword, setNewPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email.trim()) {
       showToast('Email is required');
@@ -26,7 +26,7 @@ export const ForgotPasswordPage: React.FC = () => {
       return;
     }
 
-    const res = resetPassword(email, newPassword);
+    const res = await resetPassword(email, newPassword);
     if (res.success) {
       showToast('Password reset successfully!');
       navigate('/login');

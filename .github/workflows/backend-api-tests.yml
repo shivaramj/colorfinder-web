@@ -27,26 +27,18 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.2'
-          extensions: pdo_mysql
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Install Python ML dependencies
-        working-directory: backend
-        run: pip install -r requirements.txt
+          extensions: pdo_mysql, gd
       - name: Install testing dependencies
         working-directory: testing
         run: npm ci || npm install
-      - name: Seed DB & start PHP + FastAPI backends
+      - name: Seed DB & start PHP backend
         env:
           API_BASE_URL: http://127.0.0.1:8088
-          ML_API_BASE_URL: http://127.0.0.1:8000
         run: |
           for i in $(seq 1 30); do (echo >/dev/tcp/127.0.0.1/3306) 2>/dev/null && break; sleep 1; done
           (cd testing && npm run seed)
           php -S 127.0.0.1:8088 -t php-backend &
-          (cd backend && uvicorn main:app --host 127.0.0.1 --port 8000) &
-          for i in $(seq 1 30); do curl -s http://127.0.0.1:8000/health >/dev/null && break; sleep 1; done
+          for i in $(seq 1 30); do curl -s http://127.0.0.1:8088/api/ui_score.php >/dev/null && break; sleep 1; done
           cd testing && npm run test:api
       - name: Upload API reports
         if: always()

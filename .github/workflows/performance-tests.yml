@@ -26,13 +26,7 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.2'
-          extensions: pdo_mysql
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Install Python ML dependencies
-        working-directory: backend
-        run: pip install -r requirements.txt
+          extensions: pdo_mysql, gd
       - name: Install web & testing dependencies
         run: |
           npm ci || npm install
@@ -41,15 +35,13 @@ jobs:
         env:
           WEB_BASE_URL: http://127.0.0.1:5173
           API_BASE_URL: http://127.0.0.1:8088
-          ML_API_BASE_URL: http://127.0.0.1:8000
         run: |
           for i in $(seq 1 30); do (echo >/dev/tcp/127.0.0.1/3306) 2>/dev/null && break; sleep 1; done
           (cd testing && npm run seed)
           npm run build
           npx vite preview --port 5173 --host 127.0.0.1 &
           php -S 127.0.0.1:8088 -t php-backend &
-          (cd backend && uvicorn main:app --host 127.0.0.1 --port 8000) &
-          for i in $(seq 1 30); do curl -s http://127.0.0.1:8000/health >/dev/null && curl -s http://127.0.0.1:5173 >/dev/null && break; sleep 1; done
+          for i in $(seq 1 30); do curl -s http://127.0.0.1:8088/api/ui_score.php >/dev/null && curl -s http://127.0.0.1:5173 >/dev/null && break; sleep 1; done
           cd testing && npm run test:performance
       - name: Upload performance reports
         if: always()

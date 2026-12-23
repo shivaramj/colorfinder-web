@@ -78,16 +78,16 @@ describe('Reliability & Recovery Suite (REL-001 to REL-012)', () => {
     expect(good.status).to.equal(200);
   });
 
-  it('REL-008: FastAPI ML backend recovers cleanly after corrupt image 400 error', async () => {
+  it('REL-008: PHP ui_score.php recovers cleanly after corrupt image 400 error', async () => {
     const FormData = require('form-data');
     const badForm = new FormData();
     badForm.append('image', Buffer.from('bad'), { filename: 'bad.png', contentType: 'image/png' });
-    const bad = await axios.post(`${config.mlApiBaseUrl}/api/ui-score`, badForm, {
+    const bad = await axios.post(`${config.apiBaseUrl}/api/ui_score.php`, badForm, {
       headers: badForm.getHeaders(),
       validateStatus: () => true,
     });
     expect(bad.status).to.equal(400);
-    const health = await axios.get(`${config.mlApiBaseUrl}/health`);
+    const health = await axios.get(`${config.apiBaseUrl}/api/ui_score.php`);
     expect(health.status).to.equal(200);
   });
 

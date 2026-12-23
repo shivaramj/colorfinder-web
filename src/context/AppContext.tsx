@@ -36,9 +36,9 @@ interface StoredAccount {
 
 interface AppContextValue {
   user: User | null;
-  login: (email: string, password: string) => { success: boolean; error?: string };
-  signup: (name: string, email: string, password: string) => { success: boolean; error?: string };
-  resetPassword: (email: string, newPassword: string) => { success: boolean; error?: string };
+  login: (email: string, password: string) => Promise<{ success: boolean; error?: string }>;
+  signup: (name: string, email: string, password: string) => Promise<{ success: boolean; error?: string }>;
+  resetPassword: (email: string, newPassword: string) => Promise<{ success: boolean; error?: string }>;
   logout: () => void;
   capturedColors: CapturedColor[];
   saveCapturedColor: (hex: string) => void;
@@ -52,6 +52,8 @@ interface AppContextValue {
 }
 
 const AppContext = createContext<AppContextValue | undefined>(undefined);
+
+const API_BASE = import.meta.env.VITE_API_URL || '';
 
 const STORAGE_KEYS = {
   USER: 'cf_user_prefs',
@@ -143,7 +145,75 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return seed;
   };
 
-  const login = useCallback((email: string, password: string) => {
+  const syncFromPhpBackend = useCallback(async () => {
+    try {
+      const [colorsResp, imagesResp] = await Promise.all([
+        fetch(`${API_BASE}/api/get_colors.php`),
+        fetch(`${API_BASE}/api/get_ui_images.php`),
+      ]);
+      if (colorsResp.ok) {
+        const cData = await colorsResp.json();
+        if (cData?.success && Array.isArray(cData.colors) && cData.colors.length > 0) {
+          const mapped: CapturedColor[] = cData.colors.map((c: { hex: string; time?: string }) => ({
+            hex: String(c.hex || '#000000').toUpperCase(),
+            time: c.time || 'RECENT',
+          }));
+          setCapturedColors(mapped);
+          localStorage.setItem(STORAGE_KEYS.CAPTURED, JSON.stringify(mapped));
+        }
+      }
+      if (imagesResp.ok) {
+        const iData = await imagesResp.json();
+        if (iData?.success && Array.isArray(iData.images) && iData.images.length > 0) {
+          const mappedImgs: UploadedUiImage[] = iData.images.map(
+            (img: { id?: number | string; name?: string; score?: number; date?: string; url?: string; path?: string }) => ({
+              id: String(img.id ?? Date.now()),
+              name: img.name || 'UI Screen',
+              score: Number(img.score ?? 0),
+              date: img.date || '',
+              dataUrl: img.url || img.path || '',
+            })
+          );
+          setUploadedImages(mappedImgs);
+        }
+      }
+    } catch {
+      // Offline: keep localStorage data
+    }
+  }, []);
+
+  useEffect(() => {
+    if (user) {
+      syncFromPhpBackend();
+    }
+  }, [user, syncFromPhpBackend]);
+
+  const login = useCallback(async (email: string, password: string) => {
+    try {
+      const resp = await fetch(`${API_BASE}/api/login.php`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email.trim(), password }),
+      });
+      if (resp.status < 500) {
+        const data = await resp.json();
+        if (resp.ok && data?.success && data.user) {
+          const u: User = {
+            id: Number(data.user.id),
+            name: data.user.name || email.split('@')[0],
+            email: data.user.email || email.trim(),
+            created_at: data.user.created_at || new Date().toISOString(),
+          };
+          setUser(u);
+          localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
+          return { success: true };
+        }
+        return { success: false, error: data?.error || 'Invalid credentials' };
+      }
+    } catch {
+      // PHP backend unreachable; fall back to local demo accounts
+    }
+
     const accounts = getAccounts();
     const found = accounts.find(
       (a) => a.email.toLowerCase() === email.trim().toLowerCase()
@@ -159,7 +229,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
       return { success: true };
     }
-    // Allow demo login if email & password >= 6 chars and not mismatched with existing account
     if (!found && password.length >= 4) {
       const nameFromEmail = email.split('@')[0] || 'Designer';
       const formattedName = nameFromEmail.charAt(0).toUpperCase() + nameFromEmail.slice(1);
@@ -176,7 +245,32 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return { success: false, error: 'Invalid credentials' };
   }, []);
 
-  const signup = useCallback((name: string, email: string, password: string) => {
+  const signup = useCallback(async (name: string, email: string, password: string) => {
+    try {
+      const resp = await fetch(`${API_BASE}/api/signup.php`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: name.trim(), email: email.trim(), password }),
+      });
+      if (resp.status < 500) {
+        const data = await resp.json();
+        if (resp.ok && data?.success && data.user) {
+          const u: User = {
+            id: Number(data.user.id),
+            name: data.user.name || name.trim(),
+            email: data.user.email || email.trim(),
+            created_at: data.user.created_at || new Date().toISOString(),
+          };
+          setUser(u);
+          localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
+          return { success: true };
+        }
+        return { success: false, error: data?.error || 'Signup failed' };
+      }
+    } catch {
+      // PHP backend unreachable; fall back to local demo accounts
+    }
+
     const accounts = getAccounts();
     const exists = accounts.some(
       (a) => a.email.toLowerCase() === email.trim().toLowerCase()
@@ -204,13 +298,29 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return { success: true };
   }, []);
 
-  const resetPassword = useCallback((email: string, newPassword: string) => {
+  const resetPassword = useCallback(async (email: string, newPassword: string) => {
+    try {
+      const resp = await fetch(`${API_BASE}/api/forgot_password.php`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email.trim(), new_password: newPassword }),
+      });
+      if (resp.status < 500) {
+        const data = await resp.json();
+        if (resp.ok && data?.success) {
+          return { success: true };
+        }
+        return { success: false, error: data?.error || 'Password reset failed' };
+      }
+    } catch {
+      // PHP backend unreachable; fall back to local demo accounts
+    }
+
     const accounts = getAccounts();
     const idx = accounts.findIndex(
       (a) => a.email.toLowerCase() === email.trim().toLowerCase()
     );
     if (idx === -1) {
-      // Create/allow reset gracefully for demo UX
       const nameFromEmail = email.split('@')[0] || 'Designer';
       accounts.push({
         id: Date.now(),
@@ -256,7 +366,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const saveCapturedColor = useCallback(
     (hex: string) => {
       const norm = hex.toUpperCase();
-      const entry: CapturedColor = { hex: norm, time: formatTimestamp() };
+      const timeStr = formatTimestamp();
+      const entry: CapturedColor = { hex: norm, time: timeStr };
       setCapturedColors((prev) => {
         const next = [entry, ...prev];
         localStorage.setItem(STORAGE_KEYS.CAPTURED, JSON.stringify(next));
@@ -264,6 +375,12 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       });
       addRecentColor(norm);
       showToast(`Color saved: ${norm}`);
+
+      fetch(`${API_BASE}/api/save_color.php`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ hex: norm, time: timeStr }),
+      }).catch(() => {});
     },
     [addRecentColor, showToast]
   );
@@ -281,8 +398,21 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         return next;
       });
       showToast('Analysis saved to history');
+
+      if (img.dataUrl) {
+        fetch(`${API_BASE}/api/upload_ui.php`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            image_base64: img.dataUrl,
+            score: img.score,
+            name: img.name,
+            user_id: user?.id ?? null,
+          }),
+        }).catch(() => {});
+      }
     },
-    [showToast]
+    [showToast, user]
   );
 
   return (

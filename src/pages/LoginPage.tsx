@@ -11,13 +11,13 @@ export const LoginPage: React.FC = () => {
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email.trim() || !password) {
       showToast('Enter email and password');
       return;
     }
-    const res = login(email, password);
+    const res = await login(email, password);
     if (res.success) {
       navigate('/app/home', { replace: true });
     } else {

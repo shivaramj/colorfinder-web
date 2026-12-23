@@ -20,8 +20,8 @@ describe('Smoke API Suite', () => {
     expect(res.data.images).to.be.an('array');
   });
 
-  it('API-003: FastAPI ML /health endpoint reports model loaded', async () => {
-    const res = await mlApi.get('/health');
+  it('API-003: PHP backend ui_score.php health endpoint responds ok', async () => {
+    const res = await api.get('/api/ui_score.php');
     expect(res.status).to.equal(200);
     expect(res.data).to.have.property('status', 'ok');
     expect(res.data).to.have.property('model_loaded', true);

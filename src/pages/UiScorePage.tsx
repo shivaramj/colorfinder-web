@@ -9,7 +9,7 @@ interface ScoreResult {
   harmony: number;
   balance: number;
   clarity: number;
-  source: 'tflite' | 'heuristic';
+  source: 'php' | 'heuristic';
 }
 
 const API_BASE = import.meta.env.VITE_API_URL || '';
@@ -119,12 +119,12 @@ export const UiScorePage: React.FC = () => {
     img.onload = async () => {
       const breakdown = computeBreakdown(img);
       let finalScore = breakdown.score;
-      let source: 'tflite' | 'heuristic' = 'heuristic';
+      let source: 'php' | 'heuristic' = 'heuristic';
 
       try {
         const formData = new FormData();
         formData.append('image', selectedFile);
-        const resp = await fetch(`${API_BASE}/api/ui-score`, {
+        const resp = await fetch(`${API_BASE}/api/ui_score.php`, {
           method: 'POST',
           body: formData,
         });
@@ -132,11 +132,11 @@ export const UiScorePage: React.FC = () => {
           const data = await resp.json();
           if (data?.success && typeof data.score === 'number') {
             finalScore = data.score;
-            source = 'tflite';
+            source = 'php';
           }
         }
       } catch {
-        // Backend offline; fall back to local canvas heuristic
+        // PHP backend offline; fall back to local canvas heuristic
       }
 
       const analysis: ScoreResult = {
@@ -224,8 +224,8 @@ export const UiScorePage: React.FC = () => {
             <div>
               <div className="cf-label mb-1 flex items-center gap-1.5">
                 <Cpu className="w-3 h-3" />
-                {result.source === 'tflite'
-                  ? 'TFLITE MODEL (UI_SCORE_MODEL.TFLITE)'
+                {result.source === 'php'
+                  ? 'PHP BACKEND ENGINE (UI_SCORE.PHP)'
                   : 'LOCAL HEURISTIC (BACKEND OFFLINE)'}
               </div>
               <div className="text-3xl font-semibold text-white">

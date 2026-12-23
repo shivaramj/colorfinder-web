@@ -52,10 +52,10 @@ describe('Cross-Platform Integration Suite (INT-001 to INT-030)', () => {
     expect(found).to.equal(true);
   });
 
-  it('INT-005: ML TFLite score feeds directly into PHP upload_ui.php and MySQL', async () => {
+  it('INT-005: PHP ui_score.php feeds directly into PHP upload_ui.php and MySQL', async () => {
     const form = new FormData();
     form.append('image', fs.createReadStream(pngPath));
-    const mlRes = await mlApi.post('/api/ui-score', form, { headers: form.getHeaders() });
+    const mlRes = await api.post('/api/ui_score.php', form, { headers: form.getHeaders() });
     expect(mlRes.status).to.equal(200);
 
     const b64 = fs.readFileSync(pngPath).toString('base64');
@@ -99,11 +99,12 @@ describe('Cross-Platform Integration Suite (INT-001 to INT-030)', () => {
     expect(webJson.colors[0]).to.include.all.keys('name', 'hex');
   });
 
-  it('INT-010: Web and Android share identical TFLite model weights (ui_score_model.tflite)', () => {
+  it('INT-010: Unified PHP ui_score.php and Android TFLite model both exist', () => {
     const path = require('path');
-    const webModel = fs.statSync(path.join(config.paths.webRoot, 'backend/ui_score_model.tflite')).size;
+    const phpUiScore = fs.existsSync(path.join(config.paths.webRoot, 'php-backend/api/ui_score.php'));
     const andModel = fs.statSync(path.join(config.paths.androidRoot, 'app/src/main/assets/ui_score_model.tflite')).size;
-    expect(webModel).to.equal(andModel);
+    expect(phpUiScore).to.equal(true);
+    expect(andModel).to.be.greaterThan(0);
   });
 
   // INT-011..INT-030: Additional cross-platform contract, data-sync, and rule parity checks
@@ -138,10 +139,10 @@ describe('Cross-Platform Integration Suite (INT-001 to INT-030)', () => {
       const web = fs.readFileSync(path.join(config.paths.webRoot, 'src/pages/tools/ColorConverterPage.tsx'), 'utf8');
       expect(web).to.include('HEX').and.include('RGB').and.include('HSL').and.include('CMYK');
     }],
-    ['INT-017', 'Vite dev proxy routes /api to FastAPI :8000', async () => {
+    ['INT-017', 'Vite dev proxy routes /api to PHP backend :8088', async () => {
       const path = require('path');
       const vite = fs.readFileSync(path.join(config.paths.webRoot, 'vite.config.ts'), 'utf8');
-      expect(vite).to.include('8000');
+      expect(vite).to.include('8088');
     }],
     ['INT-018', 'Multiple rapid color saves preserve strict DESC order in API & DB', async () => {
       await api.post('/api/save_color.php', { hex: '#101010', time: 'TEST_SEQ_1' });
