@@ -21,7 +21,7 @@
 </head>
 <body>
   <h1>Color Finder — Master Software Test Report</h1>
-  <p style="color:#94a3b8">Generated: 2026-12-23T04:49:32.568Z</p>
+  <p style="color:#94a3b8">Generated: 2026-12-23T05:17:17.487Z</p>
   <div class="cards">
     <div class="card"><div class="label">Unique Designed</div><div class="val">428</div></div>
     <div class="card"><div class="label">Executed</div><div class="val">350</div></div>
@@ -630,7 +630,7 @@
         <td>Database</td>
         <td>DB-003: Required table "colors" exists</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>2 ms</td>
       </tr>
 
       <tr>
@@ -646,7 +646,7 @@
         <td>Database</td>
         <td>DB-005: users table has primary key on id</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>3 ms</td>
       </tr>
 
       <tr>
@@ -662,7 +662,7 @@
         <td>Database</td>
         <td>DB-007: users table enforces NOT NULL on password_hash</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>2 ms</td>
       </tr>
 
       <tr>
@@ -678,7 +678,7 @@
         <td>Database</td>
         <td>DB-009: colors table enforces varchar(7) on hex</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>0 ms</td>
+        <td>2 ms</td>
       </tr>
 
       <tr>
@@ -686,7 +686,7 @@
         <td>Database</td>
         <td>DB-010: uploaded_images table has float score column</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>2 ms</td>
       </tr>
 
       <tr>
@@ -694,7 +694,7 @@
         <td>Database</td>
         <td>DB-011: Seeded test user lex@gmail.com exists in users table</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>2 ms</td>
       </tr>
 
       <tr>
@@ -702,7 +702,7 @@
         <td>Database</td>
         <td>DB-012: Duplicate email insertion throws ER_DUP_ENTRY</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>10 ms</td>
       </tr>
 
       <tr>
@@ -710,7 +710,7 @@
         <td>Database</td>
         <td>DB-013: Insert and retrieve synthetic color record</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>89 ms</td>
       </tr>
 
       <tr>
@@ -718,7 +718,7 @@
         <td>Database</td>
         <td>DB-014: Update synthetic color record</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>5 ms</td>
       </tr>
 
       <tr>
@@ -726,7 +726,7 @@
         <td>Database</td>
         <td>DB-015: Delete synthetic color record</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>6 ms</td>
       </tr>
 
       <tr>
@@ -734,7 +734,7 @@
         <td>Database</td>
         <td>DB-016: Transaction commit persists color record</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>3 ms</td>
       </tr>
 
       <tr>
@@ -742,7 +742,7 @@
         <td>Database</td>
         <td>DB-017: Transaction rollback reverts uncommitted color record</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>2 ms</td>
       </tr>
 
       <tr>
@@ -750,7 +750,7 @@
         <td>Database</td>
         <td>DB-018: Insert and retrieve uploaded_images record with user_id</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>3 ms</td>
       </tr>
 
       <tr>
@@ -758,7 +758,7 @@
         <td>Database</td>
         <td>DB-019: Update uploaded_images score</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>7 ms</td>
       </tr>
 
       <tr>
@@ -766,7 +766,7 @@
         <td>Database</td>
         <td>DB-020: Delete uploaded_images record</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>3 ms</td>
       </tr>
 
       <tr>
@@ -774,7 +774,7 @@
         <td>Database</td>
         <td>DB-021: Charset of colors table is utf8mb4</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>2 ms</td>
+        <td>3 ms</td>
       </tr>
 
       <tr>
@@ -798,7 +798,7 @@
         <td>Database</td>
         <td>DB-024: Ordering colors by id DESC returns newest first</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>0 ms</td>
+        <td>1 ms</td>
       </tr>
 
       <tr>
@@ -806,7 +806,7 @@
         <td>Database</td>
         <td>DB-025: Logical join between uploaded_images.user_id and users.id resolves cleanly</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>1 ms</td>
+        <td>0 ms</td>
       </tr>
 
       <tr>
@@ -814,7 +814,7 @@
         <td>Database</td>
         <td>DB-026: NOT NULL violation on colors.hex is rejected</td>
         <td><span class="badge passed">PASSED</span></td>
-        <td>0 ms</td>
+        <td>1 ms</td>
       </tr>
 
       <tr>

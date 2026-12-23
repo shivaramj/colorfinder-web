@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-23T04:49:32.274Z",
+    "generatedAt": "2026-12-23T05:17:17.197Z",
     "uniqueDesignedCount": 428,
     "totalRecords": 428,
     "passed": 348,
@@ -831,9 +831,9 @@
         "passes": 26,
         "pending": 0,
         "failures": 0,
-        "start": "2026-12-23T04:46:44.606Z",
-        "end": "2026-12-23T04:46:44.652Z",
-        "duration": 46
+        "start": "2026-12-23T05:16:38.519Z",
+        "end": "2026-12-23T05:16:38.701Z",
+        "duration": 182
       },
       "tests": [
         {
@@ -845,7 +845,7 @@
           "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.272Z"
+          "timestamp": "2026-12-23T05:17:17.196Z"
         },
         {
           "id": "DB-002",
@@ -856,7 +856,7 @@
           "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.272Z"
+          "timestamp": "2026-12-23T05:17:17.196Z"
         },
         {
           "id": "DB-003",
@@ -864,10 +864,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-003: Required table \"colors\" exists",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.272Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-004",
@@ -878,7 +878,7 @@
           "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-005",
@@ -886,10 +886,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-005: users table has primary key on id",
           "suite": "database",
           "category": "Database",
-          "durationMs": 2,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-006",
@@ -900,7 +900,7 @@
           "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-007",
@@ -908,10 +908,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-007: users table enforces NOT NULL on password_hash",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-008",
@@ -922,7 +922,7 @@
           "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-009",
@@ -930,10 +930,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-009: colors table enforces varchar(7) on hex",
           "suite": "database",
           "category": "Database",
-          "durationMs": 0,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-010",
@@ -941,10 +941,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-010: uploaded_images table has float score column",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-011",
@@ -952,10 +952,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-011: Seeded test user lex@gmail.com exists in users table",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-012",
@@ -963,10 +963,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-012: Duplicate email insertion throws ER_DUP_ENTRY",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 10,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-013",
@@ -974,10 +974,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-013: Insert and retrieve synthetic color record",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 89,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-014",
@@ -985,10 +985,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-014: Update synthetic color record",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 5,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-015",
@@ -996,10 +996,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-015: Delete synthetic color record",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 6,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-016",
@@ -1007,10 +1007,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-016: Transaction commit persists color record",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-017",
@@ -1018,10 +1018,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-017: Transaction rollback reverts uncommitted color record",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-018",
@@ -1029,10 +1029,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-018: Insert and retrieve uploaded_images record with user_id",
           "suite": "database",
           "category": "Database",
-          "durationMs": 2,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-019",
@@ -1040,10 +1040,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-019: Update uploaded_images score",
           "suite": "database",
           "category": "Database",
-          "durationMs": 2,
+          "durationMs": 7,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-020",
@@ -1051,10 +1051,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-020: Delete uploaded_images record",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-021",
@@ -1062,10 +1062,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-021: Charset of colors table is utf8mb4",
           "suite": "database",
           "category": "Database",
-          "durationMs": 2,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-022",
@@ -1076,7 +1076,7 @@
           "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-023",
@@ -1087,7 +1087,7 @@
           "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-024",
@@ -1095,10 +1095,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-024: Ordering colors by id DESC returns newest first",
           "suite": "database",
           "category": "Database",
-          "durationMs": 0,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-025",
@@ -1106,10 +1106,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-025: Logical join between uploaded_images.user_id and users.id resolves cleanly",
           "suite": "database",
           "category": "Database",
-          "durationMs": 1,
+          "durationMs": 0,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         },
         {
           "id": "DB-026",
@@ -1117,10 +1117,10 @@
           "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-026: NOT NULL violation on colors.hex is rejected",
           "suite": "database",
           "category": "Database",
-          "durationMs": 0,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T04:49:32.273Z"
+          "timestamp": "2026-12-23T05:17:17.197Z"
         }
       ]
     },
@@ -5727,7 +5727,7 @@
       "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.272Z"
+      "timestamp": "2026-12-23T05:17:17.196Z"
     },
     {
       "id": "DB-002",
@@ -5738,7 +5738,7 @@
       "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.272Z"
+      "timestamp": "2026-12-23T05:17:17.196Z"
     },
     {
       "id": "DB-003",
@@ -5746,10 +5746,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-003: Required table \"colors\" exists",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.272Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-004",
@@ -5760,7 +5760,7 @@
       "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-005",
@@ -5768,10 +5768,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-005: users table has primary key on id",
       "suite": "database",
       "category": "Database",
-      "durationMs": 2,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-006",
@@ -5782,7 +5782,7 @@
       "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-007",
@@ -5790,10 +5790,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-007: users table enforces NOT NULL on password_hash",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-008",
@@ -5804,7 +5804,7 @@
       "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-009",
@@ -5812,10 +5812,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-009: colors table enforces varchar(7) on hex",
       "suite": "database",
       "category": "Database",
-      "durationMs": 0,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-010",
@@ -5823,10 +5823,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-010: uploaded_images table has float score column",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-011",
@@ -5834,10 +5834,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-011: Seeded test user lex@gmail.com exists in users table",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-012",
@@ -5845,10 +5845,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-012: Duplicate email insertion throws ER_DUP_ENTRY",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 10,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-013",
@@ -5856,10 +5856,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-013: Insert and retrieve synthetic color record",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 89,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-014",
@@ -5867,10 +5867,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-014: Update synthetic color record",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 5,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-015",
@@ -5878,10 +5878,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-015: Delete synthetic color record",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 6,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-016",
@@ -5889,10 +5889,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-016: Transaction commit persists color record",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-017",
@@ -5900,10 +5900,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-017: Transaction rollback reverts uncommitted color record",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-018",
@@ -5911,10 +5911,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-018: Insert and retrieve uploaded_images record with user_id",
       "suite": "database",
       "category": "Database",
-      "durationMs": 2,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-019",
@@ -5922,10 +5922,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-019: Update uploaded_images score",
       "suite": "database",
       "category": "Database",
-      "durationMs": 2,
+      "durationMs": 7,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-020",
@@ -5933,10 +5933,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-020: Delete uploaded_images record",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-021",
@@ -5944,10 +5944,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-021: Charset of colors table is utf8mb4",
       "suite": "database",
       "category": "Database",
-      "durationMs": 2,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-022",
@@ -5958,7 +5958,7 @@
       "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-023",
@@ -5969,7 +5969,7 @@
       "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-024",
@@ -5977,10 +5977,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-024: Ordering colors by id DESC returns newest first",
       "suite": "database",
       "category": "Database",
-      "durationMs": 0,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-025",
@@ -5988,10 +5988,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-025: Logical join between uploaded_images.user_id and users.id resolves cleanly",
       "suite": "database",
       "category": "Database",
-      "durationMs": 1,
+      "durationMs": 0,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "DB-026",
@@ -5999,10 +5999,10 @@
       "fullTitle": "Database Integrity Suite (DB-001 to DB-026) DB-026: NOT NULL violation on colors.hex is rejected",
       "suite": "database",
       "category": "Database",
-      "durationMs": 0,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T04:49:32.273Z"
+      "timestamp": "2026-12-23T05:17:17.197Z"
     },
     {
       "id": "VAL-001",
