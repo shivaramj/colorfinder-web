@@ -76,9 +76,15 @@ async function mergeAndReport() {
     try {
       const parsed = JSON.parse(fs.readFileSync(path.join(jsonDir, file), 'utf8'));
       const mapped = mapSuiteJson(key, parsed);
-      if (mapped.tests.length > 0) {
+      const prev = suiteMap.get(key);
+      if (
+        mapped.tests.length > 0 &&
+        (!prev || mapped.tests.length >= prev.tests.length || process.env.FORCE_OVERWRITE === 'true')
+      ) {
         suiteMap.set(key, mapped);
         console.log(`Merged suite "${key}" (${mapped.tests.length} tests)`);
+      } else if (prev && mapped.tests.length < prev.tests.length) {
+        console.log(`Skipping stale "${key}" (${mapped.tests.length} < existing ${prev.tests.length} tests)`);
       }
     } catch (e) {
       console.warn(`Skipping ${file}: ${e.message}`);
