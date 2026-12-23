@@ -12,6 +12,7 @@ if (stripos($_SERVER['CONTENT_TYPE'] ?? '', 'application/json') !== false) {
 
 $hex = $input['hex'] ?? null;
 $time = $input['time'] ?? null;
+$user_id = isset($input['user_id']) && $input['user_id'] !== '' ? intval($input['user_id']) : null;
 
 if (!$hex) {
     send_json(['success' => false, 'error' => 'Missing hex'], 400);
@@ -28,9 +29,14 @@ if (!$time) $time = strtoupper(date('M d, h:i A'));
 
 try {
     $pdo = getPDO();
-    $stmt = $pdo->prepare('INSERT INTO colors (hex, time) VALUES (:hex, :time)');
-    $stmt->execute([':hex' => $hex, ':time' => $time]);
-    send_json(['success' => true, 'hex' => $hex, 'time' => $time]);
+    try {
+        $pdo->exec('ALTER TABLE colors ADD COLUMN user_id INT NULL');
+    } catch (Exception $ignored) {
+        // Column already exists
+    }
+    $stmt = $pdo->prepare('INSERT INTO colors (hex, time, user_id) VALUES (:hex, :time, :user_id)');
+    $stmt->execute([':hex' => $hex, ':time' => $time, ':user_id' => $user_id]);
+    send_json(['success' => true, 'hex' => $hex, 'time' => $time, 'user_id' => $user_id]);
 } catch (Exception $e) {
     send_json(['success' => false, 'error' => $e->getMessage()], 500);
 }

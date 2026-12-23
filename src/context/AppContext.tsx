@@ -63,10 +63,19 @@ const STORAGE_KEYS = {
   UI_IMAGES: 'cf_ui_history',
 };
 
-const DEFAULT_CAPTURED: CapturedColor[] = [
-  { hex: '#6750A4', time: '10:45 AM' },
-  { hex: '#1F6534', time: 'YESTERDAY' },
-];
+const DEFAULT_RECENT = ['#3B82F6', '#8B5CF6', '#EC4899', '#13C8EC', '#33FFC4'];
+
+const userKey = (base: string, userId?: number | null) =>
+  userId ? `${base}_${userId}` : base;
+
+function readUserJson<T>(base: string, userId: number | null | undefined, fallback: T): T {
+  try {
+    const raw = localStorage.getItem(userKey(base, userId));
+    return raw ? JSON.parse(raw) : fallback;
+  } catch {
+    return fallback;
+  }
+}
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [user, setUser] = useState<User | null>(() => {
@@ -78,32 +87,17 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
   });
 
-  const [capturedColors, setCapturedColors] = useState<CapturedColor[]>(() => {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEYS.CAPTURED);
-      return raw ? JSON.parse(raw) : DEFAULT_CAPTURED;
-    } catch {
-      return DEFAULT_CAPTURED;
-    }
-  });
+  const [capturedColors, setCapturedColors] = useState<CapturedColor[]>(() =>
+    user ? readUserJson(STORAGE_KEYS.CAPTURED, user.id, []) : []
+  );
 
-  const [recentColors, setRecentColors] = useState<string[]>(() => {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEYS.RECENT);
-      return raw ? JSON.parse(raw) : ['#3B82F6', '#8B5CF6', '#EC4899', '#13C8EC', '#33FFC4'];
-    } catch {
-      return ['#3B82F6', '#8B5CF6', '#EC4899'];
-    }
-  });
+  const [recentColors, setRecentColors] = useState<string[]>(() =>
+    user ? readUserJson(STORAGE_KEYS.RECENT, user.id, DEFAULT_RECENT) : DEFAULT_RECENT
+  );
 
-  const [uploadedImages, setUploadedImages] = useState<UploadedUiImage[]>(() => {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEYS.UI_IMAGES);
-      return raw ? JSON.parse(raw) : [];
-    } catch {
-      return [];
-    }
-  });
+  const [uploadedImages, setUploadedImages] = useState<UploadedUiImage[]>(() =>
+    user ? readUserJson(STORAGE_KEYS.UI_IMAGES, user.id, []) : []
+  );
 
   const [toast, setToast] = useState<string | null>(null);
 
@@ -145,26 +139,26 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return seed;
   };
 
-  const syncFromPhpBackend = useCallback(async () => {
+  const syncFromPhpBackend = useCallback(async (userId: number) => {
     try {
       const [colorsResp, imagesResp] = await Promise.all([
-        fetch(`${API_BASE}/api/get_colors.php`),
-        fetch(`${API_BASE}/api/get_ui_images.php`),
+        fetch(`${API_BASE}/api/get_colors.php?user_id=${encodeURIComponent(userId)}`),
+        fetch(`${API_BASE}/api/get_ui_images.php?user_id=${encodeURIComponent(userId)}`),
       ]);
       if (colorsResp.ok) {
         const cData = await colorsResp.json();
-        if (cData?.success && Array.isArray(cData.colors) && cData.colors.length > 0) {
+        if (cData?.success && Array.isArray(cData.colors)) {
           const mapped: CapturedColor[] = cData.colors.map((c: { hex: string; time?: string }) => ({
             hex: String(c.hex || '#000000').toUpperCase(),
             time: c.time || 'RECENT',
           }));
           setCapturedColors(mapped);
-          localStorage.setItem(STORAGE_KEYS.CAPTURED, JSON.stringify(mapped));
+          localStorage.setItem(userKey(STORAGE_KEYS.CAPTURED, userId), JSON.stringify(mapped));
         }
       }
       if (imagesResp.ok) {
         const iData = await imagesResp.json();
-        if (iData?.success && Array.isArray(iData.images) && iData.images.length > 0) {
+        if (iData?.success && Array.isArray(iData.images)) {
           const mappedImgs: UploadedUiImage[] = iData.images.map(
             (img: { id?: number | string; name?: string; score?: number; date?: string; url?: string; path?: string }) => ({
               id: String(img.id ?? Date.now()),
@@ -175,16 +169,28 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
             })
           );
           setUploadedImages(mappedImgs);
+          try {
+            localStorage.setItem(userKey(STORAGE_KEYS.UI_IMAGES, userId), JSON.stringify(mappedImgs));
+          } catch {
+            // Handle quota gracefully
+          }
         }
       }
     } catch {
-      // Offline: keep localStorage data
+      // Offline: keep user-scoped localStorage data
     }
   }, []);
 
   useEffect(() => {
     if (user) {
-      syncFromPhpBackend();
+      setCapturedColors(readUserJson(STORAGE_KEYS.CAPTURED, user.id, []));
+      setRecentColors(readUserJson(STORAGE_KEYS.RECENT, user.id, DEFAULT_RECENT));
+      setUploadedImages(readUserJson(STORAGE_KEYS.UI_IMAGES, user.id, []));
+      syncFromPhpBackend(user.id);
+    } else {
+      setCapturedColors([]);
+      setRecentColors(DEFAULT_RECENT);
+      setUploadedImages([]);
     }
   }, [user, syncFromPhpBackend]);
 
@@ -338,6 +344,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const logout = useCallback(() => {
     setUser(null);
+    setCapturedColors([]);
+    setRecentColors(DEFAULT_RECENT);
+    setUploadedImages([]);
     localStorage.removeItem(STORAGE_KEYS.USER);
   }, []);
 
@@ -354,14 +363,17 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       .toUpperCase();
   };
 
-  const addRecentColor = useCallback((hex: string) => {
-    const norm = hex.toUpperCase();
-    setRecentColors((prev) => {
-      const next = [norm, ...prev.filter((c) => c !== norm)].slice(0, 24);
-      localStorage.setItem(STORAGE_KEYS.RECENT, JSON.stringify(next));
-      return next;
-    });
-  }, []);
+  const addRecentColor = useCallback(
+    (hex: string) => {
+      const norm = hex.toUpperCase();
+      setRecentColors((prev) => {
+        const next = [norm, ...prev.filter((c) => c !== norm)].slice(0, 24);
+        localStorage.setItem(userKey(STORAGE_KEYS.RECENT, user?.id), JSON.stringify(next));
+        return next;
+      });
+    },
+    [user?.id]
+  );
 
   const saveCapturedColor = useCallback(
     (hex: string) => {
@@ -370,7 +382,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       const entry: CapturedColor = { hex: norm, time: timeStr };
       setCapturedColors((prev) => {
         const next = [entry, ...prev];
-        localStorage.setItem(STORAGE_KEYS.CAPTURED, JSON.stringify(next));
+        localStorage.setItem(userKey(STORAGE_KEYS.CAPTURED, user?.id), JSON.stringify(next));
         return next;
       });
       addRecentColor(norm);
@@ -379,10 +391,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       fetch(`${API_BASE}/api/save_color.php`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ hex: norm, time: timeStr }),
+        body: JSON.stringify({ hex: norm, time: timeStr, user_id: user?.id ?? null }),
       }).catch(() => {});
     },
-    [addRecentColor, showToast]
+    [addRecentColor, showToast, user?.id]
   );
 
   const saveUploadedImage = useCallback(
@@ -391,7 +403,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       setUploadedImages((prev) => {
         const next = [entry, ...prev];
         try {
-          localStorage.setItem(STORAGE_KEYS.UI_IMAGES, JSON.stringify(next));
+          localStorage.setItem(userKey(STORAGE_KEYS.UI_IMAGES, user?.id), JSON.stringify(next));
         } catch {
           // Handle quota gracefully
         }

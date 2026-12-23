@@ -11,7 +11,8 @@ try {
         $pdo->exec("CREATE TABLE IF NOT EXISTS colors (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             hex TEXT NOT NULL,
-            time TEXT NOT NULL
+            time TEXT NOT NULL,
+            user_id INTEGER
         );");
         $pdo->exec("CREATE TABLE IF NOT EXISTS users (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -33,7 +34,8 @@ try {
         $pdo->exec("CREATE TABLE IF NOT EXISTS colors (
             id INT AUTO_INCREMENT PRIMARY KEY,
             hex VARCHAR(7) NOT NULL,
-            time VARCHAR(64) NOT NULL
+            time VARCHAR(64) NOT NULL,
+            user_id INT NULL
         ) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;");
         $pdo->exec("CREATE TABLE IF NOT EXISTS users (
             id INT AUTO_INCREMENT PRIMARY KEY,

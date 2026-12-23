@@ -4,7 +4,13 @@ init_api_headers();
 
 try {
     $pdo = getPDO();
-    $stmt = $pdo->query('SELECT id, filename, path, score, name, date, user_id FROM uploaded_images ORDER BY id DESC');
+    $userId = isset($_GET['user_id']) && $_GET['user_id'] !== '' ? intval($_GET['user_id']) : null;
+    if ($userId !== null) {
+        $stmt = $pdo->prepare('SELECT id, filename, path, score, name, date, user_id FROM uploaded_images WHERE user_id = :user_id ORDER BY id DESC');
+        $stmt->execute([':user_id' => $userId]);
+    } else {
+        $stmt = $pdo->query('SELECT id, filename, path, score, name, date, user_id FROM uploaded_images ORDER BY id DESC');
+    }
     $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
     // If rows include relative paths, build full URLs
