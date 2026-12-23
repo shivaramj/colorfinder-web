@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-23T05:17:45.457Z",
+    "generatedAt": "2026-12-23T05:18:38.467Z",
     "uniqueDesignedCount": 428,
     "totalRecords": 428,
     "passed": 348,
@@ -22,9 +22,9 @@
         "passes": 72,
         "pending": 0,
         "failures": 0,
-        "start": "2026-12-23T05:17:08.199Z",
-        "end": "2026-12-23T05:17:09.465Z",
-        "duration": 1266
+        "start": "2026-12-23T04:46:42.347Z",
+        "end": "2026-12-23T04:46:43.344Z",
+        "duration": 997
       },
       "tests": [
         {
@@ -33,10 +33,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-004: Login succeeds with valid seeded credentials (lex@gmail.com)",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 86,
+          "durationMs": 67,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-005",
@@ -44,10 +44,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-005: Login response omits password_hash",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 64,
+          "durationMs": 52,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-006",
@@ -55,10 +55,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-006: Login fails with HTTP 401 for wrong password",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 61,
+          "durationMs": 52,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-007",
@@ -66,10 +66,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-007: Login fails with HTTP 401 for unknown email",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 4,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-008",
@@ -77,10 +77,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-008: Login fails with HTTP 400 when email is missing",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-009",
@@ -88,10 +88,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-009: Login fails with HTTP 400 when password is missing",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-010",
@@ -99,10 +99,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-010: Login fails with HTTP 400 for empty JSON body",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-011",
@@ -110,10 +110,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-011: Login accepts form-urlencoded content type",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 60,
+          "durationMs": 51,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-012",
@@ -121,10 +121,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-012: Login trims leading/trailing whitespace on email",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 61,
+          "durationMs": 52,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-013",
@@ -132,10 +132,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-013: Login handles CORS OPTIONS preflight with 204",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-014",
@@ -143,10 +143,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-014: Login response Content-Type is application/json",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 61,
+          "durationMs": 51,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-015",
@@ -154,10 +154,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-015: Signup creates a new synthetic user",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 64,
+          "durationMs": 55,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-016",
@@ -165,10 +165,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-016: Signup rejects duplicate email with HTTP 409",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 4,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-017",
@@ -176,10 +176,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-017: Signup rejects invalid email format with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-018",
@@ -187,10 +187,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-018: Signup rejects missing email with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-019",
@@ -198,10 +198,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-019: Signup rejects missing password with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-020",
@@ -209,10 +209,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-020: Signup works with optional name omitted",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 62,
+          "durationMs": 52,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-021",
@@ -220,10 +220,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-021: Newly registered user can immediately log in",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 61,
+          "durationMs": 51,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-022",
@@ -234,7 +234,7 @@
           "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-023",
@@ -242,10 +242,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-023: Signup returns numeric or string insert id",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 62,
+          "durationMs": 52,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-024",
@@ -253,10 +253,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-024: Signup handles form-urlencoded input",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 62,
+          "durationMs": 51,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-025",
@@ -264,10 +264,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-025: Forgot password succeeds for existing user",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 62,
+          "durationMs": 52,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-026",
@@ -275,10 +275,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-026: Login works with newly reset password",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 61,
+          "durationMs": 50,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-027",
@@ -286,10 +286,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-027: Old password fails after password reset",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 61,
+          "durationMs": 51,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-028",
@@ -300,7 +300,7 @@
           "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-029",
@@ -308,10 +308,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-029: Forgot password rejects password shorter than 6 chars with 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-030",
@@ -319,10 +319,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-030: Forgot password rejects invalid email format with 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-031",
@@ -330,10 +330,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-031: Forgot password rejects missing email with 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-032",
@@ -341,10 +341,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-032: Forgot password rejects missing new_password with 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-033",
@@ -352,10 +352,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-033: Forgot password accepts exact 6-character password boundary",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 61,
+          "durationMs": 52,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-034",
@@ -363,10 +363,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-034: Forgot password handles OPTIONS preflight with 204",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-035",
@@ -374,10 +374,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-035: save_color accepts valid #RRGGBB hex and custom time",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 4,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-036",
@@ -385,10 +385,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-036: save_color normalizes lowercase hex without # to uppercase #RRGGBB",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 4,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-037",
@@ -396,10 +396,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-037: save_color auto-generates time when omitted",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 4,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-038",
@@ -407,10 +407,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-038: save_color rejects missing hex with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-039",
@@ -418,10 +418,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-039: save_color rejects 3-char hex #FFF with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-040",
@@ -432,7 +432,7 @@
           "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-041",
@@ -440,10 +440,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-041: save_color rejects 7-char hex #1234567 with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-042",
@@ -451,10 +451,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-042: get_colors returns newly saved color first (ORDER BY id DESC)",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 7,
+          "durationMs": 4,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-043",
@@ -465,7 +465,7 @@
           "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-044",
@@ -473,10 +473,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-044: save_color accepts form-urlencoded payload",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 4,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-045",
@@ -484,10 +484,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-045: upload_ui accepts multipart image upload",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 8,
+          "durationMs": 5,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-046",
@@ -495,10 +495,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-046: upload_ui accepts base64 JSON image upload",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 6,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-047",
@@ -509,7 +509,7 @@
           "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-048",
@@ -517,10 +517,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-048: upload_ui defaults score to 0.0 when omitted",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 6,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-049",
@@ -528,10 +528,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-049: get_ui_images returns recently uploaded image at top",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-050",
@@ -539,10 +539,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-050: get_ui_images builds full HTTP URLs",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-051",
@@ -550,10 +550,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-051: upload_ui rejects invalid base64 payload gracefully",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 4,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-052",
@@ -561,10 +561,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-052: upload_ui response includes generated filename and date",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 6,
+          "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-053",
@@ -572,10 +572,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-053: get_ui_images responds under 500ms locally",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-054",
@@ -583,10 +583,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-054: get_colors responds under 500ms locally",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-055",
@@ -594,10 +594,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-055: lookup_color rejects missing hex parameter with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-056",
@@ -605,10 +605,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-056: lookup_color rejects invalid hex with HTTP 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-057",
@@ -619,7 +619,7 @@
           "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-058",
@@ -627,10 +627,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-058: lookup_color handles valid 6-char hex without #",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 19,
+          "durationMs": 14,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-059",
@@ -638,10 +638,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-059: lookup_color handles valid 6-char hex with URL-encoded #",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 17,
+          "durationMs": 13,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-060",
@@ -649,10 +649,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-060: lookup_color handles lowercase hex",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 17,
+          "durationMs": 11,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-061",
@@ -660,10 +660,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-061: lookup_color returns JSON content-type",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 15,
+          "durationMs": 11,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-062",
@@ -671,10 +671,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-062: lookup_color handles OPTIONS preflight with 204",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-063",
@@ -682,10 +682,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-063: get_colors handles OPTIONS preflight with 204",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-064",
@@ -693,10 +693,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-064: get_ui_images handles OPTIONS preflight with 204",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 2,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-065",
@@ -704,10 +704,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-065: FastAPI /health returns model_path ui_score_model.tflite",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-066",
@@ -715,10 +715,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-066: FastAPI POST /api/ui-score returns 0-100 float score for PNG",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 21,
+          "durationMs": 15,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-067",
@@ -726,10 +726,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-067: FastAPI POST /api/ui-score rejects missing file with 422",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-068",
@@ -737,10 +737,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-068: FastAPI POST /api/ui-score rejects invalid non-image file with 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 23,
+          "durationMs": 17,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-069",
@@ -748,10 +748,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-069: FastAPI POST /api/ui-score rejects empty 0-byte file with 400",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-070",
@@ -759,10 +759,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-070: FastAPI /api/ui-score returns deterministic score for identical image",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 28,
+          "durationMs": 17,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-071",
@@ -770,10 +770,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-071: FastAPI /api/ui-score includes CORS headers",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-072",
@@ -781,10 +781,10 @@
           "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-072: FastAPI /api/ui-score responds within 3000ms",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 13,
+          "durationMs": 8,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-001",
@@ -795,7 +795,7 @@
           "durationMs": 3,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-002",
@@ -803,10 +803,10 @@
           "fullTitle": "Smoke API Suite API-002: PHP backend get_ui_images endpoint responds HTTP 200 with JSON",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 2,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         },
         {
           "id": "API-003",
@@ -814,10 +814,10 @@
           "fullTitle": "Smoke API Suite API-003: FastAPI ML /health endpoint reports model loaded",
           "suite": "api",
           "category": "Backend API",
-          "durationMs": 3,
+          "durationMs": 1,
           "status": "PASSED",
           "error": null,
-          "timestamp": "2026-12-23T05:17:45.456Z"
+          "timestamp": "2026-12-23T04:49:32.272Z"
         }
       ]
     },
@@ -4932,10 +4932,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-004: Login succeeds with valid seeded credentials (lex@gmail.com)",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 86,
+      "durationMs": 67,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-005",
@@ -4943,10 +4943,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-005: Login response omits password_hash",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 64,
+      "durationMs": 52,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-006",
@@ -4954,10 +4954,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-006: Login fails with HTTP 401 for wrong password",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 61,
+      "durationMs": 52,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-007",
@@ -4965,10 +4965,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-007: Login fails with HTTP 401 for unknown email",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 4,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-008",
@@ -4976,10 +4976,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-008: Login fails with HTTP 400 when email is missing",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-009",
@@ -4987,10 +4987,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-009: Login fails with HTTP 400 when password is missing",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-010",
@@ -4998,10 +4998,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-010: Login fails with HTTP 400 for empty JSON body",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-011",
@@ -5009,10 +5009,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-011: Login accepts form-urlencoded content type",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 60,
+      "durationMs": 51,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-012",
@@ -5020,10 +5020,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-012: Login trims leading/trailing whitespace on email",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 61,
+      "durationMs": 52,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-013",
@@ -5031,10 +5031,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-013: Login handles CORS OPTIONS preflight with 204",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-014",
@@ -5042,10 +5042,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-014: Login response Content-Type is application/json",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 61,
+      "durationMs": 51,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-015",
@@ -5053,10 +5053,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-015: Signup creates a new synthetic user",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 64,
+      "durationMs": 55,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-016",
@@ -5064,10 +5064,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-016: Signup rejects duplicate email with HTTP 409",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 4,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-017",
@@ -5075,10 +5075,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-017: Signup rejects invalid email format with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-018",
@@ -5086,10 +5086,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-018: Signup rejects missing email with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-019",
@@ -5097,10 +5097,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-019: Signup rejects missing password with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-020",
@@ -5108,10 +5108,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-020: Signup works with optional name omitted",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 62,
+      "durationMs": 52,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-021",
@@ -5119,10 +5119,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-021: Newly registered user can immediately log in",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 61,
+      "durationMs": 51,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-022",
@@ -5133,7 +5133,7 @@
       "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-023",
@@ -5141,10 +5141,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-023: Signup returns numeric or string insert id",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 62,
+      "durationMs": 52,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-024",
@@ -5152,10 +5152,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-024: Signup handles form-urlencoded input",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 62,
+      "durationMs": 51,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-025",
@@ -5163,10 +5163,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-025: Forgot password succeeds for existing user",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 62,
+      "durationMs": 52,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-026",
@@ -5174,10 +5174,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-026: Login works with newly reset password",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 61,
+      "durationMs": 50,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-027",
@@ -5185,10 +5185,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-027: Old password fails after password reset",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 61,
+      "durationMs": 51,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-028",
@@ -5199,7 +5199,7 @@
       "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-029",
@@ -5207,10 +5207,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-029: Forgot password rejects password shorter than 6 chars with 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-030",
@@ -5218,10 +5218,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-030: Forgot password rejects invalid email format with 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-031",
@@ -5229,10 +5229,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-031: Forgot password rejects missing email with 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-032",
@@ -5240,10 +5240,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-032: Forgot password rejects missing new_password with 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-033",
@@ -5251,10 +5251,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-033: Forgot password accepts exact 6-character password boundary",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 61,
+      "durationMs": 52,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-034",
@@ -5262,10 +5262,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-034: Forgot password handles OPTIONS preflight with 204",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-035",
@@ -5273,10 +5273,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-035: save_color accepts valid #RRGGBB hex and custom time",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 4,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-036",
@@ -5284,10 +5284,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-036: save_color normalizes lowercase hex without # to uppercase #RRGGBB",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 4,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-037",
@@ -5295,10 +5295,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-037: save_color auto-generates time when omitted",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 4,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-038",
@@ -5306,10 +5306,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-038: save_color rejects missing hex with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-039",
@@ -5317,10 +5317,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-039: save_color rejects 3-char hex #FFF with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-040",
@@ -5331,7 +5331,7 @@
       "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-041",
@@ -5339,10 +5339,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-041: save_color rejects 7-char hex #1234567 with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-042",
@@ -5350,10 +5350,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-042: get_colors returns newly saved color first (ORDER BY id DESC)",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 7,
+      "durationMs": 4,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-043",
@@ -5364,7 +5364,7 @@
       "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-044",
@@ -5372,10 +5372,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-044: save_color accepts form-urlencoded payload",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 4,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-045",
@@ -5383,10 +5383,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-045: upload_ui accepts multipart image upload",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 8,
+      "durationMs": 5,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-046",
@@ -5394,10 +5394,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-046: upload_ui accepts base64 JSON image upload",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 6,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-047",
@@ -5408,7 +5408,7 @@
       "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-048",
@@ -5416,10 +5416,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-048: upload_ui defaults score to 0.0 when omitted",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 6,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-049",
@@ -5427,10 +5427,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-049: get_ui_images returns recently uploaded image at top",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-050",
@@ -5438,10 +5438,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-050: get_ui_images builds full HTTP URLs",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-051",
@@ -5449,10 +5449,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-051: upload_ui rejects invalid base64 payload gracefully",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 4,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-052",
@@ -5460,10 +5460,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-052: upload_ui response includes generated filename and date",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 6,
+      "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-053",
@@ -5471,10 +5471,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-053: get_ui_images responds under 500ms locally",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-054",
@@ -5482,10 +5482,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-054: get_colors responds under 500ms locally",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-055",
@@ -5493,10 +5493,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-055: lookup_color rejects missing hex parameter with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-056",
@@ -5504,10 +5504,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-056: lookup_color rejects invalid hex with HTTP 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-057",
@@ -5518,7 +5518,7 @@
       "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-058",
@@ -5526,10 +5526,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-058: lookup_color handles valid 6-char hex without #",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 19,
+      "durationMs": 14,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-059",
@@ -5537,10 +5537,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-059: lookup_color handles valid 6-char hex with URL-encoded #",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 17,
+      "durationMs": 13,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-060",
@@ -5548,10 +5548,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-060: lookup_color handles lowercase hex",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 17,
+      "durationMs": 11,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-061",
@@ -5559,10 +5559,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-061: lookup_color returns JSON content-type",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 15,
+      "durationMs": 11,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-062",
@@ -5570,10 +5570,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-062: lookup_color handles OPTIONS preflight with 204",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-063",
@@ -5581,10 +5581,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-063: get_colors handles OPTIONS preflight with 204",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-064",
@@ -5592,10 +5592,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-064: get_ui_images handles OPTIONS preflight with 204",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 2,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-065",
@@ -5603,10 +5603,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-065: FastAPI /health returns model_path ui_score_model.tflite",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-066",
@@ -5614,10 +5614,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-066: FastAPI POST /api/ui-score returns 0-100 float score for PNG",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 21,
+      "durationMs": 15,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-067",
@@ -5625,10 +5625,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-067: FastAPI POST /api/ui-score rejects missing file with 422",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-068",
@@ -5636,10 +5636,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-068: FastAPI POST /api/ui-score rejects invalid non-image file with 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 23,
+      "durationMs": 17,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-069",
@@ -5647,10 +5647,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-069: FastAPI POST /api/ui-score rejects empty 0-byte file with 400",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-070",
@@ -5658,10 +5658,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-070: FastAPI /api/ui-score returns deterministic score for identical image",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 28,
+      "durationMs": 17,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-071",
@@ -5669,10 +5669,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-071: FastAPI /api/ui-score includes CORS headers",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-072",
@@ -5680,10 +5680,10 @@
       "fullTitle": "Backend API Comprehensive Suite (API-004 to API-072) API-072: FastAPI /api/ui-score responds within 3000ms",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 13,
+      "durationMs": 8,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-001",
@@ -5694,7 +5694,7 @@
       "durationMs": 3,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-002",
@@ -5702,10 +5702,10 @@
       "fullTitle": "Smoke API Suite API-002: PHP backend get_ui_images endpoint responds HTTP 200 with JSON",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 2,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "API-003",
@@ -5713,10 +5713,10 @@
       "fullTitle": "Smoke API Suite API-003: FastAPI ML /health endpoint reports model loaded",
       "suite": "api",
       "category": "Backend API",
-      "durationMs": 3,
+      "durationMs": 1,
       "status": "PASSED",
       "error": null,
-      "timestamp": "2026-12-23T05:17:45.456Z"
+      "timestamp": "2026-12-23T04:49:32.272Z"
     },
     {
       "id": "DB-001",
