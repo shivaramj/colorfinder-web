@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { ArrowLeft, SlidersHorizontal, Upload, Sparkles, Cpu } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { runBrowserTfliteScore } from '../utils/tfliteUiScore';
 
 interface ScoreResult {
   score: number;
@@ -9,7 +10,7 @@ interface ScoreResult {
   harmony: number;
   balance: number;
   clarity: number;
-  source: 'php' | 'heuristic';
+  source: 'tflite' | 'php' | 'heuristic';
 }
 
 const API_BASE = import.meta.env.VITE_API_URL || '';
@@ -119,24 +120,30 @@ export const UiScorePage: React.FC = () => {
     img.onload = async () => {
       const breakdown = computeBreakdown(img);
       let finalScore = breakdown.score;
-      let source: 'php' | 'heuristic' = 'heuristic';
+      let source: 'tflite' | 'php' | 'heuristic' = 'heuristic';
 
       try {
-        const formData = new FormData();
-        formData.append('image', selectedFile);
-        const resp = await fetch(`${API_BASE}/api/ui_score.php`, {
-          method: 'POST',
-          body: formData,
-        });
-        if (resp.ok) {
-          const data = await resp.json();
-          if (data?.success && typeof data.score === 'number') {
-            finalScore = data.score;
-            source = 'php';
-          }
-        }
+        finalScore = await runBrowserTfliteScore(img);
+        source = 'tflite';
       } catch {
-        // PHP backend offline; fall back to local canvas heuristic
+        // Fallback to PHP backend scoring if browser TFLite fails
+        try {
+          const formData = new FormData();
+          formData.append('image', selectedFile);
+          const resp = await fetch(`${API_BASE}/api/ui_score.php`, {
+            method: 'POST',
+            body: formData,
+          });
+          if (resp.ok) {
+            const data = await resp.json();
+            if (data?.success && typeof data.score === 'number') {
+              finalScore = data.score;
+              source = 'php';
+            }
+          }
+        } catch {
+          // PHP backend offline; keep local canvas heuristic
+        }
       }
 
       const analysis: ScoreResult = {
@@ -224,9 +231,11 @@ export const UiScorePage: React.FC = () => {
             <div>
               <div className="cf-label mb-1 flex items-center gap-1.5">
                 <Cpu className="w-3 h-3" />
-                {result.source === 'php'
-                  ? 'PHP BACKEND ENGINE (UI_SCORE.PHP)'
-                  : 'LOCAL HEURISTIC (BACKEND OFFLINE)'}
+                {result.source === 'tflite'
+                  ? 'TFLITE MODEL (UI_SCORE_MODEL.TFLITE)'
+                  : result.source === 'php'
+                    ? 'PHP BACKEND ENGINE (UI_SCORE.PHP)'
+                    : 'LOCAL HEURISTIC (OFFLINE)'}
               </div>
               <div className="text-3xl font-semibold text-white">
                 UI Score: <span className="text-[#3B82F6]">{result.score.toFixed(2)}</span>
