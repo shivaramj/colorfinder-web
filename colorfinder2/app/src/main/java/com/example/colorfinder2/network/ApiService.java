@@ -16,6 +16,7 @@ import retrofit2.http.GET;
 import retrofit2.http.Multipart;
 import retrofit2.http.POST;
 import retrofit2.http.Part;
+import retrofit2.http.Query;
 
 public interface ApiService {
     @POST("api/login.php")
@@ -28,10 +29,10 @@ public interface ApiService {
     Call<SaveColorResponse> saveColor(@Body Map<String, String> body);
 
     @GET("api/get_colors.php")
-    Call<ColorsResponse> getColors();
+    Call<ColorsResponse> getColors(@Query("user_id") int userId);
 
     @GET("api/get_ui_images.php")
-    Call<ImagesResponse> getUiImages();
+    Call<ImagesResponse> getUiImages(@Query("user_id") int userId);
 
     @Multipart
     @POST("api/upload_ui.php")

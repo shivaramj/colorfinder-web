@@ -135,8 +135,14 @@ public class MainActivity extends AppCompatActivity implements CameraFragment.Co
         Toast.makeText(this, "Color saved: " + hex, Toast.LENGTH_SHORT).show();
     }
 
+    private int getCurrentUserId() {
+        SharedPreferences userPrefs = getSharedPreferences("USER_PREFS", Context.MODE_PRIVATE);
+        return userPrefs.getInt("id", 0);
+    }
+
     private void saveCapturedColor(String hex, String time) {
-        SharedPreferences prefs = getSharedPreferences("COLOR_HISTORY", Context.MODE_PRIVATE);
+        int userId = getCurrentUserId();
+        SharedPreferences prefs = getSharedPreferences("COLOR_HISTORY_" + userId, Context.MODE_PRIVATE);
         String historyJson = prefs.getString("colors", "[]");
         try {
             JSONArray array = new JSONArray(historyJson);
@@ -159,10 +165,14 @@ public class MainActivity extends AppCompatActivity implements CameraFragment.Co
 
     private void sendCapturedColorToServer(String hex, String time) {
         try {
+            int userId = getCurrentUserId();
             ApiService api = ApiClient.getRetrofit().create(ApiService.class);
             java.util.Map<String, String> map = new java.util.HashMap<>();
             map.put("hex", hex);
             map.put("time", time);
+            if (userId > 0) {
+                map.put("user_id", String.valueOf(userId));
+            }
             api.saveColor(map).enqueue(new retrofit2.Callback<com.example.colorfinder2.network.models.SaveColorResponse>() {
                 @Override
                 public void onResponse(retrofit2.Call<com.example.colorfinder2.network.models.SaveColorResponse> call, retrofit2.Response<com.example.colorfinder2.network.models.SaveColorResponse> response) {

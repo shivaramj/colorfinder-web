@@ -38,6 +38,9 @@ export const UploadedImagesPage: React.FC = () => {
               <img
                 src={item.dataUrl}
                 alt={item.name}
+                onError={(e) => {
+                  (e.currentTarget as HTMLImageElement).style.opacity = '0.25';
+                }}
                 className="w-20 h-20 rounded-2xl object-cover bg-[#1a1a1d] shrink-0 border border-white/10"
               />
               <div className="flex-1 min-w-0">

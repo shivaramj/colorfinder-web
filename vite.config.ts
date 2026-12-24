@@ -16,11 +16,19 @@ export default defineConfig({
         target: process.env.VITE_API_TARGET || 'http://localhost/colorfinder2',
         changeOrigin: true,
       },
+      '/uploads': {
+        target: process.env.VITE_API_TARGET || 'http://localhost/colorfinder2',
+        changeOrigin: true,
+      },
     },
   },
   preview: {
     proxy: {
       '/api': {
+        target: process.env.VITE_API_TARGET || 'http://localhost/colorfinder2',
+        changeOrigin: true,
+      },
+      '/uploads': {
         target: process.env.VITE_API_TARGET || 'http://localhost/colorfinder2',
         changeOrigin: true,
       },

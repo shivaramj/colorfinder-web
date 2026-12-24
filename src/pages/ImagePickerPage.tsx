@@ -4,6 +4,47 @@ import { ArrowLeft, Copy, BookmarkPlus, Upload } from 'lucide-react';
 import { rgbToHex } from '../utils/colorUtils';
 import { useApp } from '../context/AppContext';
 
+function extractDominantColors(canvas: HTMLCanvasElement, count = 5): string[] {
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  if (!ctx) return [];
+  const { width, height } = canvas;
+  const { data } = ctx.getImageData(0, 0, width, height);
+  const step = Math.max(1, Math.floor((width * height) / 4000));
+  const buckets = new Map<string, { r: number; g: number; b: number; n: number }>();
+
+  for (let i = 0; i < data.length; i += 4 * step) {
+    if (data[i + 3] < 128) continue;
+    const r = data[i];
+    const g = data[i + 1];
+    const b = data[i + 2];
+    const key = `${r >> 4}-${g >> 4}-${b >> 4}`;
+    const prev = buckets.get(key);
+    if (prev) {
+      prev.r += r;
+      prev.g += g;
+      prev.b += b;
+      prev.n += 1;
+    } else {
+      buckets.set(key, { r, g, b, n: 1 });
+    }
+  }
+
+  const sorted = Array.from(buckets.values()).sort((a, b) => b.n - a.n);
+  const result: string[] = [];
+  for (const item of sorted) {
+    const hex = rgbToHex(
+      Math.round(item.r / item.n),
+      Math.round(item.g / item.n),
+      Math.round(item.b / item.n)
+    );
+    if (!result.includes(hex)) {
+      result.push(hex);
+      if (result.length >= count) break;
+    }
+  }
+  return result;
+}
+
 export const ImagePickerPage: React.FC = () => {
   const navigate = useNavigate();
   const { copyHex, saveCapturedColor } = useApp();
@@ -12,6 +53,7 @@ export const ImagePickerPage: React.FC = () => {
   const [imageLoaded, setImageLoaded] = useState(false);
   const [pickedHex, setPickedHex] = useState('#3B82F6');
   const [pickedRgb, setPickedRgb] = useState('59, 130, 246');
+  const [dominantColors, setDominantColors] = useState<string[]>([]);
   const [cursor, setCursor] = useState<{ x: number; y: number } | null>(null);
 
   const handleFile = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -30,6 +72,11 @@ export const ImagePickerPage: React.FC = () => {
         const ctx = canvas.getContext('2d', { willReadFrequently: true });
         if (!ctx) return;
         ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        const palette = extractDominantColors(canvas, 5);
+        setDominantColors(palette);
+        if (palette.length > 0) {
+          setPickedHex(palette[0]);
+        }
         setImageLoaded(true);
         setCursor(null);
       };
@@ -119,6 +166,31 @@ export const ImagePickerPage: React.FC = () => {
             Choose another image
             <input type="file" accept="image/*" onChange={handleFile} className="hidden" />
           </label>
+        </div>
+      )}
+
+      {dominantColors.length > 0 && (
+        <div className="cf-card p-4 mb-4">
+          <div className="cf-label mb-2.5">EXTRACTED DOMINANT COLORS</div>
+          <div className="grid grid-cols-5 gap-2">
+            {dominantColors.map((hex) => (
+              <button
+                key={hex}
+                type="button"
+                onClick={() => {
+                  setPickedHex(hex);
+                  copyHex(hex, `${hex} copied`);
+                }}
+                className="flex flex-col items-center gap-1.5 p-2 rounded-xl bg-[#18181b] hover:bg-white/10 transition-colors cursor-pointer"
+              >
+                <span
+                  className="w-full h-8 rounded-lg border border-white/15"
+                  style={{ backgroundColor: hex }}
+                />
+                <span className="font-mono-code text-[10px] text-white/80">{hex}</span>
+              </button>
+            ))}
+          </div>
         </div>
       )}
 

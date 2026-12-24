@@ -39,9 +39,15 @@ public class CapturedColorsActivity extends AppCompatActivity {
 
     }
 
+    private int getCurrentUserId() {
+        SharedPreferences userPrefs = getSharedPreferences("USER_PREFS", Context.MODE_PRIVATE);
+        return userPrefs.getInt("id", 0);
+    }
+
     private List<CapturedColor> loadColorHistory() {
         List<CapturedColor> list = new ArrayList<>();
-        SharedPreferences prefs = getSharedPreferences("COLOR_HISTORY", Context.MODE_PRIVATE);
+        int userId = getCurrentUserId();
+        SharedPreferences prefs = getSharedPreferences("COLOR_HISTORY_" + userId, Context.MODE_PRIVATE);
         String historyJson = prefs.getString("colors", "[]");
         try {
             JSONArray array = new JSONArray(historyJson);
@@ -66,8 +72,13 @@ public class CapturedColorsActivity extends AppCompatActivity {
     }
 
     private void fetchCapturedColorsFromServer(CapturedColorsAdapter adapter) {
+        int userId = getCurrentUserId();
+        if (userId <= 0) {
+            runOnUiThread(() -> adapter.updateList(new ArrayList<>()));
+            return;
+        }
         ApiService api = ApiClient.getRetrofit().create(ApiService.class);
-        api.getColors().enqueue(new retrofit2.Callback<com.example.colorfinder2.network.models.ColorsResponse>() {
+        api.getColors(userId).enqueue(new retrofit2.Callback<com.example.colorfinder2.network.models.ColorsResponse>() {
             @Override
             public void onResponse(retrofit2.Call<com.example.colorfinder2.network.models.ColorsResponse> call, retrofit2.Response<com.example.colorfinder2.network.models.ColorsResponse> response) {
                 com.example.colorfinder2.network.models.ColorsResponse cr = response.body();

@@ -42,8 +42,14 @@ public class UploadedImagesActivity extends AppCompatActivity {
 
     }
     private void fetchServerImages(UploadedImagesAdapter adapter) {
+        SharedPreferences userPrefs = getSharedPreferences("USER_PREFS", Context.MODE_PRIVATE);
+        int userId = userPrefs.getInt("id", 0);
+        if (userId <= 0) {
+            runOnUiThread(() -> Toast.makeText(UploadedImagesActivity.this, "Please log in to view your images", Toast.LENGTH_SHORT).show());
+            return;
+        }
         ApiService api = ApiClient.getRetrofit().create(ApiService.class);
-        api.getUiImages().enqueue(new retrofit2.Callback<com.example.colorfinder2.network.models.ImagesResponse>() {
+        api.getUiImages(userId).enqueue(new retrofit2.Callback<com.example.colorfinder2.network.models.ImagesResponse>() {
             @Override
             public void onResponse(retrofit2.Call<com.example.colorfinder2.network.models.ImagesResponse> call, retrofit2.Response<com.example.colorfinder2.network.models.ImagesResponse> response) {
                 com.example.colorfinder2.network.models.ImagesResponse ir = response.body();

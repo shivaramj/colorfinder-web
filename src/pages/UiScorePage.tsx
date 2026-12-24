@@ -87,6 +87,20 @@ function computeBreakdown(img: HTMLImageElement): Omit<ScoreResult, 'source'> {
   return { score, contrast, harmony, balance, clarity };
 }
 
+function compressImageForUpload(img: HTMLImageElement, fallbackUrl: string): string {
+  const maxDim = 1024;
+  const scale = Math.min(1, maxDim / Math.max(img.width || 1, img.height || 1));
+  const w = Math.max(1, Math.round(img.width * scale));
+  const h = Math.max(1, Math.round(img.height * scale));
+  const canvas = document.createElement('canvas');
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return fallbackUrl;
+  ctx.drawImage(img, 0, 0, w, h);
+  return canvas.toDataURL('image/jpeg', 0.85);
+}
+
 export const UiScorePage: React.FC = () => {
   const navigate = useNavigate();
   const { saveUploadedImage, showToast } = useApp();
@@ -164,11 +178,13 @@ export const UiScorePage: React.FC = () => {
         })
         .toUpperCase();
 
+      const compressedDataUrl = compressImageForUpload(img, previewUrl);
+
       saveUploadedImage({
         name: `ui ${Date.now().toString().slice(-4)}`,
         score: analysis.score,
         date: dateStr,
-        dataUrl: previewUrl,
+        dataUrl: compressedDataUrl,
         breakdown: {
           contrast: analysis.contrast,
           harmony: analysis.harmony,
