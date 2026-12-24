@@ -26,14 +26,6 @@ export interface UploadedUiImage {
   };
 }
 
-interface StoredAccount {
-  id: number;
-  name: string;
-  email: string;
-  password: string;
-  created_at: string;
-}
-
 interface AppContextValue {
   user: User | null;
   login: (email: string, password: string) => Promise<{ success: boolean; error?: string }>;
@@ -57,7 +49,6 @@ const API_BASE = import.meta.env.VITE_API_URL || '';
 
 const STORAGE_KEYS = {
   USER: 'cf_user_prefs',
-  ACCOUNTS: 'cf_accounts_db',
   CAPTURED: 'cf_color_history',
   RECENT: 'cf_recent_colors',
   UI_IMAGES: 'cf_ui_history',
@@ -118,26 +109,6 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     },
     [showToast]
   );
-
-  const getAccounts = (): StoredAccount[] => {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEYS.ACCOUNTS);
-      if (raw) return JSON.parse(raw);
-    } catch {
-      // ignore
-    }
-    const seed: StoredAccount[] = [
-      {
-        id: 1,
-        name: 'Johnson',
-        email: 'designer@example.com',
-        password: 'password123',
-        created_at: new Date().toISOString(),
-      },
-    ];
-    localStorage.setItem(STORAGE_KEYS.ACCOUNTS, JSON.stringify(seed));
-    return seed;
-  };
 
   const syncFromPhpBackend = useCallback(async (userId: number) => {
     try {
@@ -201,54 +172,25 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: email.trim(), password }),
       });
-      if (resp.status < 500) {
-        const data = await resp.json();
-        if (resp.ok && data?.success && data.user) {
-          const u: User = {
-            id: Number(data.user.id),
-            name: data.user.name || email.split('@')[0],
-            email: data.user.email || email.trim(),
-            created_at: data.user.created_at || new Date().toISOString(),
-          };
-          setUser(u);
-          localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
-          return { success: true };
-        }
-        return { success: false, error: data?.error || 'Invalid credentials' };
+      const data = await resp.json().catch(() => null);
+      if (resp.ok && data?.success && data.user) {
+        const u: User = {
+          id: Number(data.user.id),
+          name: data.user.name || email.split('@')[0],
+          email: data.user.email || email.trim(),
+          created_at: data.user.created_at || new Date().toISOString(),
+        };
+        setUser(u);
+        localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
+        return { success: true };
       }
+      if (resp.status >= 500) {
+        return { success: false, error: data?.error || 'PHP backend database error' };
+      }
+      return { success: false, error: data?.error || 'Invalid credentials' };
     } catch {
-      // PHP backend unreachable; fall back to local demo accounts
+      return { success: false, error: 'Cannot connect to PHP backend server' };
     }
-
-    const accounts = getAccounts();
-    const found = accounts.find(
-      (a) => a.email.toLowerCase() === email.trim().toLowerCase()
-    );
-    if (found && found.password === password) {
-      const u: User = {
-        id: found.id,
-        name: found.name,
-        email: found.email,
-        created_at: found.created_at,
-      };
-      setUser(u);
-      localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
-      return { success: true };
-    }
-    if (!found && password.length >= 4) {
-      const nameFromEmail = email.split('@')[0] || 'Designer';
-      const formattedName = nameFromEmail.charAt(0).toUpperCase() + nameFromEmail.slice(1);
-      const u: User = {
-        id: Date.now(),
-        name: formattedName,
-        email: email.trim(),
-        created_at: new Date().toISOString(),
-      };
-      setUser(u);
-      localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
-      return { success: true };
-    }
-    return { success: false, error: 'Invalid credentials' };
   }, []);
 
   const signup = useCallback(async (name: string, email: string, password: string) => {
@@ -258,50 +200,25 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name: name.trim(), email: email.trim(), password }),
       });
-      if (resp.status < 500) {
-        const data = await resp.json();
-        if (resp.ok && data?.success && data.user) {
-          const u: User = {
-            id: Number(data.user.id),
-            name: data.user.name || name.trim(),
-            email: data.user.email || email.trim(),
-            created_at: data.user.created_at || new Date().toISOString(),
-          };
-          setUser(u);
-          localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
-          return { success: true };
-        }
-        return { success: false, error: data?.error || 'Signup failed' };
+      const data = await resp.json().catch(() => null);
+      if (resp.ok && data?.success && data.user) {
+        const u: User = {
+          id: Number(data.user.id),
+          name: data.user.name || name.trim(),
+          email: data.user.email || email.trim(),
+          created_at: data.user.created_at || new Date().toISOString(),
+        };
+        setUser(u);
+        localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
+        return { success: true };
       }
+      if (resp.status >= 500) {
+        return { success: false, error: data?.error || 'PHP backend database error' };
+      }
+      return { success: false, error: data?.error || 'Signup failed' };
     } catch {
-      // PHP backend unreachable; fall back to local demo accounts
+      return { success: false, error: 'Cannot connect to PHP backend server' };
     }
-
-    const accounts = getAccounts();
-    const exists = accounts.some(
-      (a) => a.email.toLowerCase() === email.trim().toLowerCase()
-    );
-    if (exists) {
-      return { success: false, error: 'An account with this email already exists' };
-    }
-    const newAcc: StoredAccount = {
-      id: Date.now(),
-      name: name.trim(),
-      email: email.trim(),
-      password,
-      created_at: new Date().toISOString(),
-    };
-    const updated = [...accounts, newAcc];
-    localStorage.setItem(STORAGE_KEYS.ACCOUNTS, JSON.stringify(updated));
-    const u: User = {
-      id: newAcc.id,
-      name: newAcc.name,
-      email: newAcc.email,
-      created_at: newAcc.created_at,
-    };
-    setUser(u);
-    localStorage.setItem(STORAGE_KEYS.USER, JSON.stringify(u));
-    return { success: true };
   }, []);
 
   const resetPassword = useCallback(async (email: string, newPassword: string) => {
@@ -311,35 +228,17 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: email.trim(), new_password: newPassword }),
       });
-      if (resp.status < 500) {
-        const data = await resp.json();
-        if (resp.ok && data?.success) {
-          return { success: true };
-        }
-        return { success: false, error: data?.error || 'Password reset failed' };
+      const data = await resp.json().catch(() => null);
+      if (resp.ok && data?.success) {
+        return { success: true };
       }
+      if (resp.status >= 500) {
+        return { success: false, error: data?.error || 'PHP backend database error' };
+      }
+      return { success: false, error: data?.error || 'Password reset failed' };
     } catch {
-      // PHP backend unreachable; fall back to local demo accounts
+      return { success: false, error: 'Cannot connect to PHP backend server' };
     }
-
-    const accounts = getAccounts();
-    const idx = accounts.findIndex(
-      (a) => a.email.toLowerCase() === email.trim().toLowerCase()
-    );
-    if (idx === -1) {
-      const nameFromEmail = email.split('@')[0] || 'Designer';
-      accounts.push({
-        id: Date.now(),
-        name: nameFromEmail.charAt(0).toUpperCase() + nameFromEmail.slice(1),
-        email: email.trim(),
-        password: newPassword,
-        created_at: new Date().toISOString(),
-      });
-    } else {
-      accounts[idx].password = newPassword;
-    }
-    localStorage.setItem(STORAGE_KEYS.ACCOUNTS, JSON.stringify(accounts));
-    return { success: true };
   }, []);
 
   const logout = useCallback(() => {

@@ -139,10 +139,10 @@ describe('Cross-Platform Integration Suite (INT-001 to INT-030)', () => {
       const web = fs.readFileSync(path.join(config.paths.webRoot, 'src/pages/tools/ColorConverterPage.tsx'), 'utf8');
       expect(web).to.include('HEX').and.include('RGB').and.include('HSL').and.include('CMYK');
     }],
-    ['INT-017', 'Vite dev proxy routes /api to PHP backend :8088', async () => {
+    ['INT-017', 'Vite dev proxy routes /api to PHP backend', async () => {
       const path = require('path');
       const vite = fs.readFileSync(path.join(config.paths.webRoot, 'vite.config.ts'), 'utf8');
-      expect(vite).to.include('8088');
+      expect(vite).to.include("'/api'").and.include('VITE_API_TARGET');
     }],
     ['INT-018', 'Multiple rapid color saves preserve strict DESC order in API & DB', async () => {
       await api.post('/api/save_color.php', { hex: '#101010', time: 'TEST_SEQ_1' });

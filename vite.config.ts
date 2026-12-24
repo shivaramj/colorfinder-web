@@ -13,7 +13,7 @@ export default defineConfig({
     allowedHosts: true,
     proxy: {
       '/api': {
-        target: process.env.VITE_API_TARGET || 'http://127.0.0.1:8088',
+        target: process.env.VITE_API_TARGET || 'http://localhost/colorfinder2',
         changeOrigin: true,
       },
     },
@@ -21,7 +21,7 @@ export default defineConfig({
   preview: {
     proxy: {
       '/api': {
-        target: process.env.VITE_API_TARGET || 'http://127.0.0.1:8088',
+        target: process.env.VITE_API_TARGET || 'http://localhost/colorfinder2',
         changeOrigin: true,
       },
     },

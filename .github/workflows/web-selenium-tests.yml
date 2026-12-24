@@ -11,21 +11,38 @@ permissions:
 jobs:
   web-tests:
     runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ALLOW_EMPTY_PASSWORD: 'yes'
+          MYSQL_DATABASE: colorfinder_test
+        ports:
+          - 3306:3306
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: pdo_mysql, gd
       - name: Install web & testing dependencies
         run: |
           npm ci || npm install
           cd testing && (npm ci || npm install)
-      - name: Build & start Vite app, run headless Selenium
+      - name: Build & start Vite app + PHP backend, run headless Selenium
         env:
           BROWSER: chrome
           HEADLESS: 'true'
           WEB_BASE_URL: http://127.0.0.1:5173
+          VITE_API_TARGET: http://127.0.0.1:8088
         run: |
+          for i in $(seq 1 30); do (echo >/dev/tcp/127.0.0.1/3306) 2>/dev/null && break; sleep 1; done
+          (cd testing && npm run seed)
+          php -S 127.0.0.1:8088 -t php-backend &
+          for i in $(seq 1 20); do curl -s http://127.0.0.1:8088/api/get_colors.php >/dev/null && break; sleep 1; done
           npm run build
           npx vite preview --port 5173 --host 127.0.0.1 &
           for i in $(seq 1 20); do curl -s http://127.0.0.1:5173 >/dev/null && break; sleep 1; done
