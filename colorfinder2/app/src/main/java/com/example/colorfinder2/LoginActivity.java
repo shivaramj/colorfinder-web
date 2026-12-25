@@ -69,6 +69,7 @@ public class LoginActivity extends AppCompatActivity {
                                         .putString("email", lr.user.email)
                                         .putString("name", lr.user.name)
                                         .putString("created_at", lr.user.created_at)
+                                        .putString("token", lr.token != null ? lr.token : "")
                                         .apply();
                                 runOnUiThread(() -> {
                                     Intent intent = new Intent(LoginActivity.this, MainActivity.class);

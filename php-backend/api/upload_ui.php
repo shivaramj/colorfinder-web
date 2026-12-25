@@ -9,13 +9,25 @@ try {
     $uploadDir = __DIR__ . '/../uploads/ui_images';
     if (!is_dir($uploadDir)) mkdir($uploadDir, 0755, true);
 
+    $allowedMimeMap = [
+        'image/jpeg' => 'jpg',
+        'image/png' => 'png',
+        'image/webp' => 'webp',
+        'image/gif' => 'gif',
+    ];
+
     $filename = null;
     // Accept multipart upload
     if (!empty($_FILES['image']) && $_FILES['image']['error'] === UPLOAD_ERR_OK) {
         $tmp = $_FILES['image']['tmp_name'];
-        $orig = basename($_FILES['image']['name']);
-        $ext = pathinfo($orig, PATHINFO_EXTENSION);
-        $filename = time() . '_' . bin2hex(random_bytes(6)) . '.' . ($ext ?: 'jpg');
+        $raw = file_get_contents($tmp);
+        $info = $raw ? @getimagesizefromstring($raw) : false;
+        $mime = $info['mime'] ?? '';
+        if (!isset($allowedMimeMap[$mime])) {
+            send_json(['success' => false, 'error' => 'Unsupported image format'], 400);
+        }
+        $ext = $allowedMimeMap[$mime];
+        $filename = time() . '_' . bin2hex(random_bytes(6)) . '.' . $ext;
         $dest = $uploadDir . '/' . $filename;
         if (!move_uploaded_file($tmp, $dest)) {
             send_json(['success' => false, 'error' => 'Failed to move uploaded file'], 500);
@@ -26,14 +38,17 @@ try {
         $data = json_decode($body, true);
         if (!empty($data['image_base64'])) {
             $b64 = $data['image_base64'];
-            if (preg_match('/^data:(image\/[^;]+);base64,/', $b64, $m)) {
+            if (preg_match('/^data:(image\/[^;]+);base64,/', $b64)) {
                 $b64 = substr($b64, strpos($b64, ',') + 1);
-                $ext = explode('/', $m[1])[1];
-            } else {
-                $ext = 'jpg';
             }
             $raw = base64_decode($b64);
             if ($raw === false) send_json(['success' => false, 'error' => 'Invalid base64 image'], 400);
+            $info = @getimagesizefromstring($raw);
+            $mime = $info['mime'] ?? '';
+            if (!isset($allowedMimeMap[$mime])) {
+                send_json(['success' => false, 'error' => 'Unsupported image format'], 400);
+            }
+            $ext = $allowedMimeMap[$mime];
             $filename = time() . '_' . bin2hex(random_bytes(6)) . '.' . $ext;
             $dest = $uploadDir . '/' . $filename;
             if (file_put_contents($dest, $raw) === false) {

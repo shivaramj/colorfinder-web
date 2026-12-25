@@ -49,9 +49,10 @@ try {
         send_json(['success' => false, 'error' => 'Invalid credentials'], 401);
     }
 
-    // Successful login — return basic user info (do NOT return password hash)
+    // Successful login — return basic user info & signed token (do NOT return password hash)
     unset($user['password_hash']);
-    send_json(['success' => true, 'user' => $user]);
+    $token = generate_auth_token($user['id'], $user['email']);
+    send_json(['success' => true, 'user' => $user, 'token' => $token]);
 } catch (Exception $e) {
     send_json(['success' => false, 'error' => $e->getMessage()], 500);
 }

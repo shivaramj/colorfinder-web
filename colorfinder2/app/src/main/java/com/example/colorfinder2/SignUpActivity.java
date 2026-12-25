@@ -112,6 +112,7 @@ public class SignUpActivity extends AppCompatActivity {
                                         .putString("email", lr.user.email)
                                         .putString("name", lr.user.name)
                                         .putString("created_at", lr.user.created_at)
+                                        .putString("token", lr.token != null ? lr.token : "")
                                         .apply();
                                 runOnUiThread(() -> {
                                     Toast.makeText(SignUpActivity.this, "Account created successfully!", Toast.LENGTH_SHORT).show();

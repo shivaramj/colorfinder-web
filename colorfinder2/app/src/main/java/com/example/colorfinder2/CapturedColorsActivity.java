@@ -62,12 +62,6 @@ public class CapturedColorsActivity extends AppCompatActivity {
             e.printStackTrace();
         }
         
-        // If empty, add some placeholders to show it works
-        if (list.isEmpty()) {
-            list.add(new CapturedColor("#6750A4", "10:45 AM"));
-            list.add(new CapturedColor("#1F6534", "YESTERDAY"));
-        }
-        
         return list;
     }
 

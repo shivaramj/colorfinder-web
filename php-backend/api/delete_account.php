@@ -17,9 +17,14 @@ if (stripos($_SERVER['CONTENT_TYPE'] ?? '', 'application/json') !== false) {
 $userId = isset($input['user_id']) && $input['user_id'] !== '' ? intval($input['user_id']) : null;
 $email = trim($input['email'] ?? '');
 $password = $input['password'] ?? '';
+$auth = verify_auth_token();
 
-if (!$userId && (!$email || !$password)) {
-    send_json(['success' => false, 'error' => 'Provide user_id or email and password'], 400);
+if ($userId) {
+    if (!$auth || (int) $auth['uid'] !== $userId) {
+        send_json(['success' => false, 'error' => 'Unauthorized: valid Bearer token required'], 401);
+    }
+} elseif (!$email || !$password) {
+    send_json(['success' => false, 'error' => 'Provide valid auth token or email and password'], 400);
 }
 
 try {

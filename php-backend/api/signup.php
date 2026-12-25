@@ -36,11 +36,13 @@ try {
     $ins = $pdo->prepare('INSERT INTO users (email, password_hash, name, created_at) VALUES (:email, :hash, :name, :created)');
     $ins->execute([':email' => $email, ':hash' => $password_hash, ':name' => $name, ':created' => $created_at]);
     $id = (int) $pdo->lastInsertId();
+    $token = generate_auth_token($id, $email);
     send_json([
         'success' => true,
         'id' => $id,
         'email' => $email,
         'name' => $name,
+        'token' => $token,
         'user' => [
             'id' => $id,
             'email' => $email,

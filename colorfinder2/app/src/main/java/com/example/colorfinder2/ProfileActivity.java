@@ -85,10 +85,12 @@ public class ProfileActivity extends AppCompatActivity {
             Toast.makeText(this, "No active user session", Toast.LENGTH_SHORT).show();
             return;
         }
+        String token = getSharedPreferences("USER_PREFS", MODE_PRIVATE).getString("token", "");
+        String authHeader = token != null && !token.isEmpty() ? ("Bearer " + token) : "";
         ApiService api = ApiClient.getRetrofit().create(ApiService.class);
         Map<String, String> body = new HashMap<>();
         body.put("user_id", String.valueOf(userId));
-        api.deleteAccount(body).enqueue(new Callback<SaveColorResponse>() {
+        api.deleteAccount(authHeader, body).enqueue(new Callback<SaveColorResponse>() {
             @Override
             public void onResponse(Call<SaveColorResponse> call, Response<SaveColorResponse> response) {
                 if (response.isSuccessful() && response.body() != null && response.body().success) {
