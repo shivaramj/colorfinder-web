@@ -175,6 +175,36 @@
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 
+    <!-- Privacy Policy Link -->
+    <TextView
+        android:id="@+id/tv_privacy_policy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:padding="8dp"
+        android:text="Privacy Policy"
+        android:textColor="#888888"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toTopOf="@+id/btn_delete_account"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Delete Account Button -->
+    <Button
+        android:id="@+id/btn_delete_account"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/lookup_search_bar_bg"
+        android:text="Delete Account"
+        android:textAllCaps="false"
+        android:textColor="#EF4444"
+        android:textSize="15sp"
+        android:fontFamily="sans-serif-medium"
+        app:backgroundTint="@null"
+        app:layout_constraintBottom_toTopOf="@+id/btn_logout" />
+
     <!-- Logout Button -->
     <Button
         android:id="@+id/btn_logout"

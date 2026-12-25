@@ -21,11 +21,11 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.colorfinder2"
+        applicationId = "com.shivaram.colorfinder"
         minSdk = 29
-        targetSdk = 34
+        targetSdk = 35
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -36,7 +36,8 @@ android {
             // placeholder for future model config
         }
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
@@ -59,7 +60,7 @@ android {
     buildToolsVersion = "35.0.0"
 }
 
-val camerax_version = "1.6.0-alpha01"
+val camerax_version = "1.4.1"
 
 dependencies {
     implementation("androidx.appcompat:appcompat:1.6.1")
@@ -71,7 +72,7 @@ dependencies {
     implementation("com.squareup.retrofit2:retrofit:2.9.0")
     implementation("com.squareup.retrofit2:converter-gson:2.9.0")
     // removed generative AI dependency (Gemini)
-    implementation(libs.espresso.web)
+    androidTestImplementation(libs.espresso.web)
     implementation("com.google.guava:guava:31.0.1-android")
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test.ext:junit:1.1.5")

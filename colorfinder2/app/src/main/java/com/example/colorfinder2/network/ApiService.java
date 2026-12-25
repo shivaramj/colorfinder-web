@@ -40,4 +40,7 @@ public interface ApiService {
 
     @POST("api/forgot_password.php")
     Call<LoginResponse> forgotPassword(@Body Map<String, String> body);
+
+    @POST("api/delete_account.php")
+    Call<SaveColorResponse> deleteAccount(@Body Map<String, String> body);
 }

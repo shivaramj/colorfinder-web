@@ -24,6 +24,8 @@ import { ColorLookupPage } from './pages/ColorLookupPage';
 import { ProfilePage } from './pages/ProfilePage';
 import { UploadedImagesPage } from './pages/UploadedImagesPage';
 import { CapturedColorsPage } from './pages/CapturedColorsPage';
+import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
+import { DeleteAccountPage } from './pages/DeleteAccountPage';
 
 export function App() {
   return (
@@ -34,6 +36,8 @@ export function App() {
           <Route path="/login" element={<LoginPage />} />
           <Route path="/signup" element={<SignUpPage />} />
           <Route path="/forgot-password" element={<ForgotPasswordPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+          <Route path="/delete-account" element={<DeleteAccountPage />} />
 
           <Route path="/app" element={<Layout />}>
             <Route index element={<Navigate to="/app/home" replace />} />

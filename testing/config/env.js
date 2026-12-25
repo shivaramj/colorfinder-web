@@ -13,7 +13,7 @@ const config = {
   apiBaseUrl: process.env.API_BASE_URL || 'http://127.0.0.1:8088',
   mlApiBaseUrl: process.env.API_BASE_URL || 'http://127.0.0.1:8088',
   androidAppPath: process.env.ANDROID_APP_PATH || (fs.existsSync(repoApkPath) ? repoApkPath : localApkPath),
-  androidPackage: process.env.ANDROID_PACKAGE || 'com.example.colorfinder2',
+  androidPackage: process.env.ANDROID_PACKAGE || 'com.shivaram.colorfinder',
   androidActivity: process.env.ANDROID_ACTIVITY || '.SplashActivity',
   appiumServerUrl: process.env.APPIUM_SERVER_URL || 'http://127.0.0.1:4723',
   androidDeviceName: process.env.ANDROID_DEVICE_NAME || '00116648X000117',
