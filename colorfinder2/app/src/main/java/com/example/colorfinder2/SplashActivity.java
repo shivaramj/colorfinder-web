@@ -4,6 +4,7 @@ import android.animation.ArgbEvaluator;
 import android.animation.ObjectAnimator;
 import android.animation.ValueAnimator;
 import android.content.Intent;
+import android.content.SharedPreferences;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.graphics.PorterDuff;
@@ -36,7 +37,12 @@ public class SplashActivity extends AppCompatActivity {
         startAnimations();
 
         new Handler(Looper.getMainLooper()).postDelayed(() -> {
-            Intent intent = new Intent(SplashActivity.this, LoginActivity.class);
+            SharedPreferences prefs = getSharedPreferences("USER_PREFS", MODE_PRIVATE);
+            int savedUserId = prefs.getInt("id", 0);
+            Intent intent = new Intent(
+                    SplashActivity.this,
+                    savedUserId > 0 ? MainActivity.class : LoginActivity.class
+            );
             startActivity(intent);
             finish();
         }, SPLASH_DELAY);
