@@ -8,6 +8,7 @@ export interface User {
 }
 
 export interface CapturedColor {
+  id?: number;
   hex: string;
   time: string;
 }
@@ -34,10 +35,12 @@ interface AppContextValue {
   logout: () => void;
   capturedColors: CapturedColor[];
   saveCapturedColor: (hex: string) => void;
+  deleteCapturedColor: (index: number, id?: number) => void;
   recentColors: string[];
   addRecentColor: (hex: string) => void;
   uploadedImages: UploadedUiImage[];
   saveUploadedImage: (img: Omit<UploadedUiImage, 'id'>) => void;
+  deleteUploadedImage: (id: string) => void;
   toast: string | null;
   showToast: (msg: string) => void;
   copyHex: (text: string, label?: string) => void;
@@ -119,7 +122,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       if (colorsResp.ok) {
         const cData = await colorsResp.json();
         if (cData?.success && Array.isArray(cData.colors)) {
-          const mapped: CapturedColor[] = cData.colors.map((c: { hex: string; time?: string }) => ({
+          const mapped: CapturedColor[] = cData.colors.map((c: { id?: number; hex: string; time?: string }) => ({
+            id: c.id ? Number(c.id) : undefined,
             hex: String(c.hex || '#000000').toUpperCase(),
             time: c.time || 'RECENT',
           }));
@@ -326,6 +330,49 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     [showToast, user]
   );
 
+  const deleteCapturedColor = useCallback(
+    (index: number, id?: number) => {
+      setCapturedColors((prev) => {
+        const next = prev.filter((_, i) => i !== index);
+        localStorage.setItem(userKey(STORAGE_KEYS.CAPTURED, user?.id), JSON.stringify(next));
+        return next;
+      });
+      showToast('Color removed');
+      if (id) {
+        fetch(`${API_BASE}/api/delete_color.php`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ id, user_id: user?.id ?? null }),
+        }).catch(() => {});
+      }
+    },
+    [showToast, user?.id]
+  );
+
+  const deleteUploadedImage = useCallback(
+    (id: string) => {
+      setUploadedImages((prev) => {
+        const next = prev.filter((item) => item.id !== id);
+        try {
+          localStorage.setItem(userKey(STORAGE_KEYS.UI_IMAGES, user?.id), JSON.stringify(next));
+        } catch {
+          // ignore
+        }
+        return next;
+      });
+      showToast('Image removed');
+      const numId = Number(id);
+      if (Number.isFinite(numId) && numId > 0) {
+        fetch(`${API_BASE}/api/delete_ui_image.php`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ id: numId, user_id: user?.id ?? null }),
+        }).catch(() => {});
+      }
+    },
+    [showToast, user?.id]
+  );
+
   return (
     <AppContext.Provider
       value={{
@@ -336,10 +383,12 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         logout,
         capturedColors,
         saveCapturedColor,
+        deleteCapturedColor,
         recentColors,
         addRecentColor,
         uploadedImages,
         saveUploadedImage,
+        deleteUploadedImage,
         toast,
         showToast,
         copyHex,

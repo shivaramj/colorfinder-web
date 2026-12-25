@@ -2,6 +2,7 @@ package com.example.colorfinder2;
 
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.net.Uri;
 import android.os.Bundle;
 import android.text.InputType;
 import android.widget.Button;
@@ -25,6 +26,7 @@ public class SignUpActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_sign_up);
+        EdgeToEdgeHelper.apply(this);
 
         EditText editFullName = findViewById(R.id.edit_full_name);
         EditText editEmail = findViewById(R.id.edit_email);
@@ -93,6 +95,8 @@ public class SignUpActivity extends AppCompatActivity {
 
             // Call signup API
             try {
+                btnCreateAccount.setEnabled(false);
+                btnCreateAccount.setText("Creating account...");
                 Map<String, String> map = new java.util.HashMap<>();
                 map.put("email", email);
                 map.put("password", password);
@@ -102,6 +106,10 @@ public class SignUpActivity extends AppCompatActivity {
                 api.signup(map).enqueue(new retrofit2.Callback<com.example.colorfinder2.network.models.LoginResponse>() {
                     @Override
                     public void onResponse(retrofit2.Call<com.example.colorfinder2.network.models.LoginResponse> call, retrofit2.Response<com.example.colorfinder2.network.models.LoginResponse> response) {
+                        runOnUiThread(() -> {
+                            btnCreateAccount.setEnabled(true);
+                            btnCreateAccount.setText("Create Account");
+                        });
                         if (response.isSuccessful()) {
                             com.example.colorfinder2.network.models.LoginResponse lr = response.body();
                             if (lr != null && lr.success && lr.user != null) {
@@ -147,14 +155,27 @@ public class SignUpActivity extends AppCompatActivity {
                     @Override
                     public void onFailure(retrofit2.Call<com.example.colorfinder2.network.models.LoginResponse> call, Throwable t) {
                         final String msg = t.getMessage() != null ? t.getMessage() : "Network error";
-                        runOnUiThread(() -> Toast.makeText(SignUpActivity.this, msg, Toast.LENGTH_SHORT).show());
+                        runOnUiThread(() -> {
+                            btnCreateAccount.setEnabled(true);
+                            btnCreateAccount.setText("Create Account");
+                            Toast.makeText(SignUpActivity.this, msg, Toast.LENGTH_SHORT).show();
+                        });
                     }
                 });
 
             } catch (Exception ex) {
+                btnCreateAccount.setEnabled(true);
+                btnCreateAccount.setText("Create Account");
                 Toast.makeText(SignUpActivity.this, "Error creating account", Toast.LENGTH_SHORT).show();
             }
         });
+
+        TextView tvPrivacy = findViewById(R.id.tv_privacy_policy);
+        if (tvPrivacy != null) {
+            tvPrivacy.setOnClickListener(v -> startActivity(
+                    new Intent(Intent.ACTION_VIEW, Uri.parse("https://colorfinder-web.vercel.app/privacy-policy"))
+            ));
+        }
 
         textLogin.setOnClickListener(v -> finish());
     }

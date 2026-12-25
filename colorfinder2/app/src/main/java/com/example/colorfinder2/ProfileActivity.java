@@ -25,6 +25,7 @@ public class ProfileActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_profile);
+        EdgeToEdgeHelper.apply(this);
 
         SharedPreferences prefs = getSharedPreferences("USER_PREFS", MODE_PRIVATE);
         int userId = prefs.getInt("id", 0);

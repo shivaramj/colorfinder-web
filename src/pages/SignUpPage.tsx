@@ -147,10 +147,15 @@ export const SignUpPage: React.FC = () => {
         </form>
       </div>
 
-      <div className="pb-4 pt-6 text-sm">
-        <span className="text-[#555555]">Already have an account? </span>
-        <Link to="/login" className="text-white font-semibold hover:underline">
-          Login
+      <div className="pb-4 pt-6 text-sm flex flex-col items-center gap-2">
+        <div>
+          <span className="text-[#555555]">Already have an account? </span>
+          <Link to="/login" className="text-white font-semibold hover:underline">
+            Login
+          </Link>
+        </div>
+        <Link to="/privacy-policy" className="text-xs text-[#666666] hover:text-white/80 underline">
+          Privacy Policy
         </Link>
       </div>
     </div>

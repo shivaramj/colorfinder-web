@@ -44,4 +44,10 @@ public interface ApiService {
 
     @POST("api/delete_account.php")
     Call<SaveColorResponse> deleteAccount(@Header("Authorization") String authHeader, @Body Map<String, String> body);
+
+    @POST("api/delete_color.php")
+    Call<SaveColorResponse> deleteColor(@Header("Authorization") String authHeader, @Body Map<String, String> body);
+
+    @POST("api/delete_ui_image.php")
+    Call<SaveColorResponse> deleteUiImage(@Header("Authorization") String authHeader, @Body Map<String, String> body);
 }

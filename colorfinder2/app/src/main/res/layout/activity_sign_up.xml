@@ -227,7 +227,7 @@
         android:id="@+id/btn_create_account"
         android:layout_width="match_parent"
         android:layout_height="64dp"
-        android:layout_marginBottom="32dp"
+        android:layout_marginBottom="16dp"
         android:background="@drawable/login_button_bg"
         android:text="Create Account"
         android:textAllCaps="false"
@@ -235,7 +235,19 @@
         android:textSize="18sp"
         android:fontFamily="sans-serif-medium"
         app:backgroundTint="@null"
-        app:layout_constraintBottom_toTopOf="@+id/login_link_container" />
+        app:layout_constraintBottom_toTopOf="@+id/tv_privacy_policy" />
+
+    <TextView
+        android:id="@+id/tv_privacy_policy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Privacy Policy"
+        android:textColor="#777777"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toTopOf="@+id/login_link_container"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <LinearLayout
         android:id="@+id/login_link_container"

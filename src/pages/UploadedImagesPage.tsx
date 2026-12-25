@@ -1,11 +1,11 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ArrowLeft, Image as ImageIcon } from 'lucide-react';
+import { ArrowLeft, Image as ImageIcon, Trash2 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
 export const UploadedImagesPage: React.FC = () => {
   const navigate = useNavigate();
-  const { uploadedImages } = useApp();
+  const { uploadedImages, deleteUploadedImage } = useApp();
 
   return (
     <div className="px-4 pt-6 pb-8">
@@ -50,7 +50,17 @@ export const UploadedImagesPage: React.FC = () => {
                     {item.score.toFixed(2)} SCORE
                   </span>
                 </div>
-                <div className="text-[11px] text-[#666666] mt-1 tracking-wider">{item.date}</div>
+                <div className="flex items-center justify-between mt-1">
+                  <div className="text-[11px] text-[#666666] tracking-wider">{item.date}</div>
+                  <button
+                    type="button"
+                    onClick={() => deleteUploadedImage(item.id)}
+                    aria-label={`Delete ${item.name}`}
+                    className="p-1.5 rounded-lg text-[#666666] hover:text-red-400 hover:bg-white/5 cursor-pointer"
+                  >
+                    <Trash2 className="w-4 h-4" />
+                  </button>
+                </div>
               </div>
             </div>
           ))}

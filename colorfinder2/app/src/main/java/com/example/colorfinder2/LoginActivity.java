@@ -2,6 +2,7 @@ package com.example.colorfinder2;
 
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.net.Uri;
 import android.os.Bundle;
 import android.text.InputType;
 import android.widget.Button;
@@ -24,6 +25,7 @@ public class LoginActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
+        EdgeToEdgeHelper.apply(this);
 
         EditText editEmail = findViewById(R.id.edit_email);
         EditText editPassword = findViewById(R.id.edit_password);
@@ -53,6 +55,8 @@ public class LoginActivity extends AppCompatActivity {
             }
 
             try {
+                btnLogin.setEnabled(false);
+                btnLogin.setText("Logging in...");
                 ApiService api = ApiClient.getRetrofit().create(ApiService.class);
                 Map<String, String> map = new java.util.HashMap<>();
                 map.put("email", email);
@@ -60,6 +64,10 @@ public class LoginActivity extends AppCompatActivity {
                 api.login(map).enqueue(new retrofit2.Callback<com.example.colorfinder2.network.models.LoginResponse>() {
                     @Override
                     public void onResponse(retrofit2.Call<com.example.colorfinder2.network.models.LoginResponse> call, retrofit2.Response<com.example.colorfinder2.network.models.LoginResponse> response) {
+                        runOnUiThread(() -> {
+                            btnLogin.setEnabled(true);
+                            btnLogin.setText("Login");
+                        });
                         if (response.isSuccessful()) {
                             com.example.colorfinder2.network.models.LoginResponse lr = response.body();
                             if (lr != null && lr.success && lr.user != null) {
@@ -103,11 +111,17 @@ public class LoginActivity extends AppCompatActivity {
                     @Override
                     public void onFailure(retrofit2.Call<com.example.colorfinder2.network.models.LoginResponse> call, Throwable t) {
                         final String msg = t.getMessage() != null ? t.getMessage() : "Network error";
-                        runOnUiThread(() -> Toast.makeText(LoginActivity.this, msg, Toast.LENGTH_SHORT).show());
+                        runOnUiThread(() -> {
+                            btnLogin.setEnabled(true);
+                            btnLogin.setText("Login");
+                            Toast.makeText(LoginActivity.this, msg, Toast.LENGTH_SHORT).show();
+                        });
                     }
                 });
 
             } catch (Exception ex) {
+                btnLogin.setEnabled(true);
+                btnLogin.setText("Login");
                 Toast.makeText(LoginActivity.this, "Error creating request", Toast.LENGTH_SHORT).show();
             }
         });
@@ -121,5 +135,12 @@ public class LoginActivity extends AppCompatActivity {
             Intent intent = new Intent(LoginActivity.this, ForgotPasswordActivity.class);
             startActivity(intent);
         });
+
+        TextView tvPrivacy = findViewById(R.id.tv_privacy_policy);
+        if (tvPrivacy != null) {
+            tvPrivacy.setOnClickListener(v -> startActivity(
+                    new Intent(Intent.ACTION_VIEW, Uri.parse("https://colorfinder-web.vercel.app/privacy-policy"))
+            ));
+        }
     }
 }

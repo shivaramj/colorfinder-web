@@ -87,10 +87,15 @@ export const LoginPage: React.FC = () => {
         </form>
       </div>
 
-      <div className="pb-4 pt-8 text-sm">
-        <span className="text-[#555555]">New here? </span>
-        <Link to="/signup" className="text-white font-semibold hover:underline">
-          Sign up now
+      <div className="pb-4 pt-8 text-sm flex flex-col items-center gap-2">
+        <div>
+          <span className="text-[#555555]">New here? </span>
+          <Link to="/signup" className="text-white font-semibold hover:underline">
+            Sign up now
+          </Link>
+        </div>
+        <Link to="/privacy-policy" className="text-xs text-[#666666] hover:text-white/80 underline">
+          Privacy Policy
         </Link>
       </div>
     </div>
