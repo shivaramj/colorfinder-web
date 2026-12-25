@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://13-200-215-19.sslip.io/colorfinder2/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://13-200-215-19.sslip.io/colorfinder2/uploads/:path*"
+    },
+    {
+      "source": "/((?!assets|models|tflite-wasm|data|favicon).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
