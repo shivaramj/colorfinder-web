@@ -35,8 +35,19 @@ try {
 
     $ins = $pdo->prepare('INSERT INTO users (email, password_hash, name, created_at) VALUES (:email, :hash, :name, :created)');
     $ins->execute([':email' => $email, ':hash' => $password_hash, ':name' => $name, ':created' => $created_at]);
-    $id = $pdo->lastInsertId();
-    send_json(['success' => true, 'id' => $id, 'email' => $email, 'name' => $name]);
+    $id = (int) $pdo->lastInsertId();
+    send_json([
+        'success' => true,
+        'id' => $id,
+        'email' => $email,
+        'name' => $name,
+        'user' => [
+            'id' => $id,
+            'email' => $email,
+            'name' => $name,
+            'created_at' => $created_at,
+        ],
+    ]);
 } catch (Exception $e) {
     send_json(['success' => false, 'error' => $e->getMessage()], 500);
 }
