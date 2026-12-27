@@ -166,7 +166,7 @@ public class SignUpActivity extends AppCompatActivity {
             } catch (Exception ex) {
                 btnCreateAccount.setEnabled(true);
                 btnCreateAccount.setText("Create Account");
-                Toast.makeText(SignUpActivity.this, "Error creating account", Toast.LENGTH_SHORT).show();
+                Toast.makeText(SignUpActivity.this, "Error: " + ex.getClass().getSimpleName() + " - " + ex.getMessage(), Toast.LENGTH_LONG).show();
             }
         });
 

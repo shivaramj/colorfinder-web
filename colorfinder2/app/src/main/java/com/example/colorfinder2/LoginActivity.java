@@ -122,7 +122,7 @@ public class LoginActivity extends AppCompatActivity {
             } catch (Exception ex) {
                 btnLogin.setEnabled(true);
                 btnLogin.setText("Login");
-                Toast.makeText(LoginActivity.this, "Error creating request", Toast.LENGTH_SHORT).show();
+                Toast.makeText(LoginActivity.this, "Error: " + ex.getClass().getSimpleName() + " - " + ex.getMessage(), Toast.LENGTH_LONG).show();
             }
         });
 
