@@ -65,8 +65,8 @@ export const PrivacyPolicyPage: React.FC = () => {
             <h2 className="text-white font-semibold mb-1">5. Contact</h2>
             <p>
               For privacy questions or support, contact{' '}
-              <a href="mailto:shivaram.j2004@gmail.com" className="text-[#3B82F6] underline">
-                shivaram.j2004@gmail.com
+              <a href="mailto:colorfinderapk25@gmail.com" className="text-[#3B82F6] underline">
+                colorfinderapk25@gmail.com
               </a>
               .
             </p>
