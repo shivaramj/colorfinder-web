@@ -218,6 +218,10 @@ export const UiScorePage: React.FC = () => {
         </button>
       </div>
 
+      <div className="mb-4 px-4 py-2.5 rounded-2xl bg-[#121214] border border-white/10 text-xs text-[#999999] text-center">
+        Upload a mobile app or website <span className="text-white font-medium">UI screenshot (PNG/JPG)</span> for accurate layout, contrast &amp; color harmony scoring.
+      </div>
+
       {/* Preview Card */}
       <div className="cf-card-lg p-4 mb-4 min-h-[300px] flex flex-col items-center justify-center relative overflow-hidden">
         {previewUrl ? (

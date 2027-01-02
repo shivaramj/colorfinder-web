@@ -90,19 +90,38 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="12dp"
-                        android:text="No Image Selected"
+                        android:text="No UI Screenshot Selected"
                         android:textColor="@color/lookup_text_secondary"
                         android:textSize="14sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:paddingHorizontal="24dp"
+                        android:gravity="center"
+                        android:text="Upload a mobile app or web UI screenshot (PNG/JPG)"
+                        android:textColor="#777777"
+                        android:textSize="12sp" />
 
                 </LinearLayout>
 
             </androidx.constraintlayout.widget.ConstraintLayout>
 
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:text="For best results, upload a mobile app or website UI screenshot (PNG/JPG) rather than a camera photo."
+                android:textColor="#888888"
+                android:textSize="12sp" />
+
             <!-- Action Cards -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="140dp"
-                android:layout_marginTop="24dp"
+                android:layout_marginTop="16dp"
                 android:orientation="horizontal">
 
                 <!-- Upload Card -->
